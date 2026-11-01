@@ -1,0 +1,175 @@
+{
+  "copias_conteudos_em_ambos": 13000,
+  "copias_copy_count_diverge": 0,
+  "copias_repos_distintos_diverge": 0,
+  "donos_distintos_diverge_na_pop_anterior": 0,
+  "idioma_concordancia": 0.9126,
+  "idioma_ant_en_agora_nao_en": 914,
+  "idioma_ant_nao_en_agora_en": 0,
+  "idioma_ant_en_agora_nao_en_por_idioma": {
+    "zh": 572,
+    "ja": 168,
+    "ko": 118,
+    "ru": 31,
+    "ar": 7,
+    "th": 5,
+    "vi": 5,
+    "uk": 2,
+    "tr": 2,
+    "ro": 1
+  },
+  "symlink_ant": 46,
+  "symlink_atual": 39,
+  "symlink_ant_e_nao_atual": 7,
+  "symlink_atual_e_nao_ant": 0,
+  "pop_anterior": 10422,
+  "pop_principal_atual": 11098,
+  "rec_ingles_atual": 9657,
+  "anterior_e_principal": 10380,
+  "anterior_menos_principal": 42,
+  "principal_menos_anterior": 718,
+  "anterior_menos_rec_ingles": 772,
+  "rec_ingles_menos_anterior": 7,
+  "divergencias_por_motivo": [
+    {
+      "em": "anterior",
+      "motivo": "corpo < 20 palavras",
+      "n": 42
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma ar (anterior exigia en)",
+      "n": 1
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma ca (anterior exigia en)",
+      "n": 1
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma cs (anterior exigia en)",
+      "n": 3
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma da (anterior exigia en)",
+      "n": 1
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma de (anterior exigia en)",
+      "n": 174
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma es (anterior exigia en)",
+      "n": 62
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma fi (anterior exigia en)",
+      "n": 1
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma fr (anterior exigia en)",
+      "n": 49
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma id (anterior exigia en)",
+      "n": 4
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma it (anterior exigia en)",
+      "n": 13
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma ja (anterior exigia en)",
+      "n": 43
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma ko (anterior exigia en)",
+      "n": 29
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma nl (anterior exigia en)",
+      "n": 7
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma no (anterior exigia en)",
+      "n": 2
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma pl (anterior exigia en)",
+      "n": 3
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma pt (anterior exigia en)",
+      "n": 103
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma ro (anterior exigia en)",
+      "n": 1
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma ru (anterior exigia en)",
+      "n": 7
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma sv (anterior exigia en)",
+      "n": 6
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma sw (anterior exigia en)",
+      "n": 1
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma tr (anterior exigia en)",
+      "n": 12
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma uk (anterior exigia en)",
+      "n": 1
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma vi (anterior exigia en)",
+      "n": 10
+    },
+    {
+      "em": "atual",
+      "motivo": "idioma zh (anterior exigia en)",
+      "n": 177
+    },
+    {
+      "em": "atual",
+      "motivo": "texto < 30 palavras no critério anterior",
+      "n": 7
+    }
+  ],
+  "amostra_ant_n": 200,
+  "amostra_ant_faixa_reuso": {
+    "1_dono": 156,
+    "so_catalogo": 25,
+    "2a4_donos": 12,
+    "5+_donos": 7
+  },
+  "amostra_ant_fora_do_principal": 1,
+  "amostra_ant_idioma_atual_nao_en": 8,
+  "amostra_intersecao_com_anterior": 3
+}

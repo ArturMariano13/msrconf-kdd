@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+*.db
+
+# Dados grandes, regeneráveis por codigo/scripts/executar_etapa1.py
+data/analitico/*.parquet
+data/analitico/*.csv
+data/parquet/

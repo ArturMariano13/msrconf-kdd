@@ -1,0 +1,6 @@
+passo,conteudos_mantidos,descartados_no_passo,pct_do_total,ocorrencias_mantidas
+todos os conteúdos distintos,13000,0,100.0,29786
+arquivo skill.md (qualquer caixa),13000,0,100.0,29786
+front matter válido (frontmatter_valid = 1),11291,1709,86.85,27101
+não é symlink/caminho,11291,0,86.85,27101
+corpo com >= 20 palavras,11098,193,85.37,26808

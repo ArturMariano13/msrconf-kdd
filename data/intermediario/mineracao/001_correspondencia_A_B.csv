@@ -1,0 +1,9 @@
+grupo_A,n,topico_B_principal,frac,B_termos,rotulo_A,rotulo_B
+A00,939,B03,0.9616613418530351,"analysis, data, product, risk, time","Negócio, produto e pesquisa (fora de ES)","Negócio, produto, análise e pesquisa"
+A01,1705,B00,0.7577712609970675,"read, agent, file, run, write","Fluxo de trabalho do agente: planejar, executar, contexto","Fluxo de trabalho do agente (arquivos, tarefas, sessão)"
+A02,1136,B04,0.31778169014084506,"api, server, access, cli, environment","Boas práticas, segurança e operação (genérico)","APIs, servidores, CLI e configuração"
+A03,1015,B01,0.8443349753694581,"tests, test, code, patterns, testing","Construção de código: linguagens, padrões, testes",Código e testes
+A04,1427,B04,0.6636299929922915,"api, server, access, cli, environment","Ferramentas, APIs, CLI e integrações","APIs, servidores, CLI e configuração"
+A05,562,B10,0.9644128113879004,"commit, pr, branch, commits, git","Versionamento: git, commits, PR, release","Versionamento: git, commits, PR"
+A06,489,B05,0.9775051124744376,"color, ui, css, visual, component",UI e design visual,UI e design visual
+A07,452,B03,0.7256637168141593,"analysis, data, product, risk, time",Ciência de dados e domínios científicos,"Negócio, produto, análise e pesquisa"

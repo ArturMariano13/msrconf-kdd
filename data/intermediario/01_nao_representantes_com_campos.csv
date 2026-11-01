@@ -1,0 +1,17 @@
+repo_full_name,path,file_sha,dedup_primary,content_sha_ok,frontmatter_valid,composition_fetched,history_fetched
+atlassian/forge-skills,skills/forge-app-review/SKILL.md,000aacec4ac4c65f9e1722c7df7915cbec3c9112,0,1,1,1,0
+majiayu000/claude-skill-registry-data,data/session-documentation/SKILL.md,00270e1db5b5373fc8e55219f6e9568febf1a68f,0,1,0,1,0
+Soul-Brews-Studio/arra-oracle-skills-cli,src/skills/bud/SKILL.md,003f6b4f8818f7a45488ed24215c3357aac74c6d,0,1,1,1,0
+MikeCheng1208/BattleTree,.agents/skills/compliance-manager/SKILL.md,0043c940d2437438935ae52def7383df2cd271d2,0,1,1,1,0
+majiayu000/claude-skill-registry-data,api/bkt-avivsinai-bitbucket-cli-3/SKILL.md,0050611abcfbe09ec5d368f0542a940c1968bc76,0,1,1,1,0
+majiayu000/claude-skill-registry-data,development/task-completion-hook/SKILL.md,00532fe249835558951166b34875e53a753dafba,0,1,0,1,0
+hiyenwong/ai_collection,collection/skills/neuroscience/core-cross-site-ood-brain-network/SKILL.md,005696c89f667fcd18e7a98d69e35af252225188,0,1,1,1,0
+hiyenwong/ai_collection,collection/skills/neuroscience/spikereg-snn-medical-registration/SKILL.md,007cda51c7ccaf84e3879f6a82917e90f17d4f3d,0,1,1,1,0
+majiayu000/claude-skill-registry-data,ai-llm/ai-prompt/SKILL.md,00a0867a14b520f86361fbac7319b2ad96db1ad7,0,1,1,1,0
+majiayu000/claude-skill-registry-data,testing/post-impl-validator-majiayu000-claude-skill-regist/SKILL.md,00af7861bc7143c5d4586e033a3d028fc2f0f0f0,0,1,1,1,0
+sterlingdon/wechat_skills,skills/wechat-article-crawler/skill.md,00b0602537052c8f918f058de48a12cc8706f5ac,0,1,1,1,0
+majiayu000/claude-skill-registry-data,development/financial-reporting/SKILL.md,00d1cf80074dd0dd0299c36e2e4eb54cfe419553,0,1,1,1,0
+hiyenwong/ai_collection,collection/skills/other/dysco-latent-dynamics-extraction/SKILL.md,012f89a1a57c89b0c008f626f3a77fb2739e645e,0,1,1,1,0
+gabrielmoreira/agent-skills-mirror,mirrors/repos/brycewang-stanford@Awesome-Journal-Skills/Journal-of-Finance-Skills/skills/jf-writing-style/SKILL.md,014e405309c2ec7354369ab69260d4d9123a33e3,0,1,1,1,0
+majiayu000/claude-skill-registry-data,data/lamport/SKILL.md,01a63c8b4f50bc40f8a21bb9ca637561b5aa6326,0,1,1,1,0
+marktantongco/opencodelinux,skills/elevenlabs-tts/SKILL.md,01ac1c482c1310e1401be8c0cbc7bc3a07785499,0,1,1,1,0

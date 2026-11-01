@@ -1,0 +1,65 @@
+{
+  "banco": "C:\\Users\\tulim\\Documents\\UFRGS\\Mestrado\\DescobertaConhecimentoBasesDados\\msrconf-kdd\\data\\agent_skills_sample.db",
+  "fracao_amostral": 0.006922327755179631,
+  "tabelas": {
+    "artifact_siblings": 47829,
+    "artifacts": 29786,
+    "mining_runs": 7,
+    "repos": 11841
+  },
+  "invariantes_falhos": [
+    {
+      "verificacao": "nao_representantes_com_texto",
+      "valor": 16,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "nao_representantes_com_frontmatter_avaliado",
+      "valor": 16,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "nao_representantes_com_composicao",
+      "valor": 16,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "representantes_sem_composicao",
+      "valor": 10,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "duplicatas_repo_path_sem_caixa",
+      "valor": 1,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "siblings_de_nao_representante",
+      "valor": 13,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "sibling_count_diverge_da_tabela",
+      "valor": 3042,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "sibling_count_diverge_dos_arquivos",
+      "valor": 10,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "sibling_bytes_diverge_dos_arquivos",
+      "valor": 10,
+      "esperado": 0.0
+    },
+    {
+      "verificacao": "body_chars_maior_que_content",
+      "valor": 1,
+      "esperado": 0.0
+    }
+  ],
+  "hash_textos_verificados": 13016,
+  "hash_divergentes": 0,
+  "hash_exemplos_divergentes": []
+}
