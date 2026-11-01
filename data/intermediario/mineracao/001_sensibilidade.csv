@@ -1,0 +1,6 @@
+variação,docs_no_ajuste,ARI_vs_principal,NMI_vs_principal
+teto 3 por dono,5749,0.5755175148316186,0.6256766613079842
+rec_sem_catalogo_e_massivo,5754,0.3891208013054194,0.5200424698442996
+"outra semente (0), tudo igual",7725,0.9101995087008097,0.8988111428711999
+representação curta (name + description),7725,0.05669407639133651,0.13120813255121797
+"trabalho anterior (k=20, LSA-150; documentos em comum)",7721,0.287765112407327,0.475904903596496

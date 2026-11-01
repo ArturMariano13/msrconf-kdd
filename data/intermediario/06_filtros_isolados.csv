@@ -1,0 +1,5 @@
+filtro,mantidos_se_aplicado_sozinho,descartados_se_aplicado_sozinho
+arquivo skill.md (qualquer caixa),13000,0
+front matter válido (frontmatter_valid = 1),11291,1709
+não é symlink/caminho,12961,39
+corpo com >= 20 palavras,12724,276

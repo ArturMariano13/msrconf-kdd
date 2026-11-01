@@ -1,0 +1,8 @@
+recorte,conteudos,ocorrencias,no_principal,fora_do_principal,principal_fora_do_recorte
+rec_amplo,12724,29320,11098,1626,0
+rec_fm_recuperavel,11444,27346,11098,346,0
+rec_estrito_spec,7920,22195,7920,0,3178
+rec_sem_catalogo,9713,22926,9713,0,1385
+rec_sem_catalogo_e_massivo,8283,20862,8283,0,2815
+rec_ingles,9657,24440,9657,0,1441
+pop_principal,11098,26808,11098,0,0

@@ -1,0 +1,15 @@
+{
+  "fracao_amostral": 0.006922327755179631,
+  "limiar_massivo_na_base": 7,
+  "limiar_kw_na_base": 3,
+  "repos": 11841,
+  "repos_massivos": 267,
+  "repos_nome_catalogo": 1054,
+  "repos_catalogo": 260,
+  "repos_catalogo_nomeado": 120,
+  "repos_replicador_massivo": 192,
+  "repos_gerador_massivo": 75,
+  "ocorrencias_em_catalogo": 11347,
+  "conteudos_so_em_catalogo": 1517,
+  "conteudos_com_alguma_ocorr_em_catalogo": 2760
+}
