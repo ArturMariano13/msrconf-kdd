@@ -1,0 +1,8 @@
+medida,base,n,total,gini,top1_pct,top10_pct,frac_conteudos_com_copia,k_top1,k_top10
+cópias excedentes (n_donos_fora_catalogo − 1),rec_ingles sem so_catalogo,8400,3748.0,0.971278396096966,59.39167556029883,100.0,8.214285714285714,84,840
+n_donos_fora_catalogo,rec_ingles sem so_catalogo,8400,12148.0,0.29966672938520156,19.015475798485348,37.76753375041159,100.0,84,840
+ocorrências excedentes (n_ocorrencias − 1),rec_ingles (inclui so_catalogo),9657,14783.0,0.9025492683562182,38.59162551579517,82.81133734695258,27.64833799316558,97,966
+n_ocorrencias,rec_ingles (inclui so_catalogo),9657,24440.0,0.5459241339652199,23.73977086743044,54.04255319148936,100.0,97,966
+cópias excedentes (n_donos_fora_catalogo − 1),pop_principal (todos os idiomas) sem so_catalogo,9713,3926.0,0.9731134292870698,60.952623535404996,100.0,7.5980644497065795,98,972
+"cópias excedentes (n_donos − 1, com catálogos)",rec_ingles,9657,8325.0,0.9151641607435332,41.693693693693696,84.2042042042042,21.39380760070415,97,966
+cópias excedentes (pós-hoc: só entre os copiados),"rec_ingles, 2+ donos fora de catálogo",690,3748.0,0.6503456916152384,16.16862326574173,54.93596584845251,100.0,7,69

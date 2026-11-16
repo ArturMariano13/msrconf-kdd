@@ -205,3 +205,13 @@ estratificada (dec. 008), com 3 conteúdos em comum.
    sorteada com semente fixa (ou proporções `n_ocorr_*`/`n_ocorrencias`) como
    coluna pronta, para que análises de localização não dependam do
    representante.
+
+## 7. Extração de trechos de guardrail (2026-11-11, rodada 005)
+
+Passo posterior à Etapa I, sem acesso ao banco: `codigo/scripts/s05_extrair_guardrails.py`
+lê `conteudos_texto.parquet` (em lotes) e `populacao_principal.parquet` e
+grava `data/analitico/guardrails_trechos.parquet` e `guardrails_por_skill.parquet`
+(e `data/intermediario/05g_*`). Regras, listas, cortes, contagens e precisão
+por leitura em `docs/01-dados/dicionario-guardrails.md`; escolhas em dec. 020
+e 021. No conjunto completo roda igual após `executar_etapa1.py` (memória
+proporcional ao nº de trechos, ~50 mil na amostra).

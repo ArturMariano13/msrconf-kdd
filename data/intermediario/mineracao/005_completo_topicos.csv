@@ -1,0 +1,17 @@
+topico_C,termos,textos,frac_textos,frac_so_fora_do_principal,textos_em_comum,topico_A_mais_comum,rotulo_A,frac_sobreposicao
+C00,"api, secrets, credentials, use, keys, data, security, json, tokens, auth",4246,0.10931465938932083,0.641073951954781,1524,T01,"Segredos, credenciais e dados sensíveis",0.6646981627296588
+C01,"ask, questions, spec, rules, question, user, rule, design, title, use",4376,0.11266155192832501,0.6147166361974405,1686,T06,Forma da resposta e das perguntas ao usuário,0.3896797153024911
+C02,"use, image, color, css, colors, images, text, layout, slide, ui",2908,0.07486741156480099,0.6540577716643742,1006,T00,"Estilo visual, layout e formatação",0.856858846918489
+C03,"rate, memory, use, async, data, metrics, performance, limits, input, peak",3718,0.09572112661551928,0.7668101129639591,867,T12,Negócio: não inventar métricas e valores,0.15340253748558247
+C04,"commit, branch, git, repo, commits, worktree, push, branches, github, pr",1616,0.04160444879254415,0.5866336633663366,668,T03,"Git: commits, branches e push",0.8547904191616766
+C05,"files, file, paths, path, directory, write, readonly, read, overwrite, edit",2119,0.05455434838576798,0.5422369042000944,970,T02,Escopo de arquivos (não modificar/sobrescrever),0.8051546391752578
+C06,"version, dependencies, dependency, commands, scripts, install, run, script, use, python",2583,0.06650018021729057,0.646147890050329,914,T11,Dependências e versões,0.3774617067833698
+C07,"test, tests, testing, mock, coverage, code, run, behavior, ci, pass",1465,0.037716904381854696,0.6832764505119454,464,T07,"Testes (não pular, não apagar, TDD)",0.8125
+C08,"error, errors, log, retry, failure, loop, logs, verification, handling, error handling",2905,0.07479017558313167,0.6492254733218589,1019,T18,Validar e verificar antes de prosseguir,0.29538763493621195
+C09,"evidence, claim, legal, claims, assumptions, source, findings, citations, sources, cite",2132,0.0548890376396684,0.676829268292683,689,T05,Evidência: não inventar afirmações,0.7300435413642961
+C10,"type, types, use, fields, null, names, field, avoid, function, interfaces",2996,0.07713300036043458,0.69826435246996,904,T04,Escopo da mudança de código (refatoração),0.34292035398230086
+C11,"agent, agents, subagent, subagents, orchestrator, spawn, context, agents md, use, dispatch",1265,0.03256783893723289,0.6885375494071146,394,T08,Subagentes: quando criar ou despachar,0.7969543147208121
+C12,"review, approval, user, pr, reviewer, merge, user approval, explicit, draft, code",1506,0.038772462798002165,0.5371845949535192,696,T15,Aprovação explícita do usuário,0.3620689655172414
+C13,"date, revenue, price, pricing, time, market, churn, day, dates, budget",1601,0.041218268884197516,0.7214241099312929,446,T12,Negócio: não inventar métricas e valores,0.6412556053811659
+C14,"skill, skills, use skill, md, use, skill md, user, skillcontext, files, skill use",1233,0.0317439884660934,0.6585563665855637,421,T10,Uso e limites de outras skills,0.7695961995249406
+C15,"confirmation, skip, user, step, steps, stop, wait, user confirmation, confirm, proceed",2173,0.05594459605581587,0.4233778186838472,1252,T14,Parar e esperar confirmação do usuário,0.24361022364217252

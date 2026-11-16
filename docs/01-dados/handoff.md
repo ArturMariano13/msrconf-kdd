@@ -118,3 +118,49 @@ escopo; P3 alocação dos estratos; P4 confirmação de não filtrar por data e
 nome. Até haver resposta, usar a população principal e declarar em cada
 análise se o resultado muda em `rec_ingles`, `rec_sem_catalogo` e
 `rec_estrito_spec`.
+
+## 7. Rodada 005 — trechos de guardrail (2026-11-11)
+
+Insumo da modelagem de tópicos (dec. 020: BERTopic principal, LDA
+comparação). Regras e números completos em
+`docs/01-dados/dicionario-guardrails.md`; decisão 021.
+
+| O que | Caminho |
+| --- | --- |
+| Trechos (unidade de análise da rodada) | `data/analitico/guardrails_trechos.parquet` (52.609 × 15) |
+| Indicadores por skill (as 9.657, inclusive sem trecho) | `data/analitico/guardrails_por_skill.parquet` (9.657 × 8) |
+| Perfil, títulos capturados, templates, descartes | `data/intermediario/05g_*` |
+| Checagem de precisão por leitura | `data/intermediario/guardrails_precisao.csv` (v2) e `_v1.csv` |
+| Código | `codigo/scripts/s05_extrair_guardrails.py` |
+
+**Números.** Escopo 9.657 (população principal ∩ `rec_ingles`). 6.794 skills
+(70,4%) com ≥ 1 trecho; mediana 5 trechos por skill com trecho. Fontes: S
+32.364, I 14.885, S+I 5.360. `n_palavras` mediana 10 (p95 29).
+
+**Pode assumir:** cada trecho vem de um `file_sha` do escopo; código cercado
+excluído; `texto_limpo` em minúsculas, sem markdown, código em linha e URLs,
+**com stopwords** (a remoção é sua); ≥ 3 palavras; sem duplicata exata dentro
+da mesma skill; saída determinística.
+
+**Cautela:**
+
+- **Precisão da fonte S é baixa** (leitura de 25: 52% sim, 80% sim+duvidoso;
+  I: 84% / 88%; S+I 10/10). Rode a sensibilidade em `fonte ∈ {I, S+I}` &
+  `~eh_introducao` (19.059 trechos) e diga se os tópicos mudam.
+- **Templates:** 12,4% dos trechos têm texto idêntico em outra skill (1.935
+  textos; o maior em 100 skills/18 donos). Sem tratamento, viram tópicos
+  próprios. Use `n_skills_mesmo_texto` / `n_donos_mesmo_texto` para
+  deduplicar (um por texto) ou para controlar.
+- **Concentração por dono:** top 10 donos = 14,8% dos trechos
+  (`MikeCheng1208` 5,8%). Junte `owner` via `populacao_principal` para
+  controlar como nas rodadas anteriores.
+- **Textos curtos** (mediana 10 palavras; 4.516 com 3–4): fraco para LDA,
+  como previsto na dec. 020.
+- `texto_limpo` perde nomes de comandos em código em linha; se importar,
+  use `texto_limpo_com_codigo`.
+- **Ausência não é medida exata.** `tem_guardrail = False` (2.863 skills)
+  quer dizer "nenhum trecho casou as regras"; falsos negativos não foram
+  medidos. Taxa por `faixa_reuso`: 1 dono 71,7%, 2–4 69,1%, 5+ 74,5%, só
+  catálogo 61,9%.
+- R9 continua: para cruzar com localização, não use a classe do
+  representante.

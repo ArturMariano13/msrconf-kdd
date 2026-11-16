@@ -1,0 +1,11 @@
+topico_A,rotulo,topico_B,frac,termos_B
+T00,user / use / run,L02,0.333,"code, files, skip, create, file, skill, write, changes, review, run"
+T01,secrets / api / credentials,L01,0.438,"user, ask, output, explicit, run, data, proceed, secrets, confirmation, approval"
+T02,use / image / images,L04,0.369,"use, unless, add, explicitly, user, asks, text, content, default, set"
+T03,use / colors / color,L04,0.442,"use, unless, add, explicitly, user, asks, text, content, default, set"
+T04,queries / query / search,L04,0.358,"use, unless, add, explicitly, user, asks, text, content, default, set"
+T05,type / types / typescript,L03,0.35,"use, test, avoid, agent, tests, tool, check, pass, api, inside"
+T06,jargon / avoid jargon / avoid,L00,0.506,"avoid, state, data, evidence, analysis, claim, invent, like, specific, results"
+T07,effects / ct / dose,L00,0.318,"avoid, state, data, evidence, analysis, claim, invent, like, specific, results"
+T08,audio / noise / voice,L00,0.311,"avoid, state, data, evidence, analysis, claim, invent, like, specific, results"
+T09,vault / path / current backend,L03,0.339,"use, test, avoid, agent, tests, tool, check, pass, api, inside"

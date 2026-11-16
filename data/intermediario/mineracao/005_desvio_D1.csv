@@ -1,0 +1,12 @@
+variante,min_cluster_size,N,maior_topico_frac_membros,menor_topico,npmi,diversidade
+planejado: reduce_topics (embeddings dos tópicos),15,10,0.46781609195402296,17,-0.166009954428974,0.9
+alternativa: reduce_topics (c-TF-IDF),15,10,0.5229166666666667,16,-0.3157854855839386,0.93
+planejado: reduce_topics (embeddings dos tópicos),15,15,0.30854885057471265,17,-0.21092240886144759,0.8933333333333333
+alternativa: reduce_topics (c-TF-IDF),15,15,0.4556034482758621,16,-0.32781782822601896,0.9333333333333333
+planejado: reduce_topics (embeddings dos tópicos),15,20,0.19676724137931034,17,-0.2613898096766241,0.885
+alternativa: reduce_topics (c-TF-IDF),15,20,0.44022988505747124,16,-0.29549783355973747,0.94
+planejado: reduce_topics (embeddings dos tópicos),15,25,0.19554597701149426,17,-0.2732943060819064,0.904
+alternativa: reduce_topics (c-TF-IDF),15,25,0.4227729885057471,15,-0.33291295453034553,0.94
+planejado: reduce_topics (embeddings dos tópicos),15,30,0.19554597701149426,15,-0.2822387375952608,0.91
+alternativa: reduce_topics (c-TF-IDF),15,30,0.4170258620689655,15,-0.2747262730287346,0.9333333333333333
+"D1: sem redução, min_cluster_size 120",120,22,0.07076149425287356,126,-0.12189025993179481,0.8863636363636364

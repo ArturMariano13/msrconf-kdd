@@ -1,0 +1,112 @@
+area_cod;area;subarea;tipo;padrao;nota
+REQ;Requisitos de software;;especifico;requirements? (elicitation|gathering|analysis|specifications?|engineering|documents?|traceability|management|reviews?);composto com termo de requisitos
+REQ;Requisitos de software;;especifico;(functional|non functional|nonfunctional) requirements?;
+REQ;Requisitos de software;;especifico;user stor(y|ies);
+REQ;Requisitos de software;;especifico;acceptance criteri(a|on);
+REQ;Requisitos de software;;especifico;prds?|product requirements?;documento de requisitos de produto
+REQ;Requisitos de software;;especifico;software requirements?|srs;
+REQ;Requisitos de software;;especifico;elicitation|elicit requirements;
+REQ;Requisitos de software;;especifico;(stakeholder|business|user) requirements?;
+REQ;Requisitos de software;;especifico;use case diagrams?|jobs to be done;
+REQ;Requisitos de software;;ambiguo;requirements?;em skills costuma ser seção de pré-requisitos (dependências), não requisito de software
+REQ;Requisitos de software;;ambiguo;use cases?;frequente como 'quando usar esta skill'
+REQ;Requisitos de software;;ambiguo;stakeholders?|specs?|specifications?|feature requests?|epics?;usados também fora de requisitos (negócio, especificação de API)
+ARQ;Arquitetura de software;;especifico;(software|system|systems|solution) architectures?;
+ARQ;Arquitetura de software;;especifico;architecture decision records?|adrs?;
+ARQ;Arquitetura de software;;especifico;architectural|architecture (diagrams?|reviews?|patterns?|documentation|decisions?);
+ARQ;Arquitetura de software;;especifico;micro ?services?|monolith(s|ic)?;
+ARQ;Arquitetura de software;;especifico;(event driven|hexagonal|clean|layered|onion|service oriented|serverless) architectures?;
+ARQ;Arquitetura de software;;especifico;c4 (model|diagrams?)|system design|quality attributes?|ports and adapters|cqrs|event sourcing|api gateways?|service mesh|distributed systems?;
+ARQ;Arquitetura de software;;ambiguo;architectures?;também 'model architecture' (ML) e 'information architecture' (UX)
+ARQ;Arquitetura de software;;ambiguo;scalab(le|ility)|trade ?offs?;atributo de qualidade ou uso coloquial
+DES;Design de software;;especifico;software design|design patterns?|solid principles?;
+DES;Design de software;;especifico;single responsibility|open closed principle|liskov|interface segregation|dependency inversion;SOLID
+DES;Design de software;;especifico;dependency injection|inversion of control|separation of concerns;
+DES;Design de software;;especifico;domain driven design|ddd|bounded contexts?|aggregate roots?|value objects?;
+DES;Design de software;;especifico;(factory|singleton|observer|strategy|adapter|decorator|builder|repository|facade|command) pattern;
+DES;Design de software;;especifico;mvc|mvvm|model view controller;
+DES;Design de software;;especifico;(loose|loosely|tight|tightly) coupl(ed|ing)|high cohesion|encapsulation|composition over inheritance|yagni|dry principle|kiss principle;
+DES;Design de software;;especifico;technical design|design docs?|design documents?|(low|high) level design|(api|interface|schema|database) design|data modell?ing;
+DES;Design de software;interface;especifico;user interface design|ui design|ux design|ui ux|ux|usability|interaction design;UI/UX: subárea relatada à parte
+DES;Design de software;interface;especifico;accessibility|accessible|wcag|aria|a11y;acessibilidade
+DES;Design de software;interface;especifico;design systems?|design tokens?|wireframes?|responsive design;
+DES;Design de software;;ambiguo;design|abstractions?|coupling|cohesion|interfaces?;'design' cobre design gráfico, de produto e de prompt
+CON;Construção de software;;especifico;coding (standards?|conventions?|style)|code style|style guides?|naming conventions?;
+CON;Construção de software;;especifico;linters?|linting|eslint|pylint|ruff|flake8|prettier|mypy;
+CON;Construção de software;;especifico;type (hints?|safety|checking|annotations?)|strict typing|null safety;
+CON;Construção de software;;especifico;error handling|exception handling|defensive programming;
+CON;Construção de software;;especifico;debugging|debugger|stack traces?|breakpoints?;
+CON;Construção de software;;especifico;idiomatic|clean code|docstrings?|code comments?;
+CON;Construção de software;;especifico;concurrency|race conditions?|thread safety|async await|memory management;
+CON;Construção de software;;ambiguo;compil(e|er|ers|ed|ing|ation)|boilerplate|implementation|code generation;'compile a report' / geração de código por IA
+TST;Testes de software;;especifico;unit tests?|unit testing|integration tests?|integration testing|end to end tests?|end to end testing|e2e( tests?| testing)?;
+TST;Testes de software;;especifico;test (cases?|suites?|coverage|fixtures?|plans?|strategy|runner|pyramid)|code coverage;
+TST;Testes de software;;especifico;(regression|smoke|snapshot|acceptance|flaky) tests?|(regression|load|performance|stress|manual|qa|property based) testing;
+TST;Testes de software;;especifico;tdd|test driven( development)?|bdd|behaviou?r driven|red green refactor|gherkin;
+TST;Testes de software;;especifico;pytest|jest|vitest|mocha|junit|testng|rspec|xunit|nunit|phpunit|cypress|testing library;
+TST;Testes de software;;especifico;fuzz(ing|er)?|testing;'testing' pode ser 'A/B testing' (produto)
+TST;Testes de software;;ambiguo;tests?|tested|mocks?|mocking|playwright|selenium|assertions?;'test' verbo genérico / Playwright/Selenium também automação de navegador
+OPS;Operações de engenharia de software;;especifico;deploy(s|ed|ing)?|deployments?;
+OPS;Operações de engenharia de software;;especifico;kubernetes|k8s|kubectl|helm|docker|dockerfiles?|docker compose|containeriz(e|ed|ation);
+OPS;Operações de engenharia de software;;especifico;terraform|ansible|pulumi|infrastructure as code|iac;
+OPS;Operações de engenharia de software;;especifico;ci ?cd|continuous (integration|delivery|deployment)|github actions|gitlab ci|jenkins|circleci|argocd;integração contínua classificada em operações (SWEBOK v4: Software Engineering Operations inclui entrega)
+OPS;Operações de engenharia de software;;especifico;observability|monitoring|alerting|prometheus|grafana|datadog|sentry|opentelemetry;
+OPS;Operações de engenharia de software;;especifico;on call|sre|site reliability|slos?|slas?|uptime|runbooks?|post ?mortems?|health checks?;
+OPS;Operações de engenharia de software;;especifico;rollbacks?|roll back|blue green|canary (deployments?|releases?)|devops|autoscal(e|ing)|load balanc(er|ers|ing);
+OPS;Operações de engenharia de software;;especifico;incident (response|management)|production incidents?|(staging|production) environments?;
+OPS;Operações de engenharia de software;;especifico;vercel|netlify|heroku|nginx;plataformas de implantação
+OPS;Operações de engenharia de software;;ambiguo;production|pipelines?|containers?|aws|azure|gcp|google cloud|logging|incidents?|cloud|infrastructure|lambda|servers?;pipelines de dados / 'container' em UI / nuvem como API
+MAN;Manutenção de software;;especifico;refactor(s|ed|ing)?|refactorings?;
+MAN;Manutenção de software;;especifico;technical debt|tech debt|code smells?|dead code|maintainability|code cleanup;
+MAN;Manutenção de software;;especifico;legacy (code|codebases?|systems?|applications?)|modernization|reengineering|reverse engineer(ing)?;
+MAN;Manutenção de software;;especifico;deprecat(e|ed|ion|ions)|backwards? compatib(le|ility)|breaking changes?;
+MAN;Manutenção de software;;especifico;bug ?fix(es)?|hotfix(es)?|root cause analysis|impact analysis;
+MAN;Manutenção de software;;especifico;dependency updates?|dependabot|outdated dependencies|migration guides?;
+MAN;Manutenção de software;;ambiguo;migrations?|migrat(e|ing)|upgrades?|upgrading|bugs?|patch(es)?|maintenance|root cause|cleanup|legacy;migração de banco de dados / 'maintenance' de equipamentos
+SCM;Gerência de configuração;;especifico;git|commits?|committed|committing;
+SCM;Gerência de configuração;;especifico;pull requests?|merge requests?|merge conflicts?|rebas(e|ed|ing);
+SCM;Gerência de configuração;;especifico;version control|semantic versioning|semver|versioning|release notes|changelogs?|release management|configuration management;
+SCM;Gerência de configuração;;especifico;git ?flow|trunk based|monorepos?|lockfiles?|cherry pick(s|ed|ing)?|worktrees?|git hooks?|pre commit|conventional commits|branching strategy|feature branch(es)?;
+SCM;Gerência de configuração;;ambiguo;branch(es)?|merg(e|ed|es|ing)|github|gitlab|releases?|tags?|versions?|push|prs?|builds?;'branch' de decisão / 'PR' também relações públicas / GitHub como plataforma
+GER;Gerência de engenharia de software;;especifico;project (management|plans?|planning|tracking|managers?)|sprint planning;
+GER;Gerência de engenharia de software;;especifico;milestones?|effort estimat(e|es|ion)|story points?|estimation;
+GER;Gerência de engenharia de software;;especifico;risk (management|register)|stakeholder management|resource allocation|capacity planning;
+GER;Gerência de engenharia de software;;especifico;gantt|work breakdown structure|wbs|burndown|team velocity|dora metrics|raci|status reports?|engineering managers?;
+GER;Gerência de engenharia de software;;ambiguo;timelines?|roadmaps?|jira|backlogs?|deadlines?|kpis?|okrs?|risk assessments?|prioriti[sz](e|ation)|budgets?|metrics;comuns em negócio e produto
+PRO;Processo de engenharia de software;;especifico;agile|scrum|kanban|waterfall|sprints?;
+PRO;Processo de engenharia de software;;especifico;software development life ?cycle|sdlc|(development|software) process(es)?|process improvement|cmmi;
+PRO;Processo de engenharia de software;;especifico;retrospectives?|stand ?ups?|sprint reviews?|definition of (done|ready)|scrum master|product owner;
+PRO;Processo de engenharia de software;;especifico;extreme programming|(pair|mob) programming|spiral model|lean software|iterative development|incremental development|spec driven development|release cycles?;
+PRO;Processo de engenharia de software;;ambiguo;process(es)?|iterations?|lean|ceremon(y|ies)|continuous improvement;genéricos
+MOD;Modelos e métodos de engenharia de software;;especifico;uml|(class|sequence|state|activity|use case) diagrams?|statecharts?|state machines?;
+MOD;Modelos e métodos de engenharia de software;;especifico;entity relationship|er diagrams?|erd|data flow diagrams?|dfd|bpmn|petri nets?;
+MOD;Modelos e métodos de engenharia de software;;especifico;formal (methods?|verification|specifications?)|model checking|tla\+|tla plus|z notation|design by contract|postconditions?;
+MOD;Modelos e métodos de engenharia de software;;especifico;model driven|rapid prototyp(e|es|ing)|prototyping|object oriented analysis|structured analysis;
+MOD;Modelos e métodos de engenharia de software;;ambiguo;diagrams?|mermaid|prototypes?|domain models?|invariants?|preconditions?|modell?ing;'modeling' também em ML e 3D
+QUA;Qualidade de software;;especifico;code reviews?|code reviewers?|reviewing code|peer reviews?|code inspections?;
+QUA;Qualidade de software;;especifico;code quality|software quality|quality assurance|quality (gates?|metrics|standards?)|review checklists?;
+QUA;Qualidade de software;;especifico;static (code )?analysis|sonarqube|sonar|cyclomatic complexity|verification and validation|defect (density|tracking|rates?);
+QUA;Qualidade de software;;especifico;iso 9001|iso 25010|iso iec 25010;
+QUA;Qualidade de software;;ambiguo;quality|qa|reliability|defects?|audits?|inspections?|reviews?;'review' de conteúdo em geral
+SEG;Segurança de software;;especifico;security;área declarada / profundidade tratada pelo limiar de foco
+SEG;Segurança de software;;especifico;vulnerabilit(y|ies)|vulnerable|owasp|cves?|sast|dast|malware|exploits?|attack surface|zero trust;
+SEG;Segurança de software;;especifico;xss|cross site scripting|sql injection|csrf|xsrf|command injection|prompt injection|injection attacks?;
+SEG;Segurança de software;;especifico;encrypt(ion|ed|ing)?|decrypt(ion|ed)?|cryptograph(y|ic)|tls|ssl|bcrypt|argon2;
+SEG;Segurança de software;;especifico;penetration test(s|ing)?|pentest(s|ing)?|threat model(s|ing)?|secure coding|least privilege|access control|rbac|abac;
+SEG;Segurança de software;;especifico;security (audits?|reviews?|scans?|scanning)|secrets management|secret scanning|hardcoded (secrets?|credentials?)|content security policy|csp;
+SEG;Segurança de software;;ambiguo;secure|oauth|authentication|authorization|secrets?|credentials?|api keys?|sanitiz(e|ed|ation)|input validation|jwt|permissions?|cors|hashing;autenticação também como passo de uso de API
+PRA;Prática profissional de engenharia de software;;especifico;code of ethics|software engineering ethics|professional responsibility;
+PRA;Prática profissional de engenharia de software;;especifico;open source licen(se|ses|sing)|(mit|apache|bsd) license|gpl|agpl|lgpl|copyright|intellectual property|license compliance;questões legais
+PRA;Prática profissional de engenharia de software;;especifico;gdpr|hipaa|ccpa|soc 2|pci dss|regulatory compliance|privacy;conformidade legal e privacidade
+PRA;Prática profissional de engenharia de software;;especifico;technical writing|documentation standards?|api documentation|docs as code|codeowners|code ownership|contributing guidelines?;
+PRA;Prática profissional de engenharia de software;;especifico;mentoring|knowledge sharing|team communication|stakeholder communication;
+PRA;Prática profissional de engenharia de software;;ambiguo;documentation|docs|readme|compliance|ethics|ethical|licen(se|ses|sing)|professional|communication|collaboration|onboarding|attribution;genéricos ou de negócio
+AGT;Operação do agente (fora de ES);;especifico;sub ?agents?|context windows?|system prompts?|prompt engineering|prompt templates?;
+AGT;Operação do agente (fora de ES);;especifico;tool (calls?|calling|use)|function calling|mcp|model context protocol|mcp servers?;
+AGT;Operação do agente (fora de ES);;especifico;claude md|agents md|skill md|agent skills?|slash commands?|plan mode|todowrite|memory files?;
+AGT;Operação do agente (fora de ES);;especifico;llms?|large language models?|multi agents?|agent (orchestration|loop)|orchestrator|token (budget|usage|limits?|counts?)|few shot|chain of thought|hallucinat(e|es|ed|ion|ions|ing);
+AGT;Operação do agente (fora de ES);;ambiguo;agents?|prompts?|tokens?|context|skills?|tools?|hooks?;genéricos
+NEG;Domínios fora de software (fora de ES);;especifico;marketing|seo|copywrit(ing|er|ers)|social media|branding|advertis(ing|ement|ements)|ad campaigns?|email campaigns?|newsletters?|blog posts?|lead generation|go to market|pitch decks?;
+NEG;Domínios fora de software (fora de ES);;especifico;sales|invoices?|accounting|bookkeeping|tax(es)?|payroll|investors?|fundraising|pricing strateg(y|ies)|market research|competitor analysis|customer (support|success);
+NEG;Domínios fora de software (fora de ES);;especifico;recruit(ing|ment|ers?)|hiring|real estate|medical|clinical|patients?|healthcare|nutrition|fitness|recipes?|travel|e ?commerce;
+NEG;Domínios fora de software (fora de ES);;ambiguo;customers?|finance|financial|health|content|audience|revenue|business|legal|contracts?|brand|crm|linkedin;'contract' também smart contract

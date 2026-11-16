@@ -1,0 +1,84 @@
+{
+  "escopo_conteudos": 9657,
+  "segmentos_total": 589773,
+  "candidatos": 55344,
+  "contadores": {
+    "segmentos": 589773,
+    "candidatos": 55344,
+    "descartado_curto_S": 1825,
+    "descartado_curto_I": 477,
+    "descartado_curto_S+I": 115,
+    "descartado_curto_so_por_codigo_S": 575,
+    "descartado_curto_so_por_codigo_S+I": 12,
+    "descartado_curto_so_por_codigo_I": 68,
+    "descartado_dup_na_skill_I": 181,
+    "descartado_dup_na_skill_S": 113,
+    "descartado_dup_na_skill_S+I": 24
+  },
+  "trechos": 52609,
+  "trechos_por_fonte": {
+    "S": 32364,
+    "I": 14885,
+    "S+I": 5360
+  },
+  "trechos_por_tipo_segmento": {
+    "item": 34224,
+    "frase": 15032,
+    "tabela": 3353
+  },
+  "skills_com_trecho": 6794,
+  "pct_skills_com_trecho": 70.4,
+  "skills_com_S": 4296,
+  "skills_com_I": 5714,
+  "skills_so_S": 1905,
+  "skills_so_I": 2498,
+  "skills_com_secao_guardrail": 4381,
+  "trechos_por_skill_com_trecho": {
+    "count": 6794.0,
+    "mean": 7.7,
+    "std": 10.2,
+    "min": 1.0,
+    "25%": 2.0,
+    "50%": 5.0,
+    "75%": 9.0,
+    "90%": 17.0,
+    "99%": 46.0,
+    "max": 268.0
+  },
+  "n_palavras": {
+    "count": 52609.0,
+    "mean": 12.6,
+    "std": 9.4,
+    "min": 3.0,
+    "5%": 4.0,
+    "25%": 7.0,
+    "50%": 10.0,
+    "75%": 15.0,
+    "95%": 29.0,
+    "99%": 48.0,
+    "max": 185.0
+  },
+  "trechos_mais_de_100_palavras": 33,
+  "trechos_introducao": {
+    "I": 1057,
+    "S": 1281,
+    "S+I": 129
+  },
+  "trechos_por_fonte_e_tipo": {
+    "I|frase": 8107,
+    "I|item": 6592,
+    "I|tabela": 186,
+    "S|frase": 6346,
+    "S|item": 22915,
+    "S|tabela": 3103,
+    "S+I|frase": 579,
+    "S+I|item": 4717,
+    "S+I|tabela": 64
+  },
+  "textos_distintos": 48001,
+  "trechos_em_texto_repetido_entre_skills": 6543,
+  "textos_repetidos_entre_skills": 1935,
+  "trechos_em_texto_repetido_entre_donos": 5839,
+  "textos_repetidos_entre_donos": 1690,
+  "trechos_dup_na_skill_removidos": 318
+}

@@ -1,0 +1,12 @@
+,n
+candidatos,55344
+descartado_curto_I,477
+descartado_curto_S,1825
+descartado_curto_S+I,115
+descartado_curto_so_por_codigo_I,68
+descartado_curto_so_por_codigo_S,575
+descartado_curto_so_por_codigo_S+I,12
+descartado_dup_na_skill_I,181
+descartado_dup_na_skill_S,113
+descartado_dup_na_skill_S+I,24
+segmentos,589773

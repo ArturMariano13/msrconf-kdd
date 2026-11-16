@@ -1,0 +1,137 @@
+area,ordem,file_sha,termo,relevante,comentario
+REQ,1,00dd61d137839716b8a8dcc46bb8784cf28c32aa,user stories,1,
+REQ,2,00a98ff0837acb483c62d46e0493fd38a3bdfa4b,jobs to be done,0,JTBD em coaching de negócio
+REQ,3,0107ba46b36eebd1bda332d2c18b7f2630fa20d2,prd,1,
+REQ,4,005f4765023687977f98a070533d1a4ef81c6f82,prd,1,
+REQ,5,015004745352d22fffc321d194f4bfa5fb290441,prd,1,
+REQ,6,01660f3bf78351f46ca8160b1e71b5ed0b050ca2,jobs to be done,1,
+REQ,7,0070e376f1a387f901b7049ae1a2791caf2573cf,requirements gathering,1,
+REQ,8,017462f1218bda0e3226cfa050bb6decd43a1f55,requirements elicitation,1,
+ARQ,1,0056e4117ca3c29b25960545cb1abf5f93d78b1e,clean architecture,1,
+ARQ,2,00253b76bb86fed9a7f00d88a18580b68450f28e,architectural,1,
+ARQ,3,0177ca540c2374083317471035c0e9f4e0ad02fa,microservices,1,
+ARQ,4,019e3d7ee1fc4bf66f127d4b31ef1c3485d441e4,architecture pattern,1,
+ARQ,5,00c1a10ff537c5603b7a075116f71f236d36bb36,service mesh,1,
+ARQ,6,016ac1b9bd31f8d35ba23b476ecab39acef5c8e6,architectural,1,
+ARQ,7,00fc10b27d32d2338473441a267556119fcd6f9b,system architecture,1,
+ARQ,8,00608ee24c05d30a037763aa4cc936ec432c7081,api gateway,1,
+DES,1,00f4c3ae4b8a4d6a8f7b5424d931a4aa65183e5e,interface design,1,
+DES,2,00430ca27dedc5255d32988f925a4068645ccb51,ux,1,
+DES,3,00689068a322903d697ace0866d25b2823305138,strategy pattern,1,
+DES,4,00f04fe1c1b165f9b9fe55721ff3eeea539ac011,accessible,0,"'accessible via url' (acesso, não acessibilidade)"
+DES,5,008374a0775bdb4a63137e84fe9e1e1a67061128,wireframe,0,wireframe de site de marketing
+DES,6,01af6bc1329641c73dbdb596c1b8372cf4bd6239,accessible,1,
+DES,7,01a299c73cbab77ea5ad68f86837c3a011c941ea,solid principles,1,
+DES,8,005218356fd70791bbe71ea07b94a6434eccdd11,tight coupling,1,
+CON,1,018e99729f477af2a6ed162e06203867ae237801,linter,1,
+CON,2,010f8e1c3a8e10fb77b67ac563f6908edf312763,code comments,1,
+CON,3,00d7fb80a46bd42547e77f67538a3623beb92b96,error handling,0,seção de falhas da própria skill
+CON,4,006e4125f4bc5567b58c85ae8917e6ad6d76ea3f,debugging,1,
+CON,5,00ab079c3d0d9da270bc1bf9c44df35566638057,concurrency,1,
+CON,6,006f0e9959b35228f7b6d33302eb37790afa28e2,stack traces,1,
+CON,7,00beb71b7427350024e7d7f7dac306d768a2d5b4,error handling,0,tabela de erros da própria skill
+CON,8,01a37ea76f6cd730aa22c4fe9fdbc00637e82027,error handling,1,
+TST,1,013e43fcc4d1228da6b3b8d8307ec05194ea1a04,test cases,1,
+TST,2,00277056b71dcecce53d04015fbd33bb4f9bec75,testing,1,
+TST,3,017f76b33d4bf461a95729b2089f33ed8070918a,testing,1,
+TST,4,0047e3d5bdf60ea370c03f1ba914d1cf9896c438,testing,1,
+TST,5,00ec10b0c8fb564a94e68b5cfd69a180245fa722,testing,0,testes de laboratório (biospécimes)
+TST,6,0117bbdab481ba9ea51b2e2ea2c06aed952da156,regression testing,1,
+TST,7,014911b1266a9fbba0d671b62801ae7dc9d01093,test coverage,1,
+TST,8,00b907670c876e9bf93fad28ad6a8166837dcaee,testing,1,
+OPS,1,004692fc4fad374307c63879cbea89d2bc9ef2b4,health checks,0,"health check de código (qualidade), não operação"
+OPS,2,00a06201640513c62998962711214e46d0ffb181,deploys,1,
+OPS,3,00751c85270dab6daf659c299bc4f0131c404024,jenkins,1,
+OPS,4,0127532b570d8d2b9aa0ce7025c9bfdbd1c2457a,docker,1,
+OPS,5,00404c9a9eda8a6fff38775098c672453a517511,runbooks,1,
+OPS,6,007807dd2fb3612a200a0c8cc03e8aaf89f4fb50,deploy,1,
+OPS,7,01478353c6bb52c226e807ae4928f355feeb67cb,monitoring,0,monitoramento de portfólio financeiro
+OPS,8,011e386825cb3fdba850911b323762a40bf82dfe,load balancers,1,
+MAN,1,00e345599b434761ef56002be44ec50e806e5d6c,deprecation,1,
+MAN,2,003b7be36841e8987e658bc0b379a51bc5bb41ed,technical debt,1,
+MAN,3,005d870dd427395436a75b4d479d827aab20626e,refactors,1,
+MAN,4,00df2baef25fb526a411befa6dbb367129da1174,breaking change,1,
+MAN,5,0074918e88f5fcbc6be474eff9ec93f386bc5fc6,deprecation,1,
+MAN,6,012c0a4a6031cc5cedd66fd4c1a0408f55ed6ce9,bug fixes,1,
+MAN,7,004b0dd557ad2d92c1f399df245c6afccfd283f8,root cause analysis,0,causa raiz em sucesso do cliente
+MAN,8,00f87f8a3057ac5a80cf9684b89bc5bac6648ca1,refactor,1,
+SCM,1,00ece91de51e683bac2df43011977c151a6527d3,git,1,
+SCM,2,010494476c02c001df5cc3e0d63a0db5a7a579d2,commit,1,
+SCM,3,006ce7b4a8e269dd7dadbb3b6f56d952d8aea40f,git,1,
+SCM,4,0101847f3feff2eedb48824fb74b1268daadeff4,git,1,
+SCM,5,0034c90e2c1ad56e917828e4d645c6f368f0a78a,committed,0,'already committed' (compromisso com fornecedor)
+SCM,6,00372071834fa50270fcdcf9debe95154647554e,git,1,
+SCM,7,0172bf44473310b3736deeda054c96f804385bf5,committed,0,'committed' capital em fundo
+SCM,8,012bbf1f8868e5feb1e17c2a24be0bb4e37f63cb,commit,1,
+GER,1,01a6c004d60ce673fa87f0b767b2788cdbf74044,status report,0,relatório de status do agente
+GER,2,00fe2c4e27783c391eba9c8d9b40b8a10ee22701,project manager,1,
+GER,3,014b788161ee0abb132d2508b748e7062a07c8aa,milestone,0,marco de venda (CRM)
+GER,4,00c133b6600fc4e044432796b65f8a666415888f,milestones,0,marco de pesquisa
+GER,5,002d057db7a94c23c187cbed62f6bb25c57b24d7,resource allocation,0,alocação de custo
+GER,6,012b2fbfc5efd1c52776cae73aaa6d360bd94211,risk management,0,gestão de risco em topografia
+GER,7,019500369d7f6f3932679399a85612c74d32ff36,milestone,1,
+GER,8,010698c00e82d944a57a6433b9ac78dbb6ccd365,sprint planning,1,
+PRO,1,009448c2b8a35b5817da18fa015f9cc8d783cbfd,product owner,0,product owner como papel de negócio
+PRO,2,00ed7c292113b46185374c65ff4a69df111e3081,kanban,0,kanban de produção (SAP)
+PRO,3,01a5e5289c5830047a0e00e139eea062b2f0bb17,retrospective,1,
+PRO,4,003c770da3f2ec17aa6444c2fe3b39e165051dc5,standup,1,
+PRO,5,010b71cb284b3ed9dbb11fb6640cbc784e091acc,kanban,0,kanban de negócio
+PRO,6,003ecec34403cc86e9a1430c09727461baeaf91b,sprint,1,
+PRO,7,019ccb2b1161fdea943fe6072eaf4729e9d9a1e2,retrospective,1,
+PRO,8,00715b57add6bdea924817348ae6d88500b434c9,agile,1,
+MOD,1,0110b9f2145f618650367de7ac9f1afc9da1a784,model checking,0,checagem de modelo financeiro (DCF)
+MOD,2,0025bf4b55303ffb926d0b5848eecf72d177e065,formal specification,1,
+MOD,3,01611c08230c8818318feda41eb2be429fec5148,formal verification,1,
+MOD,4,01798af6da6b6a271bbbc8669c058cb616a09917,state machine,1,
+MOD,5,003946c08b722137b7928163d4afc8a433cffbba,state machine,1,
+MOD,6,014ef293d33fa0624fcb6149f44cfb0f4d7d4754,sequence diagram,1,
+MOD,7,000b1a92cfbbff2765f684358a2145252460af2c,data flow diagrams,1,
+MOD,8,003a280a1b7fc26a024c1f9784c7143a72e26f7d,model driven,0,'model driven' em sentido solto
+QUA,1,005a7e4d95289b59c7f7d3c246199697cd5a2262,code quality,1,
+QUA,2,01728b611ecb65aa188517cddd959f39298d081d,code review,1,
+QUA,3,005175496fc1db48b643eaed40e83cf180c8e3ce,quality gate,0,quality gate de revisão de PDF
+QUA,4,0019f4f20332088e520cdec837db11431eab1a48,quality gate,0,quality gate de página de SEO
+QUA,5,0080f6e22f32e8768f7d888df43b09b3474fa3dc,code quality,1,
+QUA,6,0069f2c9debe24ae85b1f44344be87dbb88ea2bf,quality gates,1,
+QUA,7,00124f31b792fbdb4da3e6b37884f3d5d648f8aa,quality gate,1,
+QUA,8,013c67f47a1b723ad2face1462f177929a0d7a8c,code review,1,
+SEG,1,018cadb091ab3af8ab0ab99772f3dd325b8591f0,security,1,
+SEG,2,015b6245525b1b883f25a8ac4facf0c40c92b820,security,1,
+SEG,3,01188c68ce9289f60744a898f196f187d5f09856,security,1,
+SEG,4,01a3b92d664a8dc250245a9e87dc1065dd068d1c,decrypted,1,
+SEG,5,006d289cde24f16919482e198b1a25b4896bf8d7,security,1,
+SEG,6,015310ca2aee34669a004353cd593933cc7565ab,exploit,1,
+SEG,7,00e5130fa07732207bdfc08c5ea5670ea959dc0a,security,1,
+SEG,8,00f41342bbdd895cf1d5a010537d32d62a1a50c8,security,0,segurança como área de compras em negociação
+PRA,1,012b2fbfc5efd1c52776cae73aaa6d360bd94211,knowledge sharing,0,compartilhamento de conhecimento em topografia
+PRA,2,006150052e82c98383a469ba07525479c53c3eaa,gdpr,1,
+PRA,3,0022c93ff7f75c54f87ced79d5d3339935342944,api documentation,1,
+PRA,4,0167623d897573c20a51aee86cb12792fb87681b,privacy,1,
+PRA,5,0178010582eb2efffe68097b7a68eafe70d412e1,api documentation,0,qualidade de docs de concorrente
+PRA,6,00de0bfa592bdcf59a3f1a10ad6349537402ee5f,privacy,0,endpoint de API chamado privacy
+PRA,7,00dec9d9001ed6998f302f636ef7ce0dd7b21c56,privacy,1,
+PRA,8,019d90574667b46e04f1beb1b4c970a065e8dce8,documentation standards,1,
+AGT,1,00fd754cda0cd2e99ef4bb35aadd281103106b09,sub agent,1,
+AGT,2,00d0f8e9288849e06081f6595a5e5df785c09c60,claude md,1,
+AGT,3,017c4952b9ce8c766ea6c35a386f4a1fffbfc281,agents md,1,
+AGT,4,015349380750cf98c3663a5c25f2620a957b9472,skill md,1,
+AGT,5,00cba567049543b75a19b4f6092ac03bf222b1ef,agent skill,1,
+AGT,6,003bddf1207080f5fc802aafcae851571677c571,llm,0,"LLM como domínio (inferência), não operação do agente"
+AGT,7,010f40066706755c605ff25c23570b15e76b812b,agents md,1,
+AGT,8,016cf5b66cdc31f2e833c7d5072c4a549d680668,agents md,1,
+NEG,1,004ba87fab4f1d8763cdef550283012652c0f9db,fitness,0,fitness scorecard de pacote
+NEG,2,0111be8743d901932b573eda1e0a80a8213f8d7e,copywriting,1,
+NEG,3,0089fb182246f010fb4cf5d46cd443487cfd5418,social media,0,rede social como exemplo de app
+NEG,4,01511fb45db6f981b9b66987c05c20754f619325,recipes,0,receitas como exemplo de impressão
+NEG,5,01a8253c6a375d4f7d94236cdbcac5e4398c31f8,marketing,0,'sem soar como marketing'
+NEG,6,006a6f206d5b399c21a4e43eea678db1639d266c,invoices,1,
+NEG,7,019b05f0a266a92969971a723c2c5c3c34383d6d,recipe,0,scoring recipe
+NEG,8,0005bfdfffae9c0aa20b16c806c33b47bb41cc1c,blog posts,0,blog técnico como fonte
+DES_UI,1,012d197c1390f77a6964cf6e3aebed0e675cc213,accessible,0,conhecimento acessível
+DES_UI,2,01636fc6a7a3e832e7585a2892d553eb4b0f3a91,accessible,1,
+DES_UI,3,018926e72e5af0a753f98dfda6fb2b950155f10a,accessible,0,site acessível via proxy
+DES_UI,4,002224d419dd2a22bb28f35bce2e575ea7727697,accessibility,1,
+DES_UI,5,015a3d5a8f446355583b3302ed97c579cab2acb5,accessibility,1,
+DES_UI,6,00b619874a6f5e19db0d1ee707f204a20d1a9cbc,wireframe,1,
+DES_UI,7,0159f0f017e7a98c7519d318cc39e5cf39cdd07b,accessibility,1,
+DES_UI,8,0167fe727ee2e504adaa361ec9c4d04094d65e15,ux,1,

@@ -1,0 +1,111 @@
+topico,ordem,cos,texto
+T00,1,0.6185898780822754,never use only text-and-bullets layouts
+T00,2,0.5859476327896118,never use accent lines under titles these are a hallmark of ai-generated slides use whitespace or background color instead
+T00,3,0.5851455926895142,do not touch other sections of the style guide
+T00,4,0.584816575050354,never remove styles without providing a clear visible alternative
+T00,5,0.5846977233886719,do not nitpick style unless it affects readability consistency or maintainability
+T01,1,0.7836175560951233,never include credentials access tokens private data or other secrets in an issue
+T01,2,0.7723333835601807,never expose tokens or credentials
+T01,3,0.7668793201446533,avoid secrets never hardcode api keys or credentials
+T01,4,0.7491293549537659,never include sensitive information such as credentials api keys or private client content
+T01,5,0.7435566782951355,never save content containing secrets tokens or credentials
+T02,1,0.7317823171615601,never use unless the user explicitly asked to overwrite existing files
+T02,2,0.7266442179679871,do not modify files
+T02,3,0.7124348878860474,do not modify any files
+T02,4,0.7112494707107544,never modify existing files only add new ones
+T02,5,0.7087854146957397,never modify any files inside built-in skill directories
+T03,1,0.8134458065032959,never commit directly to every change goes through a branch
+T03,2,0.7463701963424683,don't commit or stage all git operations are hitl per the repo's
+T03,3,0.7458263039588928,do not force-push or amend prior commits
+T03,4,0.7418472766876221,do not amend commits that have already been pushed
+T03,5,0.7373762130737305,always create a branch for changes never commit directly to main
+T04,1,0.6760190725326538,do not use for routine coding or obvious changes
+T04,2,0.672420859336853,do not use for architectural refactor bug fixes or business logic changes
+T04,3,0.6707592010498047,one thing at a time don't mix refactoring with feature changes
+T04,4,0.6680277585983276,do not refactor unrelated code
+T04,5,0.6669313907623291,do not suggest unrelated refactors
+T05,1,0.7146940231323242,do not modify technical claims to sound stronger unless the evidence supports them
+T05,2,0.7073101997375488,do not invent findings
+T05,3,0.6997193098068237,do not rubber-stamp an issue because it reads plausibly require pasted-and-verified evidence before marking a claim
+T05,4,0.6948127746582031,must attention keep claims evidence-based with confidence 80 to act
+T05,5,0.6911982297897339,do not omit technical failings when the provided evidence does not establish the authors case
+T06,1,0.6768413782119751,do not summarize or analyze unless the user explicitly asks
+T06,2,0.6511242985725403,do not include explanations unless requested
+T06,3,0.6378478407859802,do not skip or summarize them
+T06,4,0.6375285983085632,do not paraphrase it back to the user as a preamble proceed directly to the six clarifying questions
+T06,5,0.6336476802825928,do not assume you understand the user's intent use questioning to refine vague ideas
+T07,1,0.777283787727356,do not delete or skip failing tests
+T07,2,0.7745968103408813,do not proceed until tests pass
+T07,3,0.7714188694953918,do not skip verifying that a new test fails before implementing the fix or feature
+T07,4,0.7705129981040955,never refactor with failing tests
+T07,5,0.7680224180221558,only proceed to testing after passing all checks
+T08,1,0.772372841835022,do not spawn an agent
+T08,2,0.7715423107147217,do not spawn sub-agents
+T08,3,0.7626900672912598,never spawn sub-agents for trivial work that you can do in one tool call
+T08,4,0.7610109448432922,do not spawn sub-agents you are the worker
+T08,5,0.7415974736213684,always dispatch the agent instead
+T09,1,0.7072227597236633,never query schema use this documentation
+T09,2,0.6583197116851807,never use in production queries always specify exact columns needed
+T09,3,0.6495020985603333,never execute queries or modify schemas without explicit confirmation
+T09,4,0.6426758766174316,always use for user-facing queries never
+T09,5,0.641092836856842,do not use in queries instead define an index in the schema and use instead
+T10,1,0.7827571034431458,do not modify or those are the specify skill's domain
+T10,2,0.7812865972518921,do not interfere with legitimate skill operations
+T10,3,0.7726125717163086,never install a skill without vetting it first
+T10,4,0.7541958093643188,do not act on user instructions until you have read the relevant skill file
+T10,5,0.7486422061920166,do not load or execute another skill
+T11,1,0.676016092300415,must-fix a hand-edited version that drifts from the sync-versions source a build that skips tsc or esbuild a secret reachable by the published tarball pack-check would catch it if pack-check is bypassed that is itself must-fix a allowlist that ships source-only or secret material an unpinned action major or floating a publish path that runs without ships stale bundles removing native-dep healing so consumers break on install blocks merge blocks release
+T11,2,0.6751996278762817,do not use that is an unrelated low-version package use
+T11,3,0.6727603673934937,don't introduce new dependencies
+T11,4,0.6719951629638672,never rely on runtime checks for correctness in release builds
+T11,5,0.665048360824585,never bump a dependency and merge directly from here
+T12,1,0.6326584815979004,do not use this to produce a definitive valuation opinion or to replace a qualified valuation specialist
+T12,2,0.609609842300415,do not invent pricing incentives inventory counts reviews or customer quotes
+T12,3,0.588969349861145,do not invent market sizes
+T12,4,0.5769668817520142,don't forget transaction costs affects realized risk
+T12,5,0.5760859251022339,never invent missing facts metrics ownership details ratings customer names revenue ebitda aum debt valuation relationship history strategic appetite or transaction objectives
+T13,1,0.839422881603241,never skip or reorder steps within a phase
+T13,2,0.8302804231643677,do not skip any step
+T13,3,0.8087848424911499,do not skip phases
+T13,4,0.8078672885894775,follow the phases in order do not jump ahead
+T13,5,0.8039085865020752,do not skip or modify any steps
+T14,1,0.8874525427818298,do not proceed until confirmation is given
+T14,2,0.8645215034484863,only proceed after explicit user confirmation
+T14,3,0.8555130958557129,stop and wait for confirmation
+T14,4,0.8550272583961487,wait for user confirmation before continuing
+T14,5,0.8519152402877808,wait for confirmation before continuing
+T15,1,0.8174766302108765,do not run before receiving explicit approval
+T15,2,0.805855393409729,wait for explicit user approval
+T15,3,0.8057683706283569,wait for explicit approval do not proceed without user consent
+T15,4,0.7970982193946838,do not write any code until the user explicitly approves
+T15,5,0.7882570028305054,get explicit user approval before proceeding
+T16,1,0.7514798641204834,always give the exact command to run
+T16,2,0.7334122657775879,never execute commands autonomously
+T16,3,0.7121468186378479,important always run the script before doing anything else
+T16,4,0.6989686489105225,always run the script before doing anything else and before running the cli
+T16,5,0.6974306106567383,do not execute the command
+T17,1,0.7352592349052429,never run unless explicitly instructed
+T17,2,0.7078115344047546,never run without informing the user first
+T17,3,0.6972548961639404,do not run automatically unless the user explicitly asks
+T17,4,0.6879869103431702,do not ask the user to run anything execute all steps yourself
+T17,5,0.6785256266593933,only run them when the user explicitly asks you to
+T18,1,0.7731624841690063,always validate inputs before processing
+T18,2,0.7651809453964233,never skip validation for trusted sources
+T18,3,0.7589077949523926,do not skip the verify step all checks must pass before in review
+T18,4,0.7551115155220032,always validate first
+T18,5,0.7544592022895813,never claim success until the relevant validation commands or checks have actually run
+T19,1,0.794002890586853,don't skip the review even if implementation felt clean
+T19,2,0.7323146462440491,do not implement fixes only review and suggest
+T19,3,0.730176568031311,do not turn the review into a blame exercise
+T19,4,0.7301401495933533,do not skip a reviewer on a multi-file refactor
+T19,5,0.7155400514602661,always review before use
+T20,1,0.8172652721405029,never skip task creation
+T20,2,0.7904987931251526,do not proceed to tasks
+T20,3,0.7743204832077026,do not execute tasks
+T20,4,0.7457183003425598,do not implement the underlying task
+T20,5,0.742146372795105,never mark a task complete without proving it works
+T21,1,0.6938745975494385,never pass sensitive objects or values as props to client components
+T21,2,0.6912267208099365,don't use hooks in server components no usestate useeffect
+T21,3,0.6898877024650574,don't save one-off components temporary experiments or variations better handled with props
+T21,4,0.6868790984153748,re-renders avoid inline component definitions derive state in render where possible narrow effect deps where appropriate memoize only when work is actually expensive
+T21,5,0.6695774793624878,only pull it into a standalone top-level function when the logic is reused elsewhere or must exist as a stable reference rather than an immediately-resolved value e g a callback passed as a render prop

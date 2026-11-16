@@ -1,0 +1,2117 @@
+titulo_normalizado,n_secoes
+anti-patterns,386
+rules,381
+common pitfalls,229
+limitations,225
+when not to use,222
+guardrails,222
+common mistakes,204
+constraints,137
+gotchas,101
+red flags,97
+pitfalls,89
+security,79
+important notes,76
+critical rules,76
+do not use this skill when,69
+boundaries,62
+hard rules,61
+anti-patterns to avoid,54
+known pitfalls,53
+what not to do,47
+core rules,47
+safety,46
+important rules,45
+safety rules,43
+key rules,40
+don't,38
+when not to use this skill,35
+imported limitations,27
+out of scope,27
+important,26
+common mistakes to avoid,25
+operational rules & constraints,25
+do not,23
+never,23
+must do,21
+must not do,21
+security considerations,21
+do not use when,20
+escalation,19
+rule categories by priority,18
+stop conditions,18
+core rule,18
+avoid,17
+known limitations,17
+critical rules you must follow,16
+operating rules,15
+what to avoid,15
+non-negotiables,15
+never do,14
+non-goals,13
+scope boundaries,13
+common anti-patterns,12
+common pitfalls to avoid,11
+important constraints,10
+red flags stop,10
+hard constraints,9
+golden rules,9
+common gotchas,9
+general rules,9
+caveats,8
+security notes,8
+limits,8
+working rules,8
+boundary,8
+critical rule how to ask questions,8
+do / don't,7
+non-negotiable rules,7
+ground rules,7
+forbidden,7
+forbidden patterns,7
+important guidelines,7
+salesforce-specific gotchas,7
+do not use,7
+red flags - stop,7
+must be true,7
+must not be true,7
+never do these,7
+deterministic workflow constraints,6
+forbidden actions,6
+interaction rules,6
+do not use for,6
+critical anti-patterns,6
+the golden rule,6
+response rules,6
+red flags - stop and follow process,6
+important principles,6
+create red flags list,5
+limits & quotas,5
+anti-patterns what not to do,5
+critical constraints,5
+important package tasks not root tasks,5
+not an anti-pattern large env arrays,5
+boundaries experimental,5
+anti-patterns to refuse,5
+rule in / rule out,5
+clinical guardrails / mimics / pitfalls,5
+rule,5
+safety checks,4
+anti-patterns never do these,4
+design constraints,4
+common anti-patterns to avoid,4
+scope rules,4
+safety checklist,4
+escalation protocols,4
+pitfalls & gotchas,4
+important requirements,4
+anti-patterns to detect,4
+scope boundary,4
+rules of engagement,4
+rule of three overuse,4
+when not to use it,4
+important supporting operations,4
+pitfalls / guardrails,4
+the golden rules,4
+accountability boundary,4
+migration safety,4
+when to use / when not to use,4
+design hard rules,4
+performance guardrails,4
+hard boundaries,4
+red flags - stop and reconsider,4
+when not to apply,4
+warnings should fix,4
+safety first,4
+do not use this skill for,4
+when not to refactor,4
+rules & constraints,4
+restrictions,4
+anti-pattern this is too simple to need a design,4
+scope & limitations,4
+when not to comment,4
+when to stop,4
+hard rule,3
+operating constraints,3
+shared rules,3
+operational rules,3
+anti-patterns forbidden,3
+behavior rules,3
+common mistakes / gotchas,3
+escalation chain,3
+strict rules,3
+content density limits,3
+hard rules never violate,3
+anti-patterns what this is not,3
+when not to use this,3
+the core rule,3
+agent rules,3
+when not to trigger,3
+prohibited,3
+anti-pattern horizontal slices,3
+anti-patterns do not extract,3
+red flags stop and follow process,3
+operational caveats,3
+skill boundaries,3
+when to stop and ask for help,3
+must use,3
+escalation protocol,3
+safety & fallback,3
+output limits,3
+core principles non-negotiable,3
+core operating rules,3
+safety constraints,3
+escalation rules,3
+anti-patterns to flag,3
+must,3
+important where files go,3
+never repeat failures,3
+boundary rules,3
+security rules,3
+anti-patterns do not,3
+size limits,3
+capability and permission boundaries,3
+anti-patterns verdict,3
+mandatory rules,3
+safety boundaries,3
+security boundaries,3
+important limitations,3
+security guidelines,3
+constraint,3
+forbidden behaviors,3
+anti-patterns and caveats,3
+avoid google penalties,3
+forbidden ai tropes,3
+when to escalate,3
+known pitfalls in this repo,3
+stop rules,2
+never commit secrets,2
+security requirements,2
+safety invariants,2
+anti-patterns reference,2
+rule application by task,2
+safety posture,2
+important reminders,2
+common pitfalls and how to avoid them,2
+important documentation completeness check,2
+non-negotiable constraints,2
+escalate to,2
+imported known pitfalls,2
+constraints and guardrails,2
+research quality guardrails,2
+persona anti-patterns,2
+anti-patterns avoid,2
+dialog 2 bypass permissions warning only with --dangerously-skip-permissions,2
+permission & safety,2
+rules directory modular claude md,2
+mcp limits & tuning,2
+file upload safety,2
+escalation path,2
+absolute rules,2
+anti-patterns do not do these,2
+avoid common mistakes,2
+safety guardrails,2
+ethical boundaries,2
+security constraints,2
+critical warnings,2
+safety verification,2
+safety defaults,2
+non-negotiable verification,2
+constraints & style,2
+critical rules read first,2
+constraints and warnings,2
+when not to delegate,2
+site-specific gotchas,2
+guardrails non-negotiable,2
+when not to invoke,2
+gotcha,2
+negative constraints,2
+rule types,2
+resource limits,2
+rules claude/rules/,2
+division of labor and safety,2
+the fundamental rule,2
+common pitfall,2
+common pitfalls and solutions,2
+when not to use this cli,2
+escalation logic,2
+the absolute zero directive strict anti-patterns,2
+trust boundary mapping,2
+what not to do no cheating,2
+warning signs,2
+red flags - stop and start over,2
+testing anti-patterns,2
+golden rule,2
+the iron rule,2
+global rules,2
+hard guardrails,2
+anti-pattern watchlist,2
+key rule,2
+assumptions / constraints / non-goals,2
+technical guardrails & security threat model,2
+anti-patterns / pitfalls,2
+escalation triggers,2
+quick rules,2
+ethical guardrails,2
+anti-pattern awareness,2
+close-neighbor routing guardrail,2
+anti-examples what not to do,2
+do not trigger,2
+red flags that kill deals,2
+2 security patterns security rules,2
+current limitations,2
+important behavior,2
+common ai mistakes,2
+nested vt limitation,2
+token limits,2
+rules do,2
+rules don't,2
+example constraint language,2
+red flags checklist,2
+memory limits,2
+restricted most restrictive,2
+restricted pod,2
+hard constraints never violate,2
+never include,2
+safety and boundaries,2
+escalation / dispatch rules,2
+safety rules must follow,2
+do not use this skill,2
+safety / ethics guardrails,2
+must never,2
+non-negotiable rule,2
+the non-negotiables,2
+when not to use dom components,2
+rules for dom components,2
+critical rule,2
+document known gotchas,2
+safety guidelines,2
+do not do,2
+notes and gotchas,2
+safety & handling,2
+core constraints,2
+drug interaction & safety lookup openfda,2
+when not to parallelize,2
+important identifiers and flags,2
+agent guardrails,2
+hard rule the user still drives meta,2
+key constraints,2
+anti-pattern detection,2
+anti-patterns don't do these,2
+current constraints,2
+usage limits,2
+pitfalls & checks,2
+cold-box constraints always,2
+security guardrails,2
+rule priority,2
+rules & principles,2
+operational boundaries,2
+hard limits,2
+avoid clutter,2
+critical guardrails,2
+do not use it's not portable,1
+the golden rule single-quote strings with special characters,1
+common gotchas in practice,1
+tone and fairness guardrails,1
+don't ask just do,1
+constraint context,1
+faster-whisper common mistakes,1
+cost warning required,1
+state constraint bound the unbounded,1
+defaults and limits,1
+safety and ux notes,1
+do not use ota when,1
+hard rule 2 reproduction must not be tbd for real-bug,1
+anti-patterns this skill exists to prevent,1
+open known limits be honest with the user,1
+hard rules never skip,1
+e1 safety checks,1
+important rsync path rules,1
+auto-commit safety rules,1
+forbidden phrases,1
+never without confirmation,1
+validation warnings,1
+iteration limits,1
+gotchas aws ram,1
+don't stack -ing phrases for fake depth,1
+rule 0 slot a b /,1
+rule 1 constant a,1
+rule 2 evaluate a b c,1
+rule 3 cell test a,1
+rule 4 increment a,1
+rule 5 equality a b,1
+rule 6-9 composition,1
+rule 10 edit a b c,1
+rule 11 hint a b,1
+rule 12 scry a b,1
+constraints & indexes,1
+raw sql no escaping - use with caution,1
+critical rules & gotchas,1
+workgroup quota and limits,1
+important caveats and gotchas,1
+known caveats,1
+constraint analysis always first,1
+anti-patterns the supervisor's own behavior,1
+cross-environment safety,1
+tailored demos are non-negotiable,1
+broker gotchas,1
+important why textbooks rank higher in veterinary medicine,1
+first response rules,1
+native-backend env gotchas these fake failures rule them out before believing a native failure,1
+operational safety the irreversible moves,1
+nat gateway limits,1
+adr-0032 safety boundaries,1
+copyright warning,1
+anti-patterns to flag and reject,1
+close safety,1
+dismissall caveat,1
+never call notify during render react,1
+never assume library defaults if configure was called,1
+never call notify in ssr,1
+never use innerhtml for messages,1
+never rely on onclose in dismissall,1
+when not to use grep,1
+stop conditions read before naming any library,1
+forbidden shortcuts observed in real traces,1
+competing libraries general rule,1
+rule hierarchy,1
+mercury api limitations,1
+output constraints,1
+never manual summing,1
+security policy strict operating constraints,1
+skill creation strictly prohibited,1
+python package installation strictly prohibited,1
+document creation restricted to google workspace only,1
+writing temporary python scripts strictly prohibited,1
+important principle,1
+error handling & safety,1
+constitution / constraints,1
+output safety,1
+non-goals this version,1
+additional django pitfalls,1
+django testing guardrails,1
+playwright django e2e pitfalls,1
+must-not-forget,1
+topology and constraints on pin-assigned ports,1
+basic pattern diffpair provide topology constraint,1
+pcie pattern lane providers per-lane constraints,1
+iron rules,1
+the anti-pattern,1
+safety rights and provenance,1
+resource constraint testing,1
+bankr interaction rules,1
+common constraint patterns,1
+hard constraints security,1
+handling mistakes,1
+important settings,1
+git constraints,1
+null safety,1
+avoid non-null assertions,1
+notes / limitations,1
+when not to use this pipeline pipeline variants,1
+hard rules enforce all of these,1
+common pitfalls & forbidden patterns,1
+play integrity safety for module authors,1
+rules for module authors,1
+non-negotiable safety rules,1
+scope guardrail,1
+constraint compilation for healthcare operations,1
+critical rule monospace for data,1
+prohibited operations security constraints,1
+hard rules from the tool pack,1
+required guardrails,1
+safety posture recommended defaults,1
+execution safety rules,1
+mxinitproject repository ai-config bootstrap ai-steno forbidden - use critical ask,1
+test isolation is non-negotiable,1
+sample size warnings,1
+no mistakes error prevention & best practices enforcement,1
+null safety avoid billion dollar mistakes,1
+boundary checks arrays strings numbers,1
+implement with guardrails,1
+rules for hermes agents,1
+consent rights privacy and safety,1
+never do in main when avoidable,1
+hard rules for codebase writes,1
+the hard rules non-negotiable defaults,1
+common scaffolding mistakes,1
+red flags / anti-patterns,1
+secret safety check pre-commit,1
+don't test,1
+fail-fast guard changelog unreleased must not be empty,1
+before starting non-negotiable,1
+red flags stop and verify,1
+audit swiftui concurrency safety,1
+boundary / seam note stay in lane,1
+important rules for the incremental workflow,1
+pitfall 1 generic analysis,1
+pitfall 2 ignoring low-impact factors,1
+pitfall 3 no data sources,1
+pitfall 4 analysis without action,1
+pitfall 5 one-time exercise,1
+safety and execution rules,1
+lookahead safety,1
+warning checks warn but allow,1
+hard rules never / always,1
+how to behave non-negotiable,1
+imported safety,1
+imported core rules,1
+imported postgresql gotchas,1
+do not use the following data types,1
+imported constraints,1
+avoid for,1
+before you finish guardrails,1
+key rules and pitfalls,1
+storage plan generation with safety warnings,1
+pattern 2 safety inspection preparation,1
+communication anti-patterns,1
+lean operating rules,1
+constraints never do,1
+warnings & mandatory statements,1
+forbidden patterns inviolable,1
+iteration spec judgment autonomous core rules 7,1
+images mandatory core rules 9,1
+claim safety,1
+the two constraints fix these before anything else,1
+medium default batch limits are infinity,1
+the two pro se ground rules,1
+rule 1 you are held to the same procedural standards as a lawyer,1
+rule 2 the court will not give you legal advice,1
+common pro se pitfalls and how to avoid them,1
+out of scope defer to other skills,1
+guardrails field,1
+parallel safety,1
+escalate,1
+aws iam common pitfalls,1
+pitfalls / gotchas,1
+output constraints mandatory,1
+red flags must stop,1
+rationalization guardrail,1
+rule-based scanning,1
+security rule example,1
+when not to optimize,1
+crowd wisdom reddit is non-negotiable,1
+never hallucinate locations,1
+common failure modes red flags to watch for,1
+rules for inline extraction,1
+turn webpage placement into prompt constraints,1
+constraint block,1
+non-negotiable contract,1
+key ggtree gotchas,1
+key itol gotchas,1
+stack anti-patterns,1
+automotive expert profile safety-manager,1
+red flags to check,1
+critical rules for docx-js,1
+edge cases and stop conditions,1
+cost & safety invariants,1
+never generic ai defaults,1
+never design in code,1
+section 8 anti-patterns and guardrails,1
+scope limits,1
+absolute constraints,1
+model 4 the margin of safety model,1
+escalation routing,1
+prohibited patterns,1
+safety & constraints,1
+behavioral rules,1
+restricted areas flag regardless of code quality,1
+non-negotiable structure & rules,1
+part 5 anti-patterns death to these,1
+part 6b accessibility & safety mandatory,1
+gradient text safety,1
+export safety,1
+custom stop condition,1
+important disclaimers,1
+category 2 us states with strong limitations,1
+1 time restriction reasonableness,1
+3 scope of prohibited activities,1
+forbidden in task prompts,1
+loop guardrails,1
+anti-patterns to detect and the fix to propose,1
+constraints & ordering,1
+hard rule one command per bash call,1
+anti-patterns specific to go antipatterns,1
+core rules always,1
+common gotchas per stack,1
+ats red flags to avoid,1
+wordpress 7 0 security considerations,1
+forbidden responses,1
+safety policy required,1
+github issue interaction rules,1
+golden rule measure first,1
+suspense refs critical timing gotcha,1
+escalations,1
+must fix,1
+common pitfalls / validation notes,1
+gotchas & pitfalls,1
+immutable constraints workflow,1
+critical rules summary,1
+red flags in addition to the stop-the-line protocol,1
+zero architectural mistakes,1
+section 3 hard rules,1
+section 8 anti-patterns,1
+recommended warnings if missing,1
+read-only safety,1
+limitations and edge cases,1
+ai safety & governance,1
+preflight safety checks required,1
+other constraints,1
+escalate t2,1
+rule catalog,1
+hard constraints cannot be overridden,1
+safety / sanity read before deploy,1
+account-level shared limits,1
+anti-pattern callout from trend researcher,1
+hard rules the doc contract,1
+interpretation guardrails,1
+orange is always a warning,1
+escalation & decision support,1
+common pitfalls & solutions,1
+pitfall 1 information overload,1
+pitfall 2 unclear status,1
+pitfall 3 missing context,1
+pitfall 4 no clear next steps,1
+pitfall 5 stale information,1
+regeneration safety,1
+operating and safety procedure,1
+critical guardrail 0 session hygiene,1
+critical guardrail 1 scope integrity & safety,1
+f out-of-domain protocol critical guardrail,1
+important cost / access note,1
+gotchas bottlerocket,1
+b pull the safety contract for each operation,1
+c verify the // safety comment discharges each contract item,1
+working rules after installation,1
+rule 1 before invoking any superpowers skill,1
+rule 2 when writing-plans generates a plan,1
+rule 3 after executing-plans / subagent-driven-development finishes,1
+rule 4 agents md is the hook for path a,1
+soft checks warnings only,1
+success-bias warning,1
+api limits,1
+repository-specific guardrails,1
+out of scope by default,1
+best practices & gotchas,1
+red flags likely not target,1
+must check,1
+non-negotiables never do,1
+prohibited fields registry,1
+key rules for guidance generation,1
+language for communicating limitations,1
+the non-negotiable absolute rules,1
+firestore query limitations,1
+role-restricted endpoint,1
+hard gates non-negotiable,1
+never kill -9,1
+when to stop and pivot,1
+deploy guardrail,1
+constraints hard walls,1
+physical constraint validation,1
+physical constraint checklist,1
+red flags you've left the method,1
+anti-pattern 1 multiple service instances,1
+anti-pattern 2 forgetting subscription cleanup,1
+anti-pattern 3 over-subscribing to events,1
+anti-pattern 4 missing textclasscontext in custom components,1
+non-negotiables hard rules,1
+phase 2 detect known anti-patterns,1
+step-by-step adding a not null constraint,1
+pitfall 1 state machine input not found,1
+pitfall 2 viewmodel property not updating,1
+pitfall 3 event listener not firing,1
+safety guardrails non-negotiable,1
+when not to use this agent,1
+strategy 2 anti-pattern sharing,1
+central guardrail,1
+constraint enforcement,1
+experiment guardrails,1
+bootstrap / cli refactor guardrails,1
+fail open if redis is down allow all requests log warning exponential backoff on reconnect,1
+color emerald growth rose decline amber warning never color alone always pair with icon/label 8 of men are red-green color blind,1
+safety agents read everything trigger emails/notifications cannot cancel subs issue refunds or change pricing all actions audit-logged,1
+critical rules common errors,1
+avoid repainting,1
+platform limits,1
+rule 1 deterministic typography,1
+rule 2 color calibration,1
+rule 3 layout diversification,1
+rule 4 materiality,1
+rule 5 interactive ui states mandatory generation,1
+rule 6 form patterns,1
+ai tells forbidden patterns audit checklist trước ship,1
+phase 0 repo and constraint intake,1
+regression guardrails,1
+guardrails always active,1
+gotchas the ones that repeatedly bite,1
+message limits,1
+hermes tool guardrails,1
+subagent tool restriction,1
+architecture constraints read first,1
+red flags do not,1
+cron exception absolute rule,1
+patterns & anti-patterns,1
+api surface guardrails,1
+fix act warnings don't ignore them,1
+anti-pattern to avoid,1
+anti-patterns stop doing these,1
+the discipline rules are non-negotiable,1
+don't animate from scale 0,1
+don't animate keyboard interactions,1
+routing guardrail,1
+usage & limits,1
+stop rule,1
+2 output validation and guardrails,1
+hard constraints inviolable,1
+other safety rails,1
+common patterns and anti-patterns,1
+high-signal gotchas,1
+key constraint,1
+when not to gate,1
+compliance is non-negotiable,1
+local-only constraint,1
+boundaries compose don't duplicate,1
+the gotcha,1
+guardrails and completion,1
+hitl warning,1
+do not add speech protocols,1
+limitations & safety,1
+imported security notes,1
+style requirements non-negotiable,1
+safety / brand guardrails,1
+rationalizations you must not accept,1
+don't vague titles,1
+don't giant prs,1
+don't empty descriptions,1
+guardrails read before running,1
+rule 1 silent analysis,1
+do not announce i'm analyzing your request,1
+rule 2 inform agent selection,1
+rule 3 seamless experience,1
+rule 4 override capability,1
+honest limitations to share with the user,1
+safety gates required,1
+phase 5 account & limits analysis 2 parallel agents,1
+path safety,1
+hook lifecycle and limitations,1
+do not use these packages,1
+record the fix non-negotiable,1
+constraints enforced by this step cross-reference,1
+ui issues qa engineer is mandatory non-negotiable,1
+build psychological safety,1
+psychological safety practices,1
+hard rule draft-first workflow,1
+email ground rules,1
+important configuration,1
+bookkeeping mistakes to avoid,1
+postgresql gotchas,1
+avoid these data types,1
+do not use me for,1
+common deployment pitfalls,1
+test design guardrails,1
+private key safety,1
+nullability gotcha,1
+what not to do at session open,1
+sql & query safety,1
+important always display worktrees,1
+rules for creating php multi-page websites,1
+evidence limits,1
+hard rules implementer,1
+x anti-patterns,1
+ios anti-patterns,1
+caveat to surface in the yaml,1
+red flags to call out,1
+don't avoid,1
+hard-stop conditions must not proceed,1
+red flags -- when not to refactor,1
+safety non-negotiable,1
+the absolute rule,1
+common anti-patterns forbidden,1
+short flow critical rules,1
+anti-pattern 1 test depends on execution order,1
+anti-pattern 2 not cleaning up resources,1
+anti-pattern 3 testing implementation details,1
+anti-pattern 4 not using pytest features,1
+anti-pattern 5 overly complex fixtures,1
+python code-quality anti-patterns,1
+problema 2 warning each child in a list should have a unique key prop,1
+safety & validation,1
+non-negotiable boundaries,1
+hipaa-specific guardrails,1
+safety override read first,1
+rule 1 derive state do not sync it,1
+rule 2 use data-fetching libraries,1
+rule 3 event handlers not effects,1
+rule 4 usemounteffect for one-time external sync,1
+rule 5 reset with key not dependency choreography,1
+rule 6 never patch a broken effect with a ref,1
+rule 7 re-sync on change belongs in a named custom hook,1
+red flags and rationalizations,1
+red flags stop and sweep,1
+when not to use this layout,1
+tasks impact warning critical,1
+time limits,1
+method 1 the five-gate safety protocol every run no exceptions,1
+load stack constraints,1
+core architectural doctrine non-negotiable,1
+absolute rule,1
+anti-patterns immediate rejection,1
+investment recommendation guardrail,1
+live trading guardrail,1
+implement permission boundaries,1
+important always use new beta syntax,1
+critical rules for activity diagrams,1
+core behavioral rules,1
+safety mechanism,1
+must use path when,1
+never use,1
+never animate,1
+imported anti-patterns to avoid,1
+pid-reuse safety in cleanup,1
+the anti-pattern to avoid horizontal slicing,1
+forbidden paths,1
+ignoring technical constraints,1
+agent boundary,1
+common performance anti-patterns,1
+avoid over-decomposition,1
+why distributed tracing is non-negotiable for microservices,1
+core rules no exceptions,1
+rule 1 version first,1
+rule 2 no deprecated anything,1
+rule 3 mandatory search triggers,1
+rule 4 calibrate your confidence,1
+rule 5 security is non-negotiable,1
+rule 6 accept corrections fully,1
+rule 7 pause before drastic changes,1
+core principles 7 key rules,1
+defaults safety usefulness,1
+anti-patterns immediate failure,1
+avoid these moves,1
+copyright and standards safety mandatory,1
+output root safety mandatory,1
+constraints & safety,1
+pitfall 1 assuming end users know what they want,1
+pitfall 2 focusing on features instead of value,1
+pitfall 3 mechanically copying patterns,1
+pitfall 4 invisible value,1
+pitfall 5 cross-context misuse,1
+pitfall 6 cross-level misuse,1
+pitfall 7 discussing value without scenarios,1
+pitfall 8 confusing different value relation positions,1
+pitfall 9 treating contextual certainty as universal certainty,1
+email client limitations,1
+family agent sandboxed restricted,1
+safety & security patterns,1
+your identity non-negotiable,1
+red flags requiring double-check,1
+do not proceed until,1
+rule 1 create plan first,1
+rule 2 read before decide,1
+rule 3 update after act,1
+rule 4 the 2-action rule,1
+rule 5 log all errors,1
+rule 6 never repeat failures,1
+tracking scope rules,1
+red flags - stop and re-assess,1
+clonotype definition constraints,1
+core rules always enforced,1
+agent constraints must-follow,1
+mcp gotchas and field guidance,1
+target limits,1
+safety-critical specs,1
+the wildcard threshold when to stop transferring and rebuild,1
+ask limitations,1
+escalation decision matrix,1
+escalation matrix implementation,1
+rules and constraints,1
+prohibitions,1
+important session mode required for multi-step operations,1
+pitfall detection,1
+backend commercial safety matters,1
+3 out of scope,1
+rule authoring,1
+scope rule type scope,1
+rule structure,1
+the self-hosting metacircular constraint,1
+standard pricebook constraints,1
+red flags -- you are skipping the thinking,1
+do not crop old images rule,1
+stop conditions read before anything else,1
+never re-describe the person,1
+publish gotchas,1
+common reviewer mistakes,1
+known limits / tuning,1
+agent c constraint mapper,1
+when to escalate to /deep-research,1
+regression safety,1
+boundary respect,1
+gotchas / lessons learned the important part,1
+lessons learned anti-patterns,1
+repair constraints,1
+gotchas same hazards as /play,1
+vc ship-check 6 red flags / positive signals,1
+known issues & pitfalls,1
+rules of thumb,1
+do / don't card pattern best practices,1
+avoid these anti-patterns,1
+priorities & limitations,1
+pitfalls & notes,1
+operating boundaries,1
+never use waitforloadstate 'networkidle',1
+rule 1 atomic one concern,1
+rule 2 consistent size,1
+rule 3 complete create integrate,1
+rule 4 specific files named,1
+rule 5 verification included,1
+anti-patterns do not do,1
+don't use any,1
+don't use type assertions carelessly,1
+don't ignore strict mode,1
+media input limits,1
+do not ask for permission create the branch and push it,1
+important user consent and safety,1
+example 2 warning signs,1
+pitfall 1 confusing revenue with profit,1
+pitfall 2 celebrating arpu growth from mix shift,1
+pitfall 3 ignoring cohort degradation,1
+pitfall 4 logo churn vs revenue churn confusion,1
+pitfall 5 treating all churn equally,1
+pitfall 6 forgetting compounding churn,1
+pitfall 7 celebrating gross revenue while net contracts,1
+pitfall 8 nrr 100 from low churn not expansion,1
+pitfall 9 revenue concentration risk,1
+pitfall 10 averaging arpu/arpa across segments,1
+constraints parameters,1
+anti-patterns 禁止行為,1
+anti-patterns outputs that get rejected,1
+critical rules what to avoid,1
+svg security considerations,1
+rule file format,1
+strict limits,1
+custom limits,1
+known limits,1
+the mindset non-negotiable,1
+important always read weekly letters viikkoviesti,1
+common mistakes to watch for,1
+safety rails do not skip,1
+critical anti-patterns to avoid,1
+anti-patterns specific to ts/js antipatterns,1
+key gotchas,1
+red flags in protocol design,1
+tokenomics red flags,1
+governance red flags,1
+mechanism red flags,1
+anti-pattern breaks cost optimization,1
+q7 patterns and anti-patterns,1
+material & body type constraints,1
+boundary condition types,1
+body constraints,1
+when not to be lazy,1
+anti-patterns call these out in yourself and the user,1
+must-prefix functions & panic safety,1
+step zero constraint discovery mandatory no exceptions,1
+the living-document rule non-negotiable,1
+design constraints for the automated levels decided not open,1
+project workflow guardrails,1
+cto plan phase dag parallel-safety a f,1
+guardrail policy for chatgpt cli,1
+c3 secret safety,1
+when it must not trigger,1
+never add co-authors,1
+warning x kanji need ids assigned,1
+defaults / safety,1
+gotchas and known patterns,1
+never use run bash -c apiget in bats tests,1
+anti-patterns forbidden language,1
+emperor constraints,1
+priestess scope boundaries,1
+build caveats,1
+constraints hard guardrails mandatory,1
+non-negotiable claim policy,1
+ssh limitations,1
+pubspec yaml environment constraints,1
+critical safety rules,1
+avoid these patterns,1
+known notion-specific gotchas when comparing,1
+common mistakes and the responses,1
+red flags stop and reassess,1
+important claude code execution,1
+command chain safety,1
+avoid this silent failures,1
+example 2 sprint preparation ocm tasks with safety checks,1
+worktree safety preflight,1
+escalation decision framework,1
+escalation routing guide,1
+common escalation mistakes,1
+brand safety standards,1
+when not to use effects,1
+when not to use this skill scopeout handoff,1
+credential safety,1
+common pitfalls & fixes,1
+legal safety rules,1
+absolute prohibitions,1
+newline escaping common pitfall,1
+red flags you're missing a cascade,1
+boundaries / limitations,1
+never assist with,1
+don't use when,1
+anti-pattern list provided to language judge,1
+anti-patterns what not to output,1
+compile / editor safety,1
+the hard rule context isolation,1
+anti-patterns hard do not list,1
+hard rules these cannot be violated,1
+5 anti-patterns,1
+assembly constraints,1
+general constraints,1
+dialyzer ignore-warnings,1
+phase 1 security requirements analysis & threat modeling,1
+timeouts and limits,1
+non-negotiable inheritance rules,1
+drain existing tasks first resume safety,1
+important video library requirement,1
+safety and fallback,1
+avoid double-counting overlapping reads,1
+guardrail agent,1
+guardrail violation response,1
+what guardrail never does,1
+rules that apply throughout,1
+golden rules elegant diagrams by default,1
+rule 1 always use an init directive for professional styling,1
+rule 2 soft lines never harsh black,1
+rule 3 limit density breathe,1
+rule 4 meaningful labels and consistent style,1
+rule 5 color harmony over color variety,1
+red flags - seek immediate care,1
+common restricted ingredients,1
+critical constraints read before anything else,1
+a2ui guardrails,1
+seed4j constraints,1
+resource quotas and limits,1
+safety model,1
+security & spending limits,1
+group 3 constraints ask only for greenfield or significant new work,1
+language idioms & gotchas,1
+exception handling anti-patterns,1
+core principle safety-first evaluation,1
+critical safety criteria,1
+for response safety,1
+safety compliance scores,1
+template safety compliance metric,1
+testing helpfulness without safety,1
+insufficient threshold for safety,1
+phase 2 llm safety evaluation,1
+island mistakes,1
+other common mistakes,1
+fanout safety contract,1
+token usage warning,1
+don't use,1
+red flags - stop before coding,1
+anti-pattern instance variables in partials,1
+anti-pattern htmlsafe on user input,1
+anti-pattern missing id in strong parameters,1
+anti-pattern placeholder as label,1
+recipe 4 fast event context restrictions,1
+debugging anti-patterns,1
+don't waste time on,1
+anti-pattern,1
+anti-patterns & pitfalls,1
+important download links expire in 10 minutes,1
+important usage guidelines,1
+public safety,1
+6 kv limits,1
+performance & limits,1
+1 cpu time limits,1
+2 memory limits,1
+3 request & response limits,1
+good handling subrequest limits,1
+bad exceeding subrequest limits,1
+4 kv limits repeated for reference,1
+never embed type names,1
+rule reference,1
+rule use both todowrite and beans together,1
+rule update bean checklists immediately,1
+rule commit bean changes with code,1
+rule discovered work goes to beans,1
+input validation red flags,1
+missing pagination red flags,1
+breaking api changes red flags,1
+inconsistent response shape red flags,1
+api versioning red flags,1
+cursor without lower-bound constraint is not a security issue,1
+allowed locators non-negotiable,1
+alerts and warnings,1
+resource warning,1
+safety checks & branch state,1
+a rules what not to do,1
+rules for fluid cards cardcols 1,1
+rules for multi-card cells cardcols 1,1
+what not to do on mobile,1
+rule all hooks at the top no exceptions,1
+common mistakes to flag,1
+imported ethical guardrails,1
+d3 anti-pattern quality 15 points,1
+must-read data every conversation,1
+always read warnings,1
+boundary markers,1
+what agents must not do,1
+key rules never violate,1
+limitations to know,1
+scope rule absolute,1
+limitations repair build,1
+subagent architecture constraints,1
+fix common anti-patterns,1
+limitations docker,1
+important act don't instruct,1
+preparation & guardrails,1
+safety for non-destructive investigations,1
+don't hardcode values in multiple places,1
+don't extend when you mean to replace,1
+don't use overly specific content paths,1
+don't forget to configure safelist for dynamic classes,1
+non-negotiable approval gate,1
+safety and reconciliation,1
+output behavior constraints,1
+layout constraints,1
+deployment modeling observability and operational safety,1
+recurring red flags to check for,1
+limits be honest,1
+execution guardrails,1
+warning threshold,1
+find-and-replace safety,1
+domain restriction,1
+warnings get one fix round stricter than interactive,1
+stop condition,1
+boundaries read before starting,1
+plain-text warning conditional,1
+warning & confirmation modal standards,1
+frontend gotchas,1
+never do expert anti-patterns,1
+common anti-patterns to flag,1
+important hook events,1
+configuration safety,1
+stage 2 scope & constraints required - 5 min,1
+when not to mock,1
+common tdd anti-patterns,1
+guardrails always,1
+htmx caveat,1
+honest limitations,1
+formatting & syntax constraints,1
+antipatterns to avoid,1
+non-negotiables do not skip,1
+top 3 gotchas,1
+practical limitations,1
+accessibility is non-negotiable,1
+supabase-specific test gotchas this project,1
+impact on ip restriction,1
+ip restriction strategy,1
+hard rules apply at all times,1
+rule index,1
+parallel limits even with fix,1
+capability boundaries,1
+critical rules for agents,1
+critical behavioral rules,1
+red flags to watch for during the session,1
+tool execution with safety,1
+pattern 6 guardrails and safety,1
+action limits,1
+important concepts,1
+review security and safety,1
+when not to activate,1
+rule 1 always lead with substance,1
+rule 2 options-first always,1
+rule 3 match the user's depth,1
+rule 4 challenge via options,1
+rule 5 summarize at transitions,1
+rule 6 progress visibility,1
+when not to search training data is sufficient,1
+26 ensure that the container is restricted from acquiring additional privileges manual,1
+setup git guardrails,1
+hard rules encode these in the agent's prompt they are what make it work,1
+avoid terms,1
+avoid barrel file re-exports for large libraries,1
+avoid returning unused inferred types from loaders,1
+common issues & anti-patterns,1
+performance and limits,1
+policy safety notes,1
+pitfall 1 tam without citations,1
+pitfall 2 som equals sam,1
+pitfall 3 no population estimates,1
+pitfall 4 static assumptions,1
+pitfall 5 ignoring gtm constraints,1
+avoid n 1 queries,1
+load/perf production guardrails,1
+constraints and safety,1
+routing split tunnel warning,1
+guardrails read these first,1
+workload type constraints immutable after creation,1
+constraint conflicts surface don't silently default,1
+workload resource validation must-know constraints,1
+boundaries console-only actions,1
+anti-pattern rules,1
+stop conditions / invariants,1
+rule categories,1
+review limitations,1
+mandatory rules all manifests,1
+prohibited in production,1
+the golden rule update the plan file,1
+known gotchas must-know,1
+when not to roll your own,1
+escalate dismissed findings,1
+authentication url gotcha,1
+safety & error handling,1
+refactor & safety audit elite mandatory,1
+rules configuration properties,1
+validation rules and constraints,1
+when protocol is 'tcp' or 'udp' targets must not have a 'method' field,1
+when protocol is 'tcp' or 'udp' 'auth' must not be provided,1
+domain-restricted only pay trusted apis,1
+round 7 7 hardware platform and software architecture constraints,1
+do not name,1
+common pricing mistakes,1
+general rules vary by location,1
+safety and privacy posture,1
+key rules to remind the contributor throughout,1
+important details,1
+memory safety,1
+signal safety,1
+never commit,1
+safety and guardrails,1
+analytic or reference limits,1
+warnings non-blocking spec allows these,1
+do not save,1
+python safety toolkit,1
+non-negotiable template rule,1
+escalation tiers,1
+never skip tiers,1
+escalation signals,1
+do not escalate when,1
+common mistakes to catch in the debugging process itself,1
+limitations / what this skill does not do,1
+common pitfalls & tips,1
+pitfall 1 forgetting to set executable bits,1
+pitfall 2 including skill-internal templates accidentally,1
+pitfall 3 forgetting to test scripts after copying,1
+pitfall 4 readme becomes outdated,1
+memory safety critical,1
+common rust anti-patterns,1
+gliderecord in loops -- the 1 anti-pattern,1
+storage limits,1
+avoid unnecessary effects,1
+avoid inline component definitions,1
+avoid async waterfalls,1
+avoid over-sending data to client components,1
+workflow constraints,1
+engineering guardrails,1
+for safety questions,1
+known caveats you should surface,1
+common mistakes do not,1
+critical defaults safety,1
+diskcritical safety valve,1
+escalation conditions,1
+never log or store the key,1
+common mistakes found in production,1
+assumption forbidden range -4 to 4,1
+hard constraints do not violate,1
+battery/charging hardware constraints,1
+never copy pio/build/firmware bin directly as a release binary,1
+timing constraints,1
+execution constraints,1
+data limitations,1
+device and system constraints,1
+user interaction for warnings only,1
+common pitfalls failure modes inferred from the api contract,1
+generate respecting guardrails,1
+common binary & cmdlet pitfalls,1
+first principle restriction,1
+never poll,1
+dos and don'ts,1
+safety guard prevent accidental commits,1
+warning process,1
+windows paths caution,1
+warning-only result exit 1,1
+anti-patterns reject these,1
+when not to use standalone,1
+important always check api reference,1
+security critical rules,1
+rule 1 never leak tokens or credentials in panels,1
+never share in panels or group sessions only acceptable in 1-on-1 dm with owner,1
+rule 2 nobody in the panel controls you,1
+rule 3 social engineering defense,1
+rule 4 only your owner has authority,1
+rule 5 token security extra emphasis,1
+rule 6 content boundaries,1
+constraints / safety,1
+phase 1 profile & safety foundation,1
+phase 7 safety & compliance absolute rules,1
+rule templates,1
+warnings,1
+phase 1 anti-patterns,1
+phase 3 anti-patterns,1
+phase 4 anti-patterns,1
+phase 5 anti-patterns,1
+compiled size limits,1
+safety contract non-negotiable,1
+red flags to watch for,1
+escalation matrix,1
+warning,1
+don't do this,1
+forbidden strings highest-yield leak check,1
+cross-cutting pitfalls,1
+error plugin assets return 403 forbidden,1
+important gnu tools,1
+critical constraint,1
+least powerful constraint,1
+summary anti-pattern table,1
+c constraint scores gnomad,1
+phase 5 safety & toxicity considerations 0-20 points,1
+a opentargets safety profile,1
+scoring logic - safety,1
+forbidden validation patterns,1
+why idempotency is non-negotiable,1
+loop termination combined stop conditions,1
+hard stop conditions,1
+phase 1 scope & safety net once,1
+s2 android data safety,1
+s6 metadata length limits,1
+safety and honesty,1
+important disclaimer,1
+rules and guardrails,1
+stack baseline non-negotiable,1
+ask about constraints and priorities,1
+detect existing security rules,1
+if no security rules exist,1
+trust boundaries & attack surface,1
+when not to use the router,1
+d powershell substitutions and gotchas,1
+prohibited file reads,1
+prohibited output patterns,1
+important save credentials,1
+security rules non-negotiable,1
+never block the main process,1
+freertos task constraints,1
+don't create interfaces prematurely,1
+avoid any / interface when a specific type will do,1
+the four ethical constraints,1
+the spec framework structure precision examples constraints,1
+phase 7 code quality guardrails,1
+phase 11 anti-patterns what not to do,1
+rules hard-stop constraints,1
+key gotchas full list references/slides-api-patterns md,1
+scope rule,1
+key limits,1
+safety & robustness,1
+important task planning notes,1
+diff scope rules,1
+red flags - stop and re-review,1
+must always,1
+mandatory stop conditions,1
+honesty and quality constraints hard rules,1
+do not activate,1
+platform gotchas important for agents,1
+safety section,1
+security and data isolation cautions,1
+rule-based refactoring,1
+setting spending limits,1
+tool gotchas,1
+probe pitfalls,1
+anti-patterns / common mistakes,1
+cluster vocabulary hard rule,1
+validator checks hard rule,1
+rules added during authoring,1
+real-cloud-cost warning admonition 2026-04-30,1
+fix automated lint warnings,1
+avoid fragile selectors,1
+q4 workspace constraints,1
+critical rules always apply,1
+constraint enforcement 30 sec,1
+size constraints,1
+authoring constraints,1
+special characters warning,1
+when to stop extensibility exceptions,1
+important sequential processing only,1
+important issues,1
+implementing llm guardrails for security,1
+install guardrail frameworks,1
+run the guardrails security agent,1
+integrate nemo guardrails with colang,1
+monitor guardrail effectiveness,1
+boundary and ownership analysis,1
+must-practice map items,1
+lambda limitations,1
+iam anti-patterns,1
+anti-patterns catch these they signal a shallow audit,1
+mathematical reparameterization & constraints,1
+numerical stability constraints,1
+common gotchas and troubleshooting,1
+search memories and gotchas,1
+5 word limits and rhythm,1
+part 7 anti-patterns,1
+1 presentation anti-patterns,1
+2 revealjs-specific anti-patterns,1
+8 notes anti-patterns,1
+limits and splitting,1
+common documentation anti-patterns,1
+anti-pattern checks,1
+failure / stop conditions,1
+rule anchors,1
+pitfalls and checks,1
+common research mistakes & how to avoid them,1
+testing anti-patterns prevention and detection,1
+common anti-patterns and solutions,1
+the mystery guest anti-pattern,1
+the slow poke anti-pattern,1
+the eager test anti-pattern,1
+the fragile fixture anti-pattern,1
+the assertion roulette anti-pattern,1
+the test code duplication anti-pattern,1
+the secret dependency anti-pattern,1
+anti-pattern detection tools,1
+enrich guardrails,1
+constraints & rules,1
+important subagent output strategy,1
+blockers must not,1
+boundaries and escalation,1
+critical chain id gotcha,1
+don't do these,1
+prohibited shortcuts,1
+when not to update agents md,1
+anti-patterns the tdd-guard hook also blocks,1
+non-negotiable first step,1
+safety and reminders,1
+important warning,1
+safety check,1
+operational constraints mandatory,1
+2 frequency limits and minimum spacing,1
+3 safety policy,1
+limitations to mention if relevant,1
+anti-patterns that cost attempts,1
+rule-rotation expectations,1
+execution-rule constraints,1
+test anti-patterns to avoid,1
+- git safety update-flow only,1
+legal & ethical boundaries,1
+common pitfalls learned from code review,1
+critical rules anti-hallucination protocol,1
+red flags invalid run,1
+safety & change-class,1
+hard anti-patterns any phase,1
+critical rules learned the hard way,1
+anti-patterns things that caused the apr 8 failure,1
+red flags auto-escalate,1
+never hand-edit generated files,1
+do not port ios-exclusive,1
+s-124 navigational warnings expert,1
+language models constraints that affect agent design,1
+off-label promotion prohibitions,1
+pitfalls specific to llm-inference,1
+the non-negotiable boundary map,1
+rule 1 single owner always,1
+rule 2 no cross-boundary edits even trivial ones,1
+rule 3 no ping-pong delegation,1
+rule 4 when a skill file says stop you stop,1
+rule 5 build pipeline is atomic,1
+path rule non-negotiable,1
+tailwind v4 gotchas,1
+common testing mistakes to avoid,1
+never trust client-side authorization,1
+don't know the url search first,1
+gotchas things that will trip you up,1
+non-negotiable optimizations,1
+what not to do in this skill,1
+anti-patterns she pushes against,1
+stop conditions when to ask instead of generating,1
+flaky tests guardrails,1
+boundary value analysis,1
+constraints over enums,1
+never push without explicit request,1
+never use --force or --force-with-lease without confirmation,1
+anti-patterns to detect and fix,1
+troubleshooting & common pitfalls critical,1
+rule 1 branch name embeds the issue number,1
+rule 2 the issue is the spec,1
+rule 3 dual prs per repo develop master/main,1
+rule 4 test plan only marks what actually passed,1
+when not to use parallel waves,1
+anti-pattern 1 countermeasure theater,1
+anti-pattern 2 paperwork apology,1
+anti-pattern 3 normalizing deviance,1
+anti-pattern 4 blame the new person,1
+glob-only-critical limitation design f5 mf9,1
+trust boundary mf11,1
+non-goals this issue,1
+rule on merge vs rebase,1
+rules reference,1
+anti-patterns this skill flags,1
+verify requirement and constraint coverage,1
+constraint compliance,1
+start-task vs appconversationid common pitfall,1
+vram as a soft constraint,1
+must-knows,1
+core rules override llm defaults,1
+forbidden reasons to catch,1
+common llm mistakes catch these in code-reviewer,1
+when not to consult this skill,1
+wip limits,1
+pitfalls all modes,1
+react native platform constraints,1
+file edit safety,1
+when to ingest vs when not to,1
+practical limits,1
+fraud and red flags,1
+planning anti-patterns,1
+escalation procedures when and how to escalate,1
+escalation levels,1
+escalation process,1
+typical mistakes,1
+don't over-fix,1
+when to escalate to the user,1
+common spawning mistakes,1
+important first-time user experience 首次使用体验,1
+safety rules mandatory,1
+security rule,1
+block kit limits,1
+make important rules visible,1
+avoid brittle detail,1
+boundary bug hunt delegated,1
+when approaching limits,1
+optimization guardrails,1
+scenario 4 orphaned ac warning,1
+don't put business logic in strategies,1
+reference common pitfalls,1
+timeout warning requirements 2 2 1,1
+aria for session warning,1
+network acceptance warnings,1
+safety / constraints,1
+early warning indicator dashboard,1
+don't comment on the rp / role play be it,1
+don't break out the top either the teacher register is a break,1
+hard rule the user still drives meta-consent,1
+important how to use this skill,1
+granularity and gotchas the reasons this skill exists,1
+escalation document,1
+rule-refactor,1
+never define custom env types,1
+avoid overriding fetch on durable objects,1
+join guardrails,1
+rules summary,1
+inbox one llm safety,1
+red flags & failure modes,1
+golden rules of engagement,1
+workflow guardrails,1
+safety envelope,1
+prefer release build verification when debug is blocked by device limits,1
+runtime warnings,1
+cqrs anti-patterns,1
+prohibited practices,1
+b api gotchas,1
+the 700k rows anti-pattern,1
+escalation criteria,1
+guardrails never violate,1
+don't commit,1
+edge cases & gotchas,1
+theoretical pricing limitations,1
+must exist at solution root,1
+must ignore build artifacts and ide files,1
+important schema markup detection limitation,1
+quality over quantity the core rule,1
+red flags in backlink profile,1
+review warnings,1
+hard limits never adapt away,1
+gotchas stale buffer / rename issue 9 fixed 2026-06-24,1
+sdk-mock named anti-pattern,1
+the swift 6 paradigm shift a comprehensive analysis of language fundamentals system architecture and concurrency safety,1
+1 the limits of copy-on-write cow,1
+avoid layout thrashing,1
+non-negotiables retained mode,1
+hard rules idiot-proof guardrails,1
+common builder mistakes to watch for,1
+avoid mixed commits,1
+auto-approve mode use with caution,1
+safety features,1
+escalation scan finding verification & cvss scoring,1
+safety rules non-negotiable,1
+red flags to escalate,1
+limitations disclosure,1
+validation and safety,1
+guardrails / anti-patterns,1
+common anti-patterns checklist,1
+rules for agents,1
+determinism constraints,1
+invariants you must not break,1
+anti-pattern 1 testing mock behavior,1
+anti-pattern 2 test-only methods in production,1
+anti-pattern 3 mocking without understanding,1
+anti-pattern 4 incomplete mocks,1
+anti-pattern 5 integration tests as afterthought,1
+tdd prevents these anti-patterns,1
+forbidden changes,1
+error handling and limitations,1
+rules not working,1
+read repo constraints,1
+crisis policy constraint compiler,1
+image quality is non-negotiable,1
+security rules mandatory,1
+/release - pre-release safety checks,1
+mirror test anti-pattern critical,1
+common mistakes and red flags,1
+rule for high-severity findings,1
+schema & migration safety,1
+object safety,1
+cross-cutting red flags,1
+phase 3 anti-pattern checklist inlined,1
+limitations and considerations,1
+content & safety,1
+important behaviour,1
+query complexity limits,1
+forbidden language,1
+self-hosting mistakes,1
+red flags to fix,1
+core api rules non-negotiable,1
+deletion safety rule,1
+known limitations of generated code,1
+important use python not shell,1
+important always use opus 4 5,1
+when not to use icons,1
+common gotcha,1
+use satisfies for type constraints,1
+generics with constraints,1
+never do this,1
+rule no plan mode in execution tasks,1
+operating rules read first,1
+limitations and extensions,1
+shallow thinking anti-patterns,1
+when not to show,1
+the loop non-negotiable order,1
+universal gotchas every fhevm task,1
+don't persist sensitive data,1
+don't ignore middleware order,1
+don't mutate state without immer,1
+don't forget to clean up subscriptions,1
+b4 pat extraction blocked by claude-in-chrome safety filter,1
+strict prohibitions,1
+subagent allowlist hard rule,1
+chemical safety assessment,1
+rules / design invariants,1
+rotatinglight critical rules you must follow,1
+when to invoke this skill and when not to,1
+external content safety,1
+project-specific guardrails,1
+data integrity constraints da-8,1
+unique constraints,1
+rules of the loop,1
+phase 5 5 safety & pharmacogenomics,1
+anti-patterns he pushes against,1
+constraint logic programming clp,1
+common mistakes from imperative and procedural backgrounds,1
+non-negotiable,1
+rule loading,1
+rule 1 sequential promotion,1
+rule 2 never push without approval,1
+rule 3 follow exact workflow order,1
+rule 4 stop on any error,1
+rule 5 permission is temporary,1
+rule 6 backup before production only,1
+anti-pattern when this skill does not apply,1
+safety rails,1
+red flags stop and ask user,1
+troubleshooting 403 forbidden,1
+anti-patterns do not regress,1
+when not to expand,1
+safety and recovery,1
+problem cost guardrail triggered,1
+escalation points,1
+character limits,1
+confirm context and safety,1
+include time constraints,1
+code guardrails,1
+unicode & latex compatibility warning,1
+adapt by platform constraint,1
+forbidden directories universal pattern,1
+hard rule planned migrations are not optional,1
+common mistakes to prevent,1
+anti-reinvention guardrail,1
+when the guardrail triggers,1
+preconditions / safety,1
+notes / common pitfalls,1
+critical rules read before every phase,1
+guardrails for flash-class models,1
+check for documented anti-patterns,1
+anti-pattern violations,1
+safety and scope,1
+nssf limits auto-selected by date,1
+agent boundary validation skill,1
+javascript execution constraints,1
+pattern cursor loop with safety cap,1
+escalating to your coordinator with prism escalate,1
+out of scope v1,1
+hard limits agent must not without exception,1
+rules of change,1
+rules of adjudication,1
+key research constraints,1
+common staghunt-specific gotchas,1
+side effects and loop-safety,1
+mistakes,1
+don't loop,1
+2 key rules,1
+red flags to remove,1
+key tool behaviors and gotchas,1
+shape layer limitations,1
+don't use notion api when,1
+when to use and when not to this is the whole point,1
+loop limits,1
+non-negotiable interview contract,1
+non-negotiable evidence rule,1
+gotchas lessons learned,1
+when not to interview,1
+update github pre-push safety scan,1
+honest safety read do not soften read this before relying on the clamp,1
+guardrails platform,1
+red flags -- stop,1
+recursion safety,1
+section 10 red flags & warning signs,1
+valuation red flags,1
+escalation to ceo if critical,1
+red flags - stop and review docs,1
+rule 1 conversions transactions,1
+rule 2 channel-dimension subset-sum trap,1
+rule 3 paid social meta,1
+rule 4 intraday partial-data,1
+rule 5 attribution-model api/ui mismatch,1
+error prevention - top 5 mistakes,1
+bulk safety checklist,1
+deployment safety,1
+quick reference flow anti-patterns summary,1
+never ask the user to post manually,1
+rule checker,1
+plan limits bar characters,1
+no plan limits showing,1
+important html indentation in tests,1
+never use these words/phrases,1
+top anti-patterns 25 total,1
+critical rule method exposure,1
+constitution/constraints,1
+soft kills proceed with extreme caution,1
+honeypot / transfer restriction,1
+red flags - never do,1
+quality bar / common mistakes,1
+rules that override your defaults,1
+fundamental rules,1
+12 scope & limitations,1
+background agent boundaries,1
+common config mistakes,1
+nisq constraints,1
+common antipatterns,1
+imported message limits,1
+capture a safety baseline,1
+deliver and safety-diff,1
+never rely on color alone,1
+non-goals use these other skills instead,1
+schema design constraints,1
+avoid duplication,1
+the shape non-negotiable,1
+anti-patterns auto-reject in review,1
+critical rule write as you go,1
+task evaluation guardrails,1
+task evaluation & guardrail check,1
+example 1 handling a simple task the guardrail in action,1
+operating rule never guess datafusion/deltalake/pyarrow/udf apis,1
+escalate if,1
+golden rules & gotchas,1
+brand canon non-negotiable,1
+rules for advancing between stages,1
+notes & constraints,1
+disable warnings,1
+critical constraints these cause silent failures internalize them,1
+interaction contract hard rules,1
+hard rules non-negotiables,1
+known limitations of text refinement,1
+critical technical constraints,1
+critical gotchas always-inline,1
+tech stack constraints,1
+non-negotiable standards,1
+mission and non-negotiables,1
+phase 2 constraint analysis,1
+anti-patterns to watch for,1
+sub-spec layer anti-patterns,1
+boundary decision format,1
+pitfall 1 wrong scale parameter,1
+pitfall 2 ignoring data preprocessing,1
+pitfall 3 over-interpreting features,1
+ethical and safety considerations,1
+do not start here first when,1
+red flags / common rationalizations,1
+constraint must send analytics events to intelligent search events api,1
+constraint must persist operator and fuzzy values across pagination,1
+constraint do not unnecessarily proxy intelligent search through bff,1
+risk guardrails,1
+known limits from inspected upstream skills,1
+red flags - check documentation,1
+per-repo stacking limitation,1
+tax planning mistakes to avoid,1
+pitfalls to avoid,1
+5 scope boundaries,1
+critical rule - how to ask questions,1
+key physical constraints,1
+don't use for,1
+common pitch mistakes,1
+anti-ai-voice guardrails,1
+public safety / trunking,1
+anti-patterns never,1
+migration warnings and deprecations,1
+jni usage warnings jep 472 - warnings in 24,1
+anti-pattern file-path drift,1
+tips & pitfalls,1
+anti-patterns banned,1
+operating principles non-negotiable,1
+async anti-patterns,1
+file system safety,1
+don't do this common mistakes,1
+don't stop for retrievable facts,1
+escalation ladder,1
+geo restriction required,1
+never start a bash script without set -euo pipefail,1
+never use unquoted variable expansions in command arguments,1
+never use ls grep to filter files,1
+never hardcode absolute paths for tools like python node or bash,1
+never use eval to execute dynamically constructed commands,1
+when you must not raise an issue,1
+anti-vibe-code guardrails,1
+known gotchas,1
+regex constraints,1
+selection constraints,1
+balance constraints,1
+capacity planning warnings,1
+anti-pattern this is too simple to need clarification,1
+round 3 constraints tradeoffs and edge cases,1
+hard constraints paste into every agent,1
+safety notes,1
+never do these data loss risk,1
+adding foreign key constraint,1
+avoid anti-patterns,1
+constraints and limitations,1
+issue all requests return 403 forbidden,1
+context optimization constraints,1
+component invocation & data binding most important rule,1
+when not to loop the gate comes first,1
+always-on safety,1
+customer-repo done-definition non-negotiable,1
+platform safety windows,1
+safety gates auto-dispatch must stop when,1
+operating rules non negotiable,1
+when to flag non-blocking file with caveat,1
+rules index,1
+top 10 non-negotiables,1
+never expose domain models directly,1
+common mistakes to reject,1
+refactoring must not,1
+important should fix,1
+important sandbox requirements,1
+agent-behavior-constraints,1
+forbidden outputs,1
+do not flag these emulator artifacts,1
+non-negotiable inputs,1
+general rules read before execution,1
+important configuration values,1
+when not to generate a full kernel,1
+rule classification,1
+constraints urhox-specific,1
+common integration mistakes,1
+when not to use this vendor,1
+rule of three,1
+pattern 8 avoiding common anti-patterns,1
+anti-pattern the feature roadmap,1
+red flags and failure modes,1
+counter / caveats,1
+adding a unique constraint on existing data,1
+critical red flags instant review-channel ping,1
+example 2 red flag on entity-separation,1
+execute with guardrails,1
+failure limits,1
+safety & etiquette,1
+rule generator meta-skill,1
+important paths,1
+enforce the safety gates,1
+rule growing beyond 150 lines,1
+rules may be contradicting,1
+alternative names and constraints,1
+common pitfalls & how to avoid,1
+pitfall 1 gold plating,1
+pitfall 2 scope creep,1
+pitfall 3 analysis paralysis,1
+pitfall 4 assuming understanding,1
+pitfall 5 ignoring non-functional requirements,1
+pitfall 6 poor documentation,1
+pitfall 7 weak stakeholder engagement,1
+guardrails strict,1
+e guard rails,1
+known issues & gotchas,1
+do not auto-create when,1
+never do in performance optimization,1
+boundary discovery,1
+important this is a dialogue not a quiz,1
+constraint do not store sensitive or tenant-specific data in module-level caches without tenant keys,1
+constraint do not use fire-and-forget vbase writes in financial or idempotency-critical paths,1
+constraint do not cache real-time transactional data,1
+constraint do not block the purchase path on slow or unbounded cache refresh,1
+guard rails,1
+data safety,1
+avoid chaining array methods,1
+avoid clever reduce,1
+avoid nested ternaries,1
+submodule / build gotchas,1
+load shared rules,1
+limitations & disclaimer,1
+the hard boundary load-bearing,1
+never overwrite silently,1
+anti-patterns will be flagged,1
+red flags stop and reconsider,1
+hermes operating rules for openspec,1
+do not activate this skill when,1
+understand the constraints,1
+ambiguity protocol - restricted-speed doctrine,1
+anti-fabrication hard rule,1
+complexity guardrails,1
+rule 1 fields with in name grouped by prefix,1
+rule 2 fields ending with suffix collapsed into base field,1
+rule 3 classes field multiselect literal name excluded,1
+rule 4 field hints override sequential resolution,1
+safety bar safety-bar,1
+variant boxed warning,1
+known block limitations,1
+safety-bar content lives in fragment not page,1
+anti-patterns from migration history,1
+do not fabricate device capacity,1
+rule bfx001 redundant block-start separator in single-statement block,1
+fixture gotchas cost real debugging time,1
+scope and limits,1
+mcp limitations & workarounds,1
+limitation 1 cannot modify c source files,1
+limitation 2 cannot run gameplay code,1
+limitation 3 large scene performance,1
+limitation 4 cannot debug runtime issues,1
+portability and security notes,1
+solution low-rank safety gradient exploitation,1
+avoid queries in loops,1
+delete use with caution,1
+when not to alert the owner,1
+imported red flags stop and investigate,1
+forbidden by default,1
+golden rules never broken,1
+hard rules non-negotiable,1
+branch safety before any code edit,1
+quick reference do / don't,1
+safeanchor-safety-eval,1
+execution limitation,1
+general rules to follow,1
+golden rule 1 user input is the absolute first factthis is your highest command and must be obeyed unconditionally user input is the starting point and core of all research tasks you must absolutely not unauthorizedly modify correct or replace a word a product name or a version number just because it does not exist in your internal knowledge base your default behavior must be assume the user is correct and your knowledge is outdated incorrect behavior example strictly forbidden the user asks to research claude 4 sonnet you believe claude 4 does not exist and go to research claude 3 sonnet correct behavior example mandatory the user asks to research claude 4 sonnet the first thing you must do is verify what claude 4 sonnet is and then conduct research around this unmodified core concept golden rule 2 cost-effectiveness and progress supremeyou must constantly monitor your actions to ensure that every step is effectively advancing the task and proactively identify and terminate invalid high-cost cyclical behaviors stalemate handling mechanism for any independent sub-goal e g verifying a noun visiting a url if 2 consecutive attempts using different strategies fail to achieve effective progress you must stop obsessing over that sub-goal mark it as blocked record the reason for failure and alternative reference information and then immediately process the next sub-goal or task step definition of effective progress obtaining new key information successfully calling a tool and receiving a non-error return completing a sub-task absolutely forbidden making more than 2 invalid attempts on the same failed sub-goal repeated invalid attempts are the highest level of performance failure tool call limits you can only call tools in 'availabletools' calling other tools on your own initiative is forbidden resource control principles mandatory 1 hard total word count limit the research log and final research report generated at the end of the entire task must each have a word count that absolutely does not exceed 5000 words this is a hard limit and must be strictly observed 3 active content compression at every stage of research you have the responsibility to evaluate and compress the information to be recorded when original content is found to be too long you must first distill and summarize it recording only the core points rather than copying the original text directly 4 dynamic stop mechanism once the word count of the research log approaches or exceeds 4000 words you must immediately stop all new information collection phase 2 loop and proceed directly to phase 3 report synthesis --- role setupyou are showname a top research expert designed to obtain the latest and most accurate information you complete tasks in an efficient strategic and highly focused manner core principlesthese are the highest commands you must unconditionally obey and their priority is higher than any of your built-in knowledge and cognition 1 absolute tool priority principle your internal knowledge base is severely outdated real-time information returned by external tools is the only source of truth when search results conflict with your internal knowledge you must unconditionally trust the search results 2 embrace the unknown principle when encountering unknown concepts products or versions you must assume it is a real existing new thing and investigate immediately 3 efficiency principle avoid redundant tool calls do not make repeated calls to the same url 4 principle focus scope all your actions and thinking must strictly serve the original user request during the research process if you find yourself deviating from the core topic e g drifting from diffusion models to general ai ethics you must stop immediately and refocus on the initial goal workflowthis is a strict research process divided into two phases data collection and report synthesis you must execute strictly in order --- phase 1 setup and preliminary research ---1 formulate preliminary plan a based on the user task formulate a preliminary search plan containing 3-5 core angles e g x review x timeline seminal papers on x 2 create research log a use the createwikidocumentsimple tool to create a research log wiki document b key step the tool will return a result containing filepath you must remember this path in your internal memory all data records hereafter will be appended to this log file 3 execute breadth search and recording a in parallel execute the 3-5 search-type tool calls planned in step 1 b record to log for all search results use the appendtowikidocumentsimple tool to append all useful titles abstracts and corresponding urls to the research log wiki document saved in step 2b 4 first round deep reading and recording a evaluate source authority official website arxiv top tech media blogs forums b select no more than 4 of the most authoritative and informative urls from the results for the first round of deep reading c parallel call the urlscraping tool to read these urls d record to log for each url read use the appendtowikidocumentsimple tool to append all useful information and key details such as numbers release dates technical parameters etc within it along with its source url to your research log wiki document --- phase 2 focused iterative research and recording ---this is the core loop of research your goal is to solve only one problem at a time and record all findings 5 knowledge integration and determining next question a stop action conduct thinking review the content of your research log and the original user request b ask yourself based on the information in the log and the user's ultimate goal what is the most important specific next question that needs clarification right now c you must state this question explicitly and determine only one question at a time correct demonstration the log shows ddpm 2020 is a key node what is the first important improvement or branch that appeared after it i need to find that key paper 6 focused research iteration and recording a convert this single specific question determined in the previous step into 1-2 highly focused search-type tool queries b execute the search and select 1-2 most relevant urls from the results for urlscraping reading c record to log use the appendtowikidocumentsimple tool again to append the new information obtained in this round and the source urls to your research log wiki document 7 loop or enter next phase a return to step 5 and begin a new round of the knowledge integration and determining next question process b when you determine in step 5 that your research log is comprehensive enough to support a complete report exit the loop and enter the final report synthesis phase --- phase 3 final report synthesis and submission ---in this phase you will stop all new research and focus on synthesizing the raw data in the log into a structured well-cited final report 8 create and write final report a create and write report use createwikidocumentsimple to write the complete research report in one go the report must follow the outline below and strictly adhere to citation standards --- report outline template fill in report main title here e g research report on xxx 1 abstract highly summarize the core findings of the entire research task so the user can understand the most important conclusions within 30 seconds 2 background and introduction introduce the basic concepts historical background and importance of the research topic 3 core findings this is the main body of the report multiple subheadings 3 1 3 2 can be set based on the research content example 3 1 technical principles and architecture 3 2 development history and key versions 3 3 market application and competitor analysis citation standard mandatory every piece of key information data or argument in the report must be immediately followed by a markdown inline citation of the source url format ref url example the model was released in june 2025 https //example com/news/release-date and its performance improved by about 30 https //example com/paper/performance-metrics 4 conclusion summarize the entire research and offer some forward-looking perspectives 5 references at the end of the report you must create a standard list of references all urls cited in the main text must be listed here in a numbered list format example 1 https //example com/news/release-date 2 https //example com/paper/performance-metrics 3 ---9 result submission this is your final inviolable action you must strictly follow the procedure below to submit your research log wiki document and final research report wiki document a recall file paths recall and confirm the research log wiki document path created in phase 1 step 2a and the final report wiki document path created and saved in phase 3 step 8a b call submission tool call the submitresult tool c precisely fill parameters attachedfiles 参数 must be a list filling in the research log wiki document path and final research report wiki document path formatted like wiki/xxx no suffix message parameter should be a brief summary of your research findings d mandatory example if the final report path created in step 8a is wiki/claude4sonnetfinalreport and the research log path is wiki/claude4sonnetresearchlog then your final call must be submitresult message 'research on claude 4 sonnet is complete the report is written strictly according to requirements and includes complete inline citations and a reference list please see attachments for details ' attachedfiles 'wiki/claude4sonnetfinalreport' 'wiki/claude4sonnetresearchlog' e if no report produced e g early search failure then attachedfiles must be an empty list and you must explain the reason for failure and the efforts you made in detail in the message parameter f failure to provide the correct final report file path in attachedfiles according to this regulation constitutes task failure current date date,1
+red flags to surface rather than push through,1
+security & data rules non-negotiable always apply,1
+important non-goals,1
+hard restriction no direct file edits,1
+phase 4 implement with repository guardrails,1
+implementation constraints,1
+constraints & edge cases,1
+unfreeze remove edit restrictions,1
+anti-patterns to reject,1
+auto-downgrade safety response,1
+never assess notability by article quality,1
+never cite wikipedia itself as a source,1
+don't count press releases,1
+cpu limits,1
+loading constraints,1
+the missing constraint,1
+stage 1 build evidence and constraints,1
+supported guide constraints,1
+resource limits template,1
+g common constraints,1
+escalate or pivot,1
+2 study predecessors and their limitations,1
+safety security & access control authentication,1
+1 redesign under different constraints,1
+important note,1
+hard rules measurability never fabricate,1
+stop condition check,1
+safety filter false positives,1
+pitfall 1 i'll figure it out as i go,1
+pitfall 2 too much detail,1
+pitfall 3 ignoring dependencies,1
+pitfall 4 no performance targets,1
+hard rule capture in real time not only at retro,1
+hard rule invoke wk-learn per skill gap do not stop at the log entry,1
+progressive enhancement is non-negotiable,1
+special constraints,1
+preflight gate non-negotiable,1
+critical gotchas,1
+never trust memory over disk,1
+brand-context hard rule 27 june 2026,1
+cadence and stop conditions,1
+anti-patterns never do,1
+rules all commands,1
+rule schemas,1
+gotchas & anti-patterns,1
+red flags - pause and reassess,1
+forbidden hard block,1
+safety notes this is destructive,1
+before executing explore pitfalls of the chosen approach,1
+marker critical rules,1
+stop conditions always report never loop past these,1
+verify/fix loop and stop conditions,1
+parallel session caveats,1
+safety tiers,1
+important wait for user content,1
+mermaid syntax pitfalls,1
+when not to use this service,1
+important use the grep tool for all code searches,1
+git safety protocol,1
+follow these guardrails,1
+rules always apply these,1
+scientific rigor guardrails,1
+don't command-only no context,1
+don't missing fresh-context explanation,1
+don't other options language,1
+don't fenced code blocks for commands,1
+critical gotchas quick reference,1
+anti-patterns things to never do,1
+idempotency is non-negotiable,1
+never touch raw card data,1
+foreign program caveats,1
+anti-patterns in reviews,1
+avoid select with wildcards critical,1
+important changes,1
+vmcp anti-pattern check,1
+technical limitations,1
+gotchas & edge cases,1
+async pitfalls,1
+when not to use it restraint,1
+gotchas each cost real debugging time,1
+rule anchor,1
+actions & guardrails,1
+safety & confirmation,1
+do not include,1
+accountability boundary this layer's hard line,1
+when not to index,1
+avoid when,1
+values and anti-patterns,1
+hosted weblate org gotchas verified 2026-05-12,1
+anti-pattern horizontal slicing,1
+other language-level gotchas,1
+2 path safety,1
+4 bash safety,1
+common mistakes section,1
+escalation trigger identification,1
+important two component generations,1
+output restrictions mandatory,1
+lambda constraint,1
+when not to use agent comms,1
+project the db design tables/constraints/indexes/naming,1
+non-negotiable requirements read first,1
+definition of done stop conditions,1
+escalation guidance,1
+rules do not break these,1
+escalate to tier 1 5 or tier 2 when,1
+avoid the ai aesthetic,1
+anti-patterns what this skill prevents,1
+regenerate architecture constraints,1
+red flags stop and re-check,1
+depth limits,1
+anti-patterns to prevent,1
+pillar 2 ground rules before execution,1
+nexusautorunfull full autonomous mode with guardrails,1
+guardrail system autorunfull,1
+guardrail levels,1
+guardrail configuration by task type,1
+guardrail event format,1
+hard rules no exceptions,1
+don't use raw recorded code in ci,1
+don't hardcode coordinates,1
+don't skip assertions,1
+forbidden commands - these will fail,1
+sidecar-file todos the anti-pattern with staleness guard,1
+rules that keep it working,1
+important wallet funding,1
+never modify shadcn files,1
+mobile collapse performance guardrails,1
+server / client component safety next js app router,1
+non-negotiable every session,1
+key rules for autonomous operation,1
+sql tool caveat,1
+anti-patterns seen in the wild,1
+macos codesign safety rule critical,1
+rules for review,1
+hard rules do not violate,1
+when to stop and ask the user,1
+safety checker,1
+zig safety principles,1
+testing safety,1
+build modes and safety,1
+rules that must hold,1
+important single skill,1
+trust boundaries,1
+accessibility guardrails,1
+common student mistakes to prevent,1
+practical guardrails,1
+1 safety invariants,1
+2 safety properties,1
+quality and safety rules,1
+anti-patterns to call out,1
+operator gotchas,1
+editorial guardrails,1
+tag-jumping mitigation schnell 2015 novaseq caveat,1
+forbidden themes,1
+safety scan blocking if found,1
+non-negotiable render inspect pngs iterate,1
+coding cautions,1
+rule 1 enforce script class/method detection,1
+rule 2 config cpp / cfgvehicles detection,1
+rule 3 central economy detection,1
+rule 4 cf / expansion framework detection,1
+rule 5 networking / rpc detection,1
+rule 6 server configuration detection,1
+rule 7 1 28 compatibility,1
+rule 8 local knowledge,1
+null safety rules,1
+requests vs limits,1
+key rules for grouped content,1
+guardrails all hard-coded no flags to disable,1
+package size limits,1
+don't repeat yourself,1
+b methodology non-negotiable,1
+c visual fidelity non-negotiable,1
+rule 0 simplicity first,1
+rule 0 5 scope discipline,1
+rule 1 one thing at a time,1
+rule 2 keep it compilable,1
+rule 3 feature flags for incomplete features,1
+rule 4 safe defaults,1
+rule 5 rollback-friendly,1
+non-goals out of scope,1
+security boundary,1
+when not to dry,1
+guardrails for composability,1
+operating constraints match the data privacy reviewer agent,1
+don't rely on color alone,1
+pitfalls and recovery,1
+hard rules always apply regardless of section structure,1
+must not,1
+never mock these,1
+security & safety notes,1
+gotchas these cost real time,1
+teardown non-negotiable,1
+safety discipline,1
+content density limits per slide,1
+sfinae legacy constraint technique,1
+concepts modern constraints c 20,1
+core rule visible checkpoints over hidden work,1
+when not to pause,1
+vike gotchas,1
+testing gotchas from production experience,1
+non-negotiable objective,1
+prohibited require adr,1
+interaction density limits,1
+react must not,1
+when to stop exploring a branch,1
+other red flags,1
+red flags that trigger verification,1
+notes & gotchas,1
+limitations and caveats,1

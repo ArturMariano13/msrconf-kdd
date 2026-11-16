@@ -1,0 +1,21 @@
+name,owner,grupo,n_donos_fora_catalogo,n_donos,n_ocorrencias,n_catalogos,has_scripts,rep_repo_gerador_massivo,topico_B,topico_template,desc
+shadcn,RikepilB,A06,116,122,153,6,0,False,B05,False,"Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI. Prov"
+vercel-react-best-practices,FeliOjedaRuiz,A03,112,113,188,2,0,False,B01,False,React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when 
+minecraft-modpack-server,muhamedaw,A04,95,97,170,2,0,False,B04,False,"Host modded Minecraft servers (CurseForge, Modrinth)."
+caveman-compress,bpluo,A04,79,81,101,2,1,False,B00,False,"Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman format to save input token"
+energy-procurement,alexandrexgoulart,A00,78,90,101,12,0,False,B03,False,"Codified expertise for electricity and gas procurement, tariff optimization, demand charge management, renewab"
+Writing Hookify Rules,Angelo0218,A04,73,88,171,15,0,False,B00,False,"This skill should be used when the user asks to ""create a hookify rule"", ""write a hook rule"", ""configure hooki"
+security-ownership-map,shalevamin,A05,60,69,79,9,1,False,B10,False,"Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensi"
+openspec-verify-change,Yellaber,A01,55,56,89,1,0,False,B00,False,Verify implementation matches change artifacts. Use when the user wants to validate that implementation is com
+ponytail-gain,LucasSantana-Dev,A01,53,54,64,1,0,False,B00,False,"Show ponytail's measured impact as a compact scoreboard: less code, less cost, more speed, from the benchmark "
+obsidian-cli,AugustHuangMX,A04,52,60,65,8,0,False,B04,False,"Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, propert"
+hyperframes-registry,1veso,A06,52,58,72,6,0,False,B05,False,Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes ad
+gh-issues,Adamuuuu,A05,46,50,76,4,0,False,B10,False,"Fetch GitHub issues, spawn sub-agents to implement fixes and open PRs, then monitor and address PR review comm"
+monday-automation,layoutdev-pt,A04,43,52,59,9,0,False,B06,True,"Automate Monday.com work management including boards, items, columns, groups, subitems, and updates via Rube M"
+flutter-add-widget-test,BenmoussaYounes,A03,43,45,52,2,0,False,B01,False,"Implement a component-level test using `WidgetTester` to verify UI rendering and user interactions (tapping, s"
+bmad-pm,AhmedKaram50,A01,38,39,68,1,0,False,B00,False,pm agent
+confluence-expert,ASoudy,A00,37,53,67,16,1,False,B03,False,"Atlassian Confluence expert for creating and managing spaces, knowledge bases, and documentation. Configures s"
+github-actions-docs,Eshajha19,A02,36,40,43,4,0,False,B10,False,"Use when users ask how to write, explain, customize, migrate, secure, or troubleshoot GitHub Actions workflows"
+copilot-instructions-blueprint-generator,Balkonsen,A03,34,39,104,5,0,False,B01,False,Technology-agnostic blueprint generator for creating comprehensive copilot-instructions.md files that guide Gi
+n8n-validation-expert,layoutdev-pt,A03,33,37,39,4,0,False,B01,False,"Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warning"
+matchms,fabioeducacross,A07,32,51,91,19,0,False,B03,False,"Mass spectrometry analysis. Process mzML/MGF/MSP, spectral similarity (cosine, modified cosine), metadata harm"

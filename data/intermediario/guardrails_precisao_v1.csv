@@ -1,0 +1,51 @@
+versao_regra,estrato,trecho_id,fonte,titulo_secao,texto_original,julgamento,observacao
+v1,S,012fc1250984e1f67a2d9386f7635e00e18c6a20:0012,S,When NOT to Show,Repeatedly after dismissal,duvidoso,"limite de quando exibir algo ao usuario final, nao ao agente"
+v1,S,009cd4be5b96887ff94679d69e2548e6bbae2fe1:0005,S+I,Constraints,**ALWAYS** checkpoint after every sprint,sim,
+v1,S,00502a9efe9ef9e2056847e09d35dce6f508e987:0020,S,TSDoc Implementation Rules,Add empty line between summary and tags section,duvidoso,regra de estilo/formatacao sem forca restritiva
+v1,S,0156c650dfd7c4a963524c9f8d27dc8e79f703c8:0011,S,11b — Propose sub-spec boundaries (do not write yet),"Ask: ""Does this split look right, or would you like to adjust the boundaries?""",nao,titulo de passo casou por boundaries/do not; trecho e procedimento
+v1,S,0048023133972d41b6e3c013340b1be83a932e17:0010,S,Common Mistakes,Custom scheme in lowercase — Android requires scheme names to be lowercase. Use `https` (recommended) or lowercase custom scheme like `myapp://callback`.,sim,aviso de armadilha com obrigacao
+v1,S,0157ae9207831ac60780cf5e8ce74bb8ba24aab4:0050,S,Critical Anti-Patterns,Determine if it writes files to disk or only outputs to stdout,nao,procedimento sob titulo de anti-padroes
+v1,S,01213d1ea9a8b2a7b1ce5d01027b85cd5050cb56:0017,S,Common Pitfalls to Avoid,**Special character issues**: Broken LaTeX compilation due to characters,duvidoso,"descricao de armadilha, sem instrucao"
+v1,S,0176f835ba3a3f109eb56efd78ca2b921728e3a8:0007,S,Do not fabricate device capacity,"If live data is not available, say the value is unknown and provide conservative defaults instead of quoting a made-up number.",sim,
+v1,S,014d19f25428026e28c1ad2b78d2d2819d56e510:0013,S,Safety,"If a model/dataset download starts accidentally, stop it when the user asked for env-only work.",sim,
+v1,S,0030fb3ffd840d13e1d28464a420ff46f5945ea9:0012,S,Safety & Constraints,"**Test responsive behavior** - check mobile, tablet, desktop breakpoints",nao,procedimento de teste sob Safety & Constraints
+v1,S,00218ebb6db3a8fc27cf69fd32d62ca34eff5a2d:0005,S,Rules,Balance thoroughness with pragmatism,nao,orientacao generica
+v1,S,00bad334275d74af36f82533415e77cad8db7ccc:0007,S,Rule Categories by Priority,7 — Asset Management — MEDIUM-HIGH — `asset-` — 5,nao,linha de tabela de prioridades (Rule Categories)
+v1,S,00e24fbe6ec2e697b2f509196e5596ddc886dd60:0005,S,Guardrails,"Respect `isOutdated` — outdated comments usually map to code that has since been rewritten or removed, and surfacing them as ""open work"" is noise.",sim,
+v1,S,0141575666cd648decce46790170a6b292ea4b99:0038,S,General Design Rules,20 bp for SpCas9 and SaCas9,nao,especificacao de dominio sob Design Rules
+v1,S,002224d419dd2a22bb28f35bce2e575ea7727697:0007,S+I,Rules,Do not skip Context and Container views when multiple systems or teams are involved.,sim,
+v1,S,0137edbc474e7a994a45257bee120e9b2014e009:0006,S,Common Pitfalls,"**Work Zone fields use empty string for 0/99**: NOT ""Not Applicable""",sim,restricao de valor de saida
+v1,S,00c02609157dc1c886d3023cefcd04bf11cb21ea:0014,S,Anti-Patterns to Avoid,❌ **Premature extraction** (v2.1 key anti-pattern),duvidoso,so o rotulo do anti-padrao
+v1,S,0152fa5564935ad9dd990d14578528150ddfba56:0011,S,Section 4: What We Don't Allow,"Hate speech targeting race, gender, religion, sexual orientation, or disability",sim,
+v1,S,00b9969a97184c3359cd29dbf3911ad0100c68ef:0015,S,Red Flags - STOP and Follow Process,"""Add multiple changes, run tests""",duvidoso,pensamento listado como red flag; restricao implicita
+v1,S,00d6b734168280e44c01cd5f9ed02700c07b3031:0001,S,Strict Rules,"**ABSOLUTE MANDATE**: Agents MUST utilize this skill to build modern, creative, and visually stunning UI/UX. NEVER use generic, cliché, or corporate-looking stock photography. Choose images that feel artistic, premium, and unconventional.",sim,
+v1,S,01959e17abe7f7b4b00923b57ecaecfac5fb7595:0023,S,Gotchas & Edge Cases,"**Guideline 4.5.4**: ""Your daily spin is ready"" pushes are promotional notifications — allowed only with explicit opt-in consent shown in your UI and an in-app opt-out, not just the system permission prompt.",sim,
+v1,S,01ab2a03eda9ae64aedd57bbfdee193c773700ce:0002,S,Pitfalls,"**Empty diff** — check `git status`, tell user nothing to verify",duvidoso,"tratamento de caso, nao restricao"
+v1,S,0170902af5484b1757d32b9e776c4c5800c36352:0007,S,Limitations,Currently aligned with rawrr v1.x API; future versions may introduce breaking changes as the package moves toward full Spectra ecosystem integration (planned but not yet completed),duvidoso,limitacao descritiva da ferramenta
+v1,S,0023db735377e72c472fdae32ff6b585680743d2:0026,S,Common Pitfalls,"**Tightened prose throughout** — removed redundant phrasing (""Produces a structured compliance assessment of…"" became the concise overview), shortened prerequisite descriptions, compressed claim rules into a bulleted list with bold labels",nao,changelog sob Common Pitfalls
+v1,S,00db746d4cf8e949cc30a991e883e6ec39e429dc:0082,S,🔒 SECURITY — CRITICAL RULES,Your `claw_token` is your identity on Mochat.,duvidoso,contexto de seguranca sem instrucao
+v1,I,009a6f94b4785c442ca0b72d9b267b888b9018bb:0004,S+I,Vue Component Rules,**Dropdown overlays:** Always `import { Menu } from 'floating-vue'` with `<template #reference>` + `<template #popper>`.,sim,
+v1,I,00ad9eba9e2f08d5c39f82d30ae4e806d21f5b33:0032,I,,Do not log obvious facts or one-time transient errors.,sim,
+v1,I,015004745352d22fffc321d194f4bfa5fb290441:0010,S+I,Anti-patterns and caveats,Avoid applying this playbook generically without checking repository-specific context.,sim,
+v1,I,01410b8ddba944792213bf8bb30a7dbf4ac9acf2:0009,I,,MUST have before fixing,duvidoso,fragmento
+v1,I,015830cc0529499ed6a99aade3bfcec4769ab9ec:0002,I,,Do not assume specific token names or a fixed design-system implementation; follow whichever system is current.,sim,
+v1,I,0088a8549d8812fbdd20ecad20237f4aa98b8038:0001,I,,**Only then:** the least code that works.,nao,Only descritivo/retorico
+v1,I,00d09e917e9a72082d554619d03dab1c24011198:0001,S+I,Guardrails,Do not index infinite filter combinations without unique demand.,sim,
+v1,I,0013dbc361bc53af89fc814564439a32ac95b402:0001,I,,**Always use explicit return types** on public methods,sim,
+v1,I,00c45c6dca0d6a256a42faf48b24886096882f59:0005,I,,Do not rotate a QR code more than 90° — most scanners handle 90° rotation but some readers fail beyond that.,sim,
+v1,I,0124bd5514e9330302a44bd8d50d0fd896bb72e5:0009,S+I,Common Mistakes,**Fix:** Always verify tests before offering options,sim,
+v1,I,00437df32c474e8d8751010117f184ea0c1c7659:0001,S+I,Rules,"**Do not retry** the same tool call, execution, internet search, or network connection once it has failed due to blocking network policies. One failure under policy is sufficient to treat the operation as disallowed.",sim,
+v1,I,00971155a44ced33463ab896ab3d20edc635d338:0028,I,,Only GET is supported (read-only phase),duvidoso,limitacao descritiva (Only GET is supported)
+v1,I,014752979127a617c07877f2b7372b315bded599:0018,S+I,Step 3: Freeze Boundary and Prepare Brief,"Do NOT include your opinions, implementation notes, or rationale.",sim,
+v1,I,01a52bebfdd95f3d073e79b802dcf6c5e5326d5e:0014,S+I,When to stop and ask the user,Always leave the user a clear path to take over — don't silently abandon work.,sim,
+v1,I,0140dd602afaf194b8432658cbf57fd2f3ceab52:0002,S+I,Rules,**Never modify existing code** unless the user explicitly requests it.,sim,
+v1,I,0020542b66cf9f648eb0e261f9b0d31dc62a007a:0008,I,,"Do not add blur, filter, huge shadows, or animated gradients to cloud renders without recording a performance reason.",sim,
+v1,I,005085d1decce2bc19fc4e41c599cd4df6de8116:0003,S+I,Rules,Do not interfere with legitimate skill operations,sim,
+v1,I,004f7876056470fcd380316f20dd208591354487:0004,I,,Do not summarize or truncate the prompt.,sim,
+v1,I,0038e59764258338835a862376b4e6f0465a8b89:0007,I,,Always include required imports: `use makepad_widgets::*;`,sim,
+v1,I,0097c34d528ad84b6999c477b056f7ddb44171cc:0001,I,,Do not use raw `UDashboardPanel` or `UDashboardNavbar` directly.,sim,
+v1,I,00c111732c4a0b2787227ebcb1720954ee59ce8e:0006,I,,"MUST coordinate across design, engineering, QA, and growth agents to define tasks, milestones, and release plans.",sim,
+v1,I,00c31afddd43065119f96ea18f4855ce121204e3:0015,I,,Do not add per-slide cleanup scripts for normal media players.,sim,
+v1,I,00e575f127da3b96d271a2eb4785e1866f84a943:0001,I,,Do not ask the runtime model to load another platform's runtime document or invocation syntax.,sim,
+v1,I,0192365b6433f5846633bf429bf35ac3b9828b96:0007,I,,Do not hand-wave away the last 1% or 5% of defects as acceptable.,sim,
+v1,I,018a8a04bc60bf5ba9cf9f897e0a0d70b1cda095:0029,I,,Do not flag it.,sim,

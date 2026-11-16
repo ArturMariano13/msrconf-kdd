@@ -1,0 +1,23 @@
+row_0,rotulo,destino,frac
+T00,"Estilo visual, layout e formatação",C02,0.625
+T01,"Segredos, credenciais e dados sensíveis",C00,0.866
+T02,Escopo de arquivos (não modificar/sobrescrever),C05,0.699
+T03,"Git: commits, branches e push",C04,0.84
+T04,Escopo da mudança de código (refatoração),C01,0.371
+T05,Evidência: não inventar afirmações,C09,0.681
+T06,Forma da resposta e das perguntas ao usuário,C01,0.738
+T07,"Testes (não pular, não apagar, TDD)",C07,0.827
+T08,Subagentes: quando criar ou despachar,C11,0.851
+T09,"Consultas, esquema e banco de dados",C10,0.314
+T10,Uso e limites de outras skills,C14,0.794
+T11,Dependências e versões,C06,0.596
+T12,Negócio: não inventar métricas e valores,C13,0.474
+T13,Seguir fases e passos em ordem,C15,0.51
+T14,Parar e esperar confirmação do usuário,C15,0.766
+T15,Aprovação explícita do usuário,C12,0.785
+T16,Execução de comandos e scripts,C06,0.594
+T17,Executar só quando pedido,C15,0.393
+T18,Validar e verificar antes de prosseguir,C08,0.551
+T19,Revisão de código,C12,0.681
+T20,Tarefas e conclusão do trabalho,C15,0.21
+T21,Componentes React e estado de UI,C02,0.241

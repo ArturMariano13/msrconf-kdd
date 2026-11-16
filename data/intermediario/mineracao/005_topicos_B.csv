@@ -1,0 +1,26 @@
+K,topico,termos,npmi,cv,textos,theta_mediana
+5,K5_L02,"code, files, skip, create, file, skill, write, changes, review, run",0.03658100590109825,0.4328326340579275,3594,0.6377473139343782
+5,K5_L01,"user, ask, output, explicit, run, data, proceed, secrets, confirmation, approval",0.03808069894504216,0.4255919942645594,2776,0.6353650316273175
+5,K5_L04,"use, unless, add, explicitly, user, asks, text, content, default, set",0.04163527606676022,0.4245374662375947,2699,0.6128677644006746
+5,K5_L03,"use, test, avoid, agent, tests, tool, check, pass, api, inside",0.0034227934665977955,0.30837410151996436,2647,0.605432407858353
+5,K5_L00,"avoid, state, data, evidence, analysis, claim, invent, like, specific, results",-0.04544965332218756,0.35582641363210377,2164,0.595974923144797
+20,K20_L03,"use, directly, instead, type, ids, return, query, components, cli, data",-0.21824585427853485,0.301538429201175,850,0.462270421580552
+20,K20_L05,"files, read, new, file, existing, code, modify, create, overwrite, source",0.07324502987580167,0.4930142995047656,844,0.44540354793488257
+20,K20_L15,"unless, explicitly, write, user, invent, asks, details, requested, asked, public",0.15452693402767181,0.6107873165353159,804,0.44999999961825576
+20,K20_L12,"user, ask, proceed, auto, confirm, non, questions, confirmation, know, input",-0.07584569590787092,0.4268836247276194,763,0.4500000000187381
+20,K20_L06,"secrets, api, keys, tokens, raw, files, data, credentials, log, values",0.2549411356449127,0.773327750099734,760,0.48584632857281485
+20,K20_L16,"output, agent, tool, block, important, command, end, agents, tools, prompt",-0.06805435372775213,0.32930745962992863,756,0.45349101227232075
+20,K20_L14,"run, commit, explicit, user, approval, tests, push, commands, confirmation, wait",0.042716036374784175,0.4753303601407449,753,0.4852229883197096
+20,K20_L00,"avoid, generic, paths, like, unless, prefer, images, style, state, render",-0.2716481547414636,0.26671142268612796,741,0.4556315733667599
+20,K20_L02,"fix, review, work, gate, change, issue, code, flag, root, human",-0.011447993076095979,0.4081074675062684,738,0.4701176738803512
+20,K20_L13,"plan, task, edit, complete, list, version, tasks, findings, scope, implementation",-0.07638149117895712,0.34327782821515657,721,0.4380630941053184
+20,K20_L04,"use, need, patterns, add, set, logic, mix, queries, page, custom",-0.13577037141140963,0.2547271714730689,680,0.47059374398088405
+20,K20_L18,"include, text, leave, multiple, fabricate, avoid, layout, needed, line, personal",-0.24443370390864502,0.20040425986559884,654,0.4513629521102137
+20,K20_L19,"skip, missing, rely, verify, level, guess, validation, language, order, evidence",-0.2630884474453827,0.24586029687913138,639,0.4679566274480242
+20,K20_L17,"create, delete, exists, question, answer, request, claim, actually, update, commits",-0.3331231586298802,0.2806169831497677,635,0.4357142850427521
+20,K20_L09,"skill, step, results, analysis, recommend, point, returns, important, invent, md",-0.22158660718964207,0.23434202030531065,634,0.43189299966543326
+20,K20_L07,"test, server, trust, search, install, comments, state, local, app, team",-0.34185953116975726,0.30802105351623377,624,0.44165517955325817
+20,K20_L11,"content, context, error, errors, based, data, sections, generate, ignore, remove",-0.3140022095085846,0.2827483716470499,609,0.43580787895823364
+20,K20_L01,"time, check, fields, real, token, specific, send, field, key, api",-0.005581582187571459,0.34375149793004545,593,0.4443918084599357
+20,K20_L08,"stop, report, start, loop, production, merge, issues, checks, clean, fails",-0.28043648927576015,0.3353262688800801,552,0.41000000015277055
+20,K20_L10,"pass, pr, branch, target, requests, worktree, fail, main, reference, vague",-0.17825990593992175,0.25470628692762665,530,0.44999999889496306
