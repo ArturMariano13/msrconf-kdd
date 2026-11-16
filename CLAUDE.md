@@ -1,7 +1,11 @@
 # msrconf-kdd
 
-Trabalho de CMP259 (KDD, UFRGS): caracterização do conhecimento de Engenharia
-de Software nas agent skills do GitSkills (MSR 2027 Mining Challenge).
+Trabalho de CMP259 (KDD, UFRGS): tipos de **guardrail** nas agent skills do
+GitSkills (MSR 2027 Mining Challenge), por modelagem de tópicos (BERTopic
+principal, LDA comparação; dec. 020–023). A branch `guardrails` contém só esse
+recorte; rodadas 001–004 e material anterior estão no `main`. A rodada 005 usa
+entradas congeladas das rodadas 001 e 004
+(`data/intermediario/mineracao/ENTRADAS_CONGELADAS.md`).
 Contexto completo em `docs/00-contexto-do-projeto.md`; regras do time em
 `agents/PROTOCOLO_DO_TIME.md`.
 
@@ -27,5 +31,4 @@ final é decisão da dupla, não dos agentes.
 - Código: `codigo/sql/`, `codigo/scripts/`, `codigo/notebooks/`
 - Documentação: `docs/` (decisoes, 01-dados, 02-mineracao, 03-avaliacao,
   `REGISTRO.md`, `PENDENCIAS_HUMANAS.md`)
-- Trabalho anterior ao protocolo (referência, não alterar): notebooks na raiz e
-  `dados_derivados/`
+- Trabalho anterior ao protocolo: só no `main` (removido desta branch)
