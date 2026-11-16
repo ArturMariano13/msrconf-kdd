@@ -15,4 +15,5 @@ Contexto completo em `docs/00-contexto-do-projeto.md`.
 - Código: `codigo/sql/`, `codigo/scripts/`, `codigo/notebooks/`
 - Documentação: `docs/` (decisoes, 01-dados, 02-mineracao, 03-avaliacao,
   `REGISTRO.md`, `PENDENCIAS_HUMANAS.md`)
-- Trabalho anterior ao protocolo: só no `main` (removido desta branch)
+- Trabalho anterior ao protocolo, apresentações e rascunhos: fora do
+  repositório, em `../msrconf-kdd-fora-do-git/`
