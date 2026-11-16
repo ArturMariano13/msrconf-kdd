@@ -1,4 +1,4 @@
-"""Executa a Etapa I inteira, em ordem, sobre o banco indicado.
+"""Executa a Etapa I e a extração de guardrails (passo 8), em ordem, sobre o banco indicado.
 
 Uso (da raiz do repositório):
   PYTHONIOENCODING=utf-8 python codigo/scripts/executar_etapa1.py [--db CAMINHO] [--de N] [--ate N]
@@ -22,8 +22,7 @@ PASSOS = [
     (5, "s05_catalogos.py", True),
     (6, "s06_populacao.py", False),
     (7, "s07_tabelas_auxiliares.py", True),
-    (8, "s08_amostra_anotacao.py", False),
-    (9, "s09_comparacao_anterior.py", False),
+    (8, "s05_extrair_guardrails.py", False),  # dec. 020/021: trechos de guardrail
 ]
 
 
@@ -31,7 +30,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--db", default=os.environ.get("GITSKILLS_DB"))
     p.add_argument("--de", type=int, default=1)
-    p.add_argument("--ate", type=int, default=9)
+    p.add_argument("--ate", type=int, default=8)
     a = p.parse_args()
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
     for n, script, usa_db in PASSOS:
