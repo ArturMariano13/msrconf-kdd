@@ -223,3 +223,7 @@ __marimo__/
 data/analitico/*.parquet
 data/analitico/*.csv
 data/parquet/
+
+# Caches regeneráveis da rodada 005 (embeddings e projeções UMAP)
+data/intermediario/mineracao/005_embeddings.npy
+data/intermediario/mineracao/005_cache/

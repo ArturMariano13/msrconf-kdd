@@ -1,0 +1,201 @@
+texto_limpo,n_skills,n_donos,exemplo
+you need a different domain or tool outside this scope,43,27,You need a different domain or tool outside this scope
+always call first to get current tool schemas,52,24,Always call `RUBE_SEARCH_TOOLS` first to get current tool schemas
+do not use this skill for,25,23,**Do NOT use this skill for:**
+stop and ask for clarification if required inputs permissions safety boundaries or success criteria are missing,100,18,"Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing."
+do not treat the output as a substitute for environment-specific validation testing or expert review,95,17,"Do not treat the output as a substitute for environment-specific validation, testing, or expert review."
+use this skill only when the task clearly matches the scope described above,95,17,Use this skill only when the task clearly matches the scope described above.
+do not use when,23,13,Do NOT use when:
+always follow this structure for every askuserquestion call,13,13,**ALWAYS follow this structure for every AskUserQuestion call:**
+bad work is worse than no work,13,13,Bad work is worse than no work.
+if the scope of work exceeds what you can verify stop and escalate,13,13,"If the scope of work exceeds what you can verify, STOP and escalate."
+if you are uncertain about a security-sensitive change stop and escalate,13,13,"If you are uncertain about a security-sensitive change, STOP and escalate."
+if you have attempted a task 3 times without success stop and escalate,13,13,"If you have attempted a task 3 times without success, STOP and escalate."
+it is always ok to stop and say this is too hard for me or i'm not confident in this result,13,13,"It is always OK to stop and say ""this is too hard for me"" or ""I'm not confident in this result."""
+you will not be penalized for escalating,13,13,You will not be penalized for escalating.
+always discover available tools before executing workflows,33,12,Always discover available tools before executing workflows:
+always search first tool schemas change never hardcode tool slugs or arguments without calling,32,12,**Always search first**: Tool schemas change. Never hardcode tool slugs or arguments without calling `RUBE_SEARCH_TOOLS`
+check connection verify shows active status before executing tools,32,12,**Check connection**: Verify `RUBE_MANAGE_CONNECTIONS` shows ACTIVE status before executing tools
+memory parameter always include in calls even if empty,32,12,"**Memory parameter**: Always include `memory` in `RUBE_MULTI_EXECUTE_TOOL` calls, even if empty (`{}`)"
+pagination check responses for pagination tokens and continue fetching until complete,32,12,**Pagination**: Check responses for pagination tokens and continue fetching until complete
+schema compliance use exact field names and types from the search results,32,12,**Schema compliance**: Use exact field names and types from the search results
+session reuse reuse session ids within a workflow generate new ones for new workflows,32,12,**Session reuse**: Reuse session IDs within a workflow. Generate new ones for new workflows
+always run regardless of choice,14,12,Always run (regardless of choice):
+do not run upgrade checks telemetry prompts routing injection or lake intro,14,12,"Do NOT run upgrade checks, telemetry prompts, routing injection, or lake intro."
+do not use askuserquestion for interactive prompts auto-choose the recommended option,14,12,Do NOT use AskUserQuestion for interactive prompts. Auto-choose the recommended option.
+always run to mark as seen,12,12,Always run `touch` to mark as seen.
+only run if the user says yes,12,12,Only run `open` if the user says yes.
+do not batch-complete at the end,13,11,Do not batch-complete at the end.
+always flag anything that looks wrong one sentence what you noticed and its impact,12,11,"Always flag anything that looks wrong — one sentence, what you noticed and its impact."
+layer 1 tried and true don't reinvent layer 2 new and popular scrutinize layer 3 first principles prize above all,12,11,**Layer 1** (tried and true) — don't reinvent. **Layer 2** (new and popular) — scrutinize. **Layer 3** (first principles) — prize above all.
+do not skip steps,11,11,Do not skip steps.
+plan mode exception always run this command writes telemetry to user config directory not project files,11,11,"**PLAN MODE EXCEPTION — ALWAYS RUN:** This command writes telemetry to `~/.gstack/analytics/` (user config directory, not project files)."
+plan mode exception always run this writes to the plan file which is the one file you are allowed to edit in plan mode,11,11,"**PLAN MODE EXCEPTION — ALWAYS RUN:** This writes to the plan file, which is the one file you are allowed to edit in plan mode."
+do not block the skill,12,10,Do not block the skill.
+do not continue the workflow or call exitplanmode there,12,10,Do not continue the workflow or call ExitPlanMode there.
+do not log obvious facts or one-time transient errors,12,10,Do not log obvious facts or one-time transient errors.
+do not use for routine coding or obvious changes,12,10,Do not use for routine coding or obvious changes.
+never corporate academic pr or hype avoid filler throat-clearing generic optimism and founder cosplay,12,10,"Never corporate, academic, PR, or hype. Avoid filler, throat-clearing, generic optimism, and founder cosplay."
+don't skip when,10,10,**Don't skip when:**
+do not use this skill when,14,9,Do NOT use this skill when:
+do not announce each wip commit,11,9,Do not announce each WIP commit.
+only run if yes,10,9,Only run `open` if yes.
+plan mode exception always run this command writes telemetry to matching preamble analytics writes,10,9,"**PLAN MODE EXCEPTION — ALWAYS RUN:** This command writes telemetry to `~/.gstack/analytics/`, matching preamble analytics writes."
+all of these mean stop,9,9,**ALL of these mean: STOP.
+do not propose interfaces yet,9,9,Do NOT propose interfaces yet.
+don't follow rigid heuristics explore organically and note where you experience friction,9,9,Don't follow rigid heuristics — explore organically and note where you experience friction:
+don't list every theoretical refactor an adr forbids,9,9,Don't list every theoretical refactor an ADR forbids.
+don't use when,9,9,**Don't use when:**
+if you catch yourself thinking,9,9,If you catch yourself thinking:
+it's probably x let me fix that,9,9,"""It's probably X, let me fix that"""
+just try changing x and see if it works,9,9,"""Just try changing X and see if it works"""
+quick fix for now investigate later,9,9,"""Quick fix for now, investigate later"""
+add multiple changes run tests,8,8,"""Add multiple changes, run tests"""
+avoid duplication information should live in either skill md or references files not both prefer references files for detailed information unless it's truly core to the skill this keeps skill md lean while making information discoverable without hogging the context window keep only essential procedural instructions and workflow guidance in skill md move detailed reference material schemas and examples to references files,8,8,"**Avoid duplication**: Information should live in either SKILL.md or references files, not both. Prefer references files for detailed information unless it's truly core to the skill—this keeps SKILL.md lean while making information discoverable without hogging the context window. Keep only essential procedural instructions and workflow guidance in SKILL.md; move detailed reference material, schemas, and examples to references files."
+avoid unnecessary print statements,8,8,Avoid unnecessary print statements
+avoid verbose variable names and redundant operations,8,8,Avoid verbose variable names and redundant operations
+disk paths are unaffected always use for reading skill files,8,8,Disk paths are unaffected — always use `~/.openclaw/skills/gstack/[skill-name]/SKILL.md` for reading skill files.
+don't log things the user already knows,8,8,Don't log things the user already knows.
+effort reference always show both scales,8,8,**Effort reference** — always show both scales:
+i don't fully understand but this might work,8,8,"""I don't fully understand but this might work"""
+one more fix attempt when already tried 2,8,8,"**""One more fix attempt"" (when already tried 2+)**"
+only log genuine discoveries don't log obvious things,8,8,**Only log genuine discoveries.** Don't log obvious things.
+return to phase 1,8,8,Return to Phase 1.**
+always recommend the complete option over shortcuts the delta is minutes with cc gstack,7,7,Always recommend the complete option over shortcuts — the delta is minutes with CC+gstack.
+consistent language is the point don't drift into component service api or boundary full definitions in language md,7,7,"Consistent language is the point — don't drift into ""component,"" ""service,"" ""API,"" or ""boundary."" Full definitions in [LANGUAGE.md](LANGUAGE.md)."
+core principle always find root cause before attempting fixes,7,7,**Core principle:** ALWAYS find root cause before attempting fixes.
+do not batch,7,7,Do NOT batch.
+do not guess,7,7,Do not guess.
+don't skip past errors or warnings,7,7,Don't skip past errors or warnings
+follow the askuserquestion format from the preamble above,7,7,Follow the AskUserQuestion format from the Preamble above.
+label with issue number option letter e g 3a 3b,7,7,"Label with issue NUMBER + option LETTER (e.g., ""3A"", ""3B"")."
+never batch todos one per question,7,7,Never batch TODOs — one per question.
+never silently skip this step,7,7,Never silently skip this step.
+one issue one askuserquestion call never combine multiple issues into one question,7,7,**One issue = one AskUserQuestion call.** Never combine multiple issues into one question.
+only run skills the user explicitly types e g qa ship,7,7,"Only run skills the user explicitly types (e.g., /qa, /ship)."
+plan mode exception always run this command writes review metadata to user config directory not project files,7,7,"**PLAN MODE EXCEPTION — ALWAYS RUN:** This command writes review metadata to `~/.gstack/` (user config directory, not project files)."
+proposing solutions before tracing data flow,7,7,Proposing solutions before tracing data flow
+skip the test i'll manually verify,7,7,"""Skip the test, I'll manually verify"""
+do not use for,7,6,**Do not use** for:
+don't create for,7,6,**Don't create for:**
+always place it as the very last section in the plan file if it was found mid-file move it delete the old location and append at the end,6,6,"Always place it as the very last section in the plan file. If it was found mid-file, move it: delete the old location and append at the end."
+always push toward the user the job to be done the bottleneck the feedback loop and the thing that most increases usefulness,6,6,"Always push toward the user, the job to be done, the bottleneck, the feedback loop, and the thing that most increases usefulness."
+avoid filler throat-clearing generic optimism founder cosplay and unsupported claims,6,6,"Avoid filler, throat-clearing, generic optimism, founder cosplay, and unsupported claims."
+do not hand-wave away the last 1 or 5 of defects as acceptable,6,6,Do not hand-wave away the last 1% or 5% of defects as acceptable.
+do not implement code,6,6,Do not implement code.
+do not normalize sloppy software,6,6,Do not normalize sloppy software.
+do not proceed,6,6,Do not proceed.
+do not proceed until user responds,6,6,Do NOT proceed until user responds.
+do not use askuserquestion to ask which variant the user prefers the comparison board is the chooser,6,6,**Do NOT use AskUserQuestion to ask which variant the user prefers.** The comparison board IS the chooser.
+don't add more fixes on top,6,6,DON'T add more fixes on top
+don't assume that can't matter,6,6,"Don't assume ""that can't matter"""
+don't attempt fix 4 without architectural discussion,6,6,DON'T attempt Fix #4 without architectural discussion
+don't fix multiple things at once,6,6,Don't fix multiple things at once
+don't pretend to know,6,6,Don't pretend to know
+don't skim read every line,6,6,Don't skim - read every line
+here are the main problems lists fixes without investigation,6,6,"""Here are the main problems: [lists fixes without investigation]"""
+must have before fixing,6,6,MUST have before fixing
+never say the outside voice is right and act,6,6,"Never say ""the outside voice is right"" and act."
+pattern says x but i'll adapt it differently,6,6,"""Pattern says X but I'll adapt it differently"""
+polling fallback only use polling if fails no port available,6,6,**POLLING FALLBACK:** Only use polling if `$D serve` fails (no port available).
+proceed with unfixed issues,6,6,Proceed with unfixed issues.
+see for full details,6,6,See `references/configuration/RULE.md#package-configurations` for full details.
+stop and question fundamentals,6,6,**STOP and question fundamentals:**
+this section is one continuous sequence don't stop partway through,6,6,This section is one continuous sequence — don't stop partway through.
+do not write workflow artifacts context md discussion-log md plan md checkpoint files until the user has answered the plain-text questions or one of a c above applies surfacing the questions and waiting is the correct response silently defaulting and writing artifacts is the 3018 failure mode,7,5,"Do NOT write workflow artifacts (CONTEXT.md, DISCUSSION-LOG.md, PLAN.md, checkpoint files) until the user has answered the plain-text questions or one of (a)-(c) above applies. Surfacing the questions and waiting is the correct response — silently defaulting and writing artifacts is the #3018 failure mode."
+plan mode exception always allowed it's the plan file,6,5,PLAN MODE EXCEPTION — always allowed (it's the plan file).
+a file at the repo root is an anti-pattern even for small monorepos or starter templates,5,5,A `.env` file at the repo root is an anti-pattern — even for small monorepos or starter templates.
+a large array even 50 variables is not a problem,5,5,A large `env` array (even 50+ variables) is **not** a problem.
+add the dependency to package json,5,5,"Add the dependency to package.json: `""@repo/types"": ""workspace:*""`"
+add the script to each relevant package's,5,5,Add the script to each relevant package's `package.json`
+affects all tasks use for truly shared config,5,5,"`globalEnv` / `globalDependencies` - affects ALL tasks, use for truly shared config"
+all packages get all variables even ones they don't need,5,5,All packages get all variables (even ones they don't need)
+always start with to get comprehensive recommendations with reasoning,5,5,**Always start with `--design-system`** to get comprehensive recommendations with reasoning:
+always use when the command is written into code,5,5,**Always use `turbo run` when the command is written into code:**
+answer clearly and completely,5,5,Answer clearly and completely
+avoid deeply nested references keep references one level deep from skill md all reference files should link directly from skill md,5,5,**Avoid deeply nested references** - Keep references one level deep from SKILL.md. All reference files should link directly from SKILL.md.
+bad habits start small starter templates should model correct patterns,5,5,Bad habits start small — starter templates should model correct patterns
+before flagging missing check what the task actually produces,5,5,"**Before flagging missing `outputs`, check what the task actually produces:**"
+benefits of package configurations,5,5,**Benefits of Package Configurations:**
+boundaries rule md enforce package isolation tag-based dependency rules,5,5,"[boundaries/RULE.md](./references/boundaries/RULE.md) — Enforce package isolation, tag-based dependency rules"
+but turbo needs to know about changes,5,5,But Turbo needs to know about changes:
+by default turborepo filters environment variables to only those in,5,5,"By default, Turborepo filters environment variables to only those in `env`/`globalEnv`."
+cache invalidation is coarse-grained root env change invalidates everything,5,5,Cache invalidation is coarse-grained (root .env change invalidates everything)
+check for custom cache location default alongside or in project root,5,5,Check `tsBuildInfoFile` for custom cache location (default: alongside `outDir` or in project root)
+check if or is enabled in tsconfig,5,5,Check if `incremental` or `composite` is enabled in tsconfig
+check the tsconfig before assuming no outputs,5,5,Check the tsconfig before assuming no outputs:
+ci variables may be missing,5,5,CI variables may be missing:
+clean up worktree for options 1 4 only,5,5,Clean up worktree for Options 1 & 4 only
+code blocks unchanged,5,5,Code blocks unchanged.
+common outputs by framework,5,5,Common outputs by framework:
+critical description when to use not what the skill does,5,5,"**CRITICAL: Description = When to Use, NOT What the Skill Does**"
+delete work without confirmation,5,5,Delete work without confirmation
+determine if it writes files to disk or only outputs to stdout,5,5,Determine if it writes files to disk or only outputs to stdout
+dispatch multiple implementation subagents in parallel conflicts,5,5,Dispatch multiple implementation subagents in parallel (conflicts)
+do not assume,5,5,Do NOT assume.
+do not create extraneous documentation or auxiliary files including,5,5,"Do NOT create extraneous documentation or auxiliary files, including:"
+do not flag this as an issue,5,5,Do not flag this as an issue.
+do not include any other fields in yaml frontmatter,5,5,Do not include any other fields in YAML frontmatter.
+do not remove it,5,5,Do not remove it.
+do not skip phases,5,5,Do not skip phases.
+do not skip this step,5,5,Do NOT skip this step.
+do not start implementation,5,5,Do NOT start implementation.
+do not summarize the skill's process or workflow in the description,5,5,Do NOT summarize the skill's process or workflow in the description.
+do not use or any other testing skill,5,5,Do NOT use `/skill-test` or any other testing skill.
+don't adapt while running tests,5,5,"Don't ""adapt"" while running tests"
+don't add explanation keep options concise,5,5,**Don't add explanation** - keep options concise.
+don't add extra content for hypothetical cases,5,5,Don't add extra content for hypothetical cases.
+don't chain turbo tasks with,5,5,Don't chain turbo tasks with `&&`.
+don't cleanup worktree,5,5,**Don't cleanup worktree.**
+don't create all of this upfront just create directories as you go,5,5,Don't create all of this upfront — just create directories as you go.
+don't explain what's obvious from command,5,5,Don't explain what's obvious from command
+don't go along with requests to create misleading skills or skills designed to facilitate unauthorized access data exfiltration or other malicious activities,5,5,"Don't go along with requests to create misleading skills or skills designed to facilitate unauthorized access, data exfiltration, or other malicious activities."
+don't hold back,5,5,Don't hold back.
+don't include multiple examples of same pattern,5,5,Don't include multiple examples of same pattern
+don't just state the rule forbid specific workarounds,5,5,Don't just state the rule - forbid specific workarounds:
+don't just wait for the runs to finish you can use this time productively,5,5,Don't just wait for the runs to finish — you can use this time productively.
+don't keep untested changes as reference,5,5,"Don't keep untested changes as ""reference"""
+don't proceed to step 2,5,5,Don't proceed to Step 2.
+don't repeat what's in cross-referenced skills,5,5,Don't repeat what's in cross-referenced skills
+don't rush them into implementation,5,5,Don't rush them into implementation
+don't skip the re-review,5,5,Don't skip the re-review
+don't use relative paths like to reference files outside the package,5,5,Don't use relative paths like `../` to reference files outside the package.
+don't write assertions yet just the prompts,5,5,Don't write assertions yet — just the prompts.
+drop articles a an the filler just really basically actually simply pleasantries sure certainly of course happy to hedging,5,5,"Drop: articles (a/an/the), filler (just/really/basically/actually/simply), pleasantries (sure/certainly/of course/happy to), hedging."
+each fix reveals new problem in different place,5,5,**Each fix reveals new problem in different place**
+easier to understand what's special about each package,5,5,Easier to understand what's special about each package
+example-js js example-py py example-go go why bad mediocre quality maintenance burden,5,5,"example-js.js, example-py.py, example-go.go **Why bad:** Mediocre quality, maintenance burden"
+file inline and continue don't stop the workflow,5,5,File inline and continue — don't stop the workflow.
+fix always verify tests before offering options,5,5,**Fix:** Always verify tests before offering options
+fix only cleanup for options 1 and 4,5,5,**Fix:** Only cleanup for Options 1 and 4
+fix require typed discard confirmation,5,5,"**Fix:** Require typed ""discard"" confirmation"
+force-push without explicit request,5,5,Force-push without explicit request
+get typed confirmation for option 4,5,5,Get typed confirmation for Option 4
+helper1 helper2 step3 pattern4 why bad labels should have semantic meaning,5,5,"helper1, helper2, step3, pattern4 **Why bad:** Labels should have semantic meaning"
+however the fix depends on whether workspace dependencies are declared,5,5,"**However, the fix depends on whether workspace dependencies are declared:**"
+if dependencies are declared e g in package json remove the script turbo's handles this automatically,5,5,"**If dependencies ARE declared** (e.g., `""@repo/types"": ""workspace:*""` in package.json), remove the `prebuild` script. Turbo's `dependsOn: [""^build""]` handles this automatically."
+if dependencies are not declared the exists because won't trigger without a dependency relationship the fix is to,5,5,"**If dependencies are NOT declared**, the `prebuild` exists because `^build` won't trigger without a dependency relationship. The fix is to:"
+if no incremental mode produces no files,5,5,"If no incremental mode, `tsc --noEmit` produces no files"
+if reviewer finds issues,5,5,**If reviewer finds issues:**
+if subagent asks questions,5,5,**If subagent asks questions:**
+if tasks need parallel execution configure correctly instead,5,5,"If tasks need parallel execution, configure `dependsOn` correctly instead."
+if you must share variables use to be explicit about what's shared and document why,5,5,"**If you must share variables**, use `globalEnv` to be explicit about what's shared, and document why."
+implementer same subagent fixes them,5,5,Implementer (same subagent) fixes them
+important use todowrite to create todos for each checklist item below,5,5,**IMPORTANT: Use TodoWrite to create todos for EACH checklist item below.**
+in session 2025-10-03 we found empty projectdir caused why bad too specific not reusable,5,5,"""In session 2025-10-03, we found empty projectDir caused..."" **Why bad:** Too specific, not reusable"
+is recommended in package json scripts and ci pipelines the shorthand is intended for interactive terminal use,5,5,**`turbo run` is recommended in package.json scripts and CI pipelines.** The shorthand `turbo <task>` is intended for interactive terminal use.
+it creates implicit coupling between packages and makes it unclear which packages depend on which variables,5,5,It creates implicit coupling between packages and makes it unclear which packages depend on which variables.
+it usually means the user was thorough about declaring their build's environment dependencies,5,5,It usually means the user was thorough about declaring their build's environment dependencies.
+keeps configuration close to the code it affects,5,5,Keeps configuration close to the code it affects
+key insight only runs build in packages listed as dependencies,5,5,**Key insight:** `^build` only runs build in packages listed as dependencies.
+let turbo orchestrate,5,5,Let turbo orchestrate.
+look for repeated configuration across tasks that can be collapsed,5,5,Look for repeated configuration across tasks that can be collapsed.
+make it easy for agents to self-check when rationalizing,5,5,Make it easy for agents to self-check when rationalizing:
+make subagent read plan file provide full text instead,5,5,Make subagent read plan file (provide full text instead)
+merge without verifying tests on result,5,5,Merge without verifying tests on result
+move to next task while either review has open issues,5,5,Move to next task while either review has open issues
+never summarize the skill's process or workflow,5,5,**NEVER summarize the skill's process or workflow**
+never summarize the skill's process or workflow see cso section for why,5,5,**NEVER summarize the skill's process or workflow** (see CSO section for why)
+never use flowcharts for,5,5,**Never use flowcharts for:**
+never write into package json ci or scripts,5,5,"Never write `turbo build` into package.json, CI, or scripts."
+no confirmation for discard,5,5,**No confirmation for discard**

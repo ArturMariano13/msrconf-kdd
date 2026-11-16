@@ -90,3 +90,25 @@ Decisões que dependem da dupla. Cada item: pergunta objetiva, opções em jogo,
     entre pais, ex. revisão/depuração só 29% num pai).
 - **Não bloqueia:** as próximas rodadas (objetivos 2 e 3) podem seguir com
   k = 8 como partição de referência.
+
+## P6 — Revisão do dicionário de áreas do SWEBOK (RQ2)
+
+- **Registrado em:** 2026-10-31 · **Status:** aberta (não bloqueia; a rodada 004 seguiu com a versão 1)
+- **Pergunta:** vocês aceitam o dicionário `docs/01-dados/dicionario-areas-swebok.csv` (versão 1) como medida das áreas do SWEBOK no artigo, ou querem revisar termos?
+- **Contexto:** escrito por um leitor; precisão estimada por um leitor em 8 trechos por categoria (`data/intermediario/mineracao/004_rq2_precisao_julgamento.csv`); recall desconhecido. Pontos de julgamento que mais mexem nos números: `security` e `testing` contados como específicos (82% e 67% das menções das áreas); `milestone(s)` em Gerência de engenharia (precisão baixa); `error handling` em Construção; integração contínua em Operações e não em Gerência de configuração. A versão 2 (pós-hoc, mecânica) rebaixa os termos frequentes que erraram na checagem; resultados das duas versões em `docs/02-mineracao/004-resultados.md` §2.
+- **Opções:**
+  - (a) aceitar a versão 1 como está e citar a versão 2 como sensibilidade;
+  - (b) revisar o CSV (acrescentar ou rebaixar termos) e reexecutar o notebook 004 (cerca de 12 min); os números de RQ2 mudam;
+  - (c) checar a precisão com os dois leitores nos 136 trechos já sorteados (cerca de 30 min), sem mudar o dicionário, para declarar precisão com dois avaliadores.
+- **Consequência:** sem (b) ou (c), a ressalva no artigo é "dicionário e precisão por um único leitor".
+
+## P7 — Tópicos de guardrail: nomes e granularidade (RQ5)
+
+- **Registrado em:** 2026-11-11 · **Status:** aberta (não bloqueia a avaliação da rodada 005)
+- **Pergunta:** vocês aceitam a partição D1 (BERTopic sem redução, `min_cluster_size` 120, 22 tópicos) como base para nomear os tipos de guardrail, e com que nomes?
+- **Contexto:** o pipeline planejado (redução a N por NPMI) degenerou: um tópico genérico ficou com 47% dos textos. D1 foi escolhido depois de ver esse resultado, portanto é exploratório (`docs/02-mineracao/005-resultados.md` §2). Termos e exemplos estão em `data/intermediario/mineracao/005_topicos_A.csv` e `005_exemplos_A.csv`; rótulos provisórios em `codigo/notebooks/geradores/005_rotulos.json`; o relatório (§3.1) propõe ler os tópicos em seis famílias (controle humano, escopo da ação, segurança, práticas de ES nomeadas, integridade do conteúdo, orquestração do agente).
+- **Opções:**
+  - (a) aceitar D1 (22 tópicos) e nomear tópico a tópico;
+  - (b) nomear só as seis famílias e usar os 22 tópicos como subníveis;
+  - (c) pedir granularidade mais fina (mcs 60: 47 tópicos; NMI 0,65 com D1). Exige reexecutar o 005 (~10 min) e reescrever os rótulos.
+- **Consequência:** sem a nomeação, o artigo só pode citar os rótulos como "provisórios".

@@ -1,0 +1,2 @@
+nota,n_textos,min_cluster_size,n_topicos,frac_ruido,nmi_com_principal,ari_com_principal,frac_textos_so_fora_principal
+corpus completo,38842,480,16,0.5045054322640441,0.46386966415093694,0.3576341470485918,0.6415735543998764
