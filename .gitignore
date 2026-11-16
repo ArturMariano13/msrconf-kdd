@@ -228,3 +228,9 @@ data/parquet/
 data/intermediario/mineracao/005_embeddings.npy
 data/intermediario/mineracao/005_cache/
 
+
+# Apresentações, rascunhos e relatórios ficam fora do repositório
+*.pdf
+*.pptx
+*.docx
+Untitled*.ipynb
