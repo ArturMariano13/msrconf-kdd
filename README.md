@@ -8,6 +8,34 @@ avisos) os autores escrevem nas agent skills, por modelagem de tópicos
 Esta branch (`guardrails`) contém só esse recorte. O histórico completo
 (rodadas 001–004, notebooks exploratórios, apresentações) está no `main`.
 
+## Como executar
+
+```bash
+git clone -b guardrails --single-branch https://github.com/ArturMariano13/msrconf-kdd.git
+cd msrconf-kdd
+python -m venv venv                      # Python 3.11
+venv\Scripts\activate                    # Windows (Linux/Mac: source venv/bin/activate)
+pip install -r requirements.txt
+
+# 1. Extrair o banco (fica em data/agent_skills_sample.db; não vai para o git)
+python -c "import zipfile; zipfile.ZipFile('data/agent_skills_sample.zip').extractall('data')"
+
+# 2. Preparação + extração de guardrails (~5 min) -> data/analitico/*.parquet
+python codigo/scripts/executar_etapa1.py
+
+# 3. Abrir os notebooks
+jupyter notebook codigo/notebooks/
+```
+
+- **Só ler os resultados:** os notebooks já estão salvos com as saídas; basta abrir,
+  sem executar nada.
+- **006 (LDA baseline)** não depende do passo 2; roda também no Colab (instruções no
+  próprio notebook).
+- **005 / 005b (BERTopic + LDA)** dependem do passo 2. Na primeira execução calculam os
+  embeddings (CPU; o modelo `all-MiniLM-L6-v2` é baixado da internet) e guardam em
+  cache em `data/intermediario/mineracao/`.
+- Rodar `gerar_005.py` / `gerar_006.py` **regera e sobrescreve** os notebooks.
+
 ## Fluxo
 
 1. **Preparação dos dados + extração dos guardrails**
