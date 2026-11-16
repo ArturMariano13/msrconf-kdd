@@ -228,4 +228,4 @@ data/parquet/
 data/intermediario/mineracao/005_embeddings.npy
 data/intermediario/mineracao/005_cache/
 
-.claude/*
+.claude/
