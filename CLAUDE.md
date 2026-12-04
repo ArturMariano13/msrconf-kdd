@@ -6,6 +6,8 @@ principal, LDA comparação; dec. 020–023). A branch `guardrails` contém só 
 recorte; rodadas 001–004 e material anterior estão no `main`. A rodada 005 usa
 entradas congeladas das rodadas 001 e 004
 (`data/intermediario/mineracao/ENTRADAS_CONGELADAS.md`).
+Trabalho de CMP259 (KDD, UFRGS): caracterização do conhecimento de Engenharia
+de Software nas agent skills do GitSkills (MSR 2027 Mining Challenge).
 Contexto completo em `docs/00-contexto-do-projeto.md`.
 
 ## Caminhos
@@ -17,3 +19,5 @@ Contexto completo em `docs/00-contexto-do-projeto.md`.
   `REGISTRO.md`, `PENDENCIAS_HUMANAS.md`)
 - Trabalho anterior ao protocolo, apresentações e rascunhos: fora do
   repositório, em `../msrconf-kdd-fora-do-git/`
+  repositório, em `../msrconf-kdd-fora-do-git/` (o passo 9 da Etapa I,
+  `s09_comparacao_anterior.py`, espera `dados_derivados/` na raiz)
