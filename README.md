@@ -51,8 +51,15 @@ jupyter notebook codigo/notebooks/
    `codigo/notebooks/geradores/gerar_005.py`). Usa duas entradas congeladas de
    rodadas anteriores: ver `data/intermediario/mineracao/ENTRADAS_CONGELADAS.md`.
 
+4. **LDA e BERTopic separados, mesmo pré-processamento (parte do banco bruto, roda no Colab):**
+   `codigo/notebooks/01_guardrails_lda.ipynb` (rodar primeiro) e
+   `codigo/notebooks/02_guardrails_bertopic.ipynb`, gerados por
+   `codigo/notebooks/geradores/gerar_lda_bertopic.py`. Saídas em
+   `data/intermediario/lda_bertopic/`.
+
 ## Documentação
 
 - Decisões: `docs/decisoes/` (020–023 são as de guardrails; 001–007 e 011–014, 017 são as citadas pela preparação e pela rodada 005)
 - Dados: `docs/01-dados/` (inclui `dicionario-guardrails.md`)
 - Mineração e parecer: `docs/02-mineracao/005-*.md`, `docs/03-avaliacao/005-parecer.md`
+- Resultados dos notebooks 01/02 e o que falta para fechar o trabalho: `docs/RESULTADOS_E_PENDENCIAS.md`
