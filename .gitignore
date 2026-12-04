@@ -227,6 +227,8 @@ data/parquet/
 # Caches regeneráveis da rodada 005 (embeddings e projeções UMAP)
 data/intermediario/mineracao/005_embeddings.npy
 data/intermediario/mineracao/005_cache/
+# Cache de embeddings do 02_guardrails_bertopic.ipynb (~114 MB, regenerável)
+data/intermediario/lda_bertopic/guardrails_embeddings.npy
 
 .claude/
 # Apresentações, rascunhos e relatórios ficam fora do repositório

@@ -1,0 +1,11 @@
+micro,T1: Interface/Layout UI/UX,T2: Design/Requisitos/Análise,T3: Manipulação de Arquivos e Workflow,T4: Segurança/APIs/Validação
+0: Testes e cobertura,8.2,33.5,22.8,35.4
+1: Subagentes e contexto,4.0,17.4,68.5,10.1
+2: Escopo e carregamento de skills,6.0,28.4,49.0,16.6
+3: Ameaças e vulnerabilidades,1.7,11.2,6.8,80.2
+4: color / colors / dark,90.3,6.0,3.0,0.7
+"5: Segredos, chaves e credenciais",4.4,4.2,26.2,65.2
+6: revenue / market / price,3.5,83.1,5.2,8.2
+7: evidence / assumptions / claim,3.5,64.5,20.6,11.4
+8: review / reviewer / reviews,4.5,28.1,55.7,11.7
+9: language / english / chinese,35.4,32.6,25.7,6.3
