@@ -230,6 +230,8 @@ data/intermediario/mineracao/005_cache/
 # Cache de embeddings do 02_guardrails_bertopic.ipynb (~114 MB, regenerável)
 data/intermediario/lda_bertopic/guardrails_embeddings.npy
 
+
+
 # Apresentações, rascunhos e relatórios ficam fora do repositório
 *.pdf
 *.pptx
