@@ -237,3 +237,21 @@ data/intermediario/lda_bertopic/guardrails_embeddings.npy
 *.pptx
 *.docx
 Untitled*.ipynb
+
+# LaTeX (artigo)
+article/*.aux
+article/*.log
+article/*.out
+article/*.bbl
+article/*.blg
+article/*.synctex.gz
+article/*.fls
+article/*.fdb_latexmk
+!article/pipeline-*.pdf
+
+# Notebook 03 (banco inteiro via HuggingFace): shards baixados e saídas grandes, regeneráveis
+data/gitskills_hf/
+data/intermediario/bertopic_completo/shards/
+data/intermediario/bertopic_completo/embeddings/
+data/intermediario/bertopic_completo/modelo_bertopic_fit/
+data/intermediario/bertopic_completo/*.parquet

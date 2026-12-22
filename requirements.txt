@@ -14,5 +14,6 @@ sentence-transformers==6.3.0
 umap-learn==0.6.0
 hdbscan==0.8.44
 bertopic==0.17.4
+huggingface_hub
 nbformat
 jupyter
