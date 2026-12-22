@@ -14,8 +14,6 @@ restritivo) e agrupadas com **BERTopic**.
 |---|---|---|
 | **Notebook principal** | `codigo/notebooks/03_guardrails_bertopic_completo.ipynb` | Dataset **completo** do GitSkills (Hugging Face, 3,8 milhões de ocorrências). Fonte de todos os números do artigo. |
 | Piloto | `codigo/notebooks/02_guardrails_bertopic_colab.ipynb` | Mesmo pipeline na **amostra oficial** (13 mil conteúdos). Onde as regras foram desenhadas e o BERTopic calibrado. |
-| Artigo (MSR) | `article/main.tex` | Inglês, IEEEtran, 4 páginas + 1 de referências, anônimo. |
-| Apresentação | `apresentacao/` | Roteiro, fala, colinha e figuras da apresentação da disciplina. **Ainda com os números da amostra.** |
 | Resultados e pendências | `docs/RESULTADOS_E_PENDENCIAS.md` | Resumo dos achados e do que falta. |
 
 Principais números (notebook 03): 1.631.024 skills em inglês, das quais 68,7%
@@ -40,7 +38,7 @@ O dataset é baixado do Hugging Face (`mvaccargiu/gitskills`) numa revisão fixa
 um *shard* por vez; nada precisa ser baixado à mão.
 
 - **Google Colab (recomendado):** ambiente com **GPU T4** e *Executar tudo*. Os
-  resultados vão para o Google Drive (`Trabalho de KDD/saidas/bertopic_completo/`).
+  resultados vão para o Google Drive.
   A Etapa 1 leva horas e retoma de onde parou se a sessão cair.
 - **Computador local (Windows):** rode antes a Etapa 1 em paralelo pelo script,
   e depois abra o notebook, que pula os *shards* prontos:
@@ -73,8 +71,6 @@ Roda local ou no Colab (instruções na célula 0.1). Saídas em
 ## Estrutura
 
 ```
-article/            artigo (main.tex), figura do pipeline (pipeline-msr.tex -> figs/pipeline-msr-en.pdf)
-apresentacao/       slides da disciplina: roteiro, fala, colinha, figuras
 codigo/notebooks/   03 (principal), 02_colab (piloto); 01/02/005/006 são versões anteriores
 codigo/notebooks/geradores/   scripts que geram os notebooks (gerar_03_completo.py etc.)
 codigo/scripts/     processar_shards_local.py (Etapa 1 do 03 em paralelo) e scripts da preparação antiga
