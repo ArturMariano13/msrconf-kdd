@@ -255,3 +255,4 @@ data/intermediario/bertopic_completo/shards/
 data/intermediario/bertopic_completo/embeddings/
 data/intermediario/bertopic_completo/modelo_bertopic_fit/
 data/intermediario/bertopic_completo/*.parquet
+
