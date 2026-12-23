@@ -125,9 +125,9 @@ compatível com regras específicas de cada projeto, mas depende dos parâmetros
 
 # Parte 2 — O que falta para finalizar
 
-O prazo é a Etapa III: artigo + apresentação em **11/12 ou 18/12**. A introdução e a metodologia já
-estão em `.tex` (em `../msrconf-kdd-fora-do-git/apresentacoes-e-rascunhos/artigo/`). Faltam resultados,
-discussão, ameaças e conclusão.
+O prazo é a Etapa III: artigo + apresentação em **11/12 ou 18/12**. O artigo da disciplina está em
+`article/main.tex` (ver Parte 3). Em 09/12 ele tem introdução, metodologia e resultados das três RQs;
+faltam a repetição de frases na RQ2, discussão com ameaças, trabalhos relacionados e conclusão.
 
 ## Decisões da dupla (bloqueiam o texto)
 
@@ -144,16 +144,23 @@ discussão, ameaças e conclusão.
    | Testes | 1.435 | 1.408 |
    | **Segredos** | **1.037 (3º lugar)** | **615 (6º lugar)** |
 
-3. **Nomear os micro-tópicos 4, 6, 7, 8 e 9** (cores, métricas de negócio, evidência, revisão, idioma) e
-   decidir se o artigo apresenta as **seis famílias**. Recomendação: sim, é mais fácil de comunicar que
-   217 tópicos.
+3. ~~**Nomear os micro-tópicos 4, 6, 7, 8 e 9** e decidir sobre as **seis famílias**~~ (feito em 09/12:
+   "Cores e tema visual", "Métricas de negócio e preço", "Evidência × suposição", "Revisão de código" e
+   "Idioma e tradução", já em `NOMES_MICRO` no gerador e no Notebook 2; os CSVs só mudam de rótulo na
+   próxima execução. O artigo apresenta as seis famílias na Tabela III. Os rótulos dos micro-tópicos
+   fora dos 10 maiores, usados nas Tabelas III e IV, ainda não foram revisados pela
+   dupla. Caminhos/diretórios ficou em "limites de ação", não em segurança: as frases tratam de caminhos
+   absolutos, não de *path traversal*.)
 4. **Alinhar a RQ2** ao que foi medido. Ou ela passa a usar a divisão 74% proibições / 25% obrigações, ou
    é reescrita.
 
 ## Tarefas de análise (pequenas)
 
-5. **Pôr a contagem proibições × obrigações no Notebook 1**, para o número ter fonte reproduzível. Hoje
-   ela só existe numa conferência avulsa.
+5. ~~**Pôr a contagem proibições × obrigações no Notebook 1**~~ (feito em 08/12: Notebook 1, seção 2.9,
+   reproduz 14.705 / 4.875 / 307 = 73,9% / 24,5% / 1,5%; por tópico LDA a proibição predomina em todos,
+   de 69% em Segurança a 79% em Design). Também em 08/12: Notebook 2, seção 2.6 (HITL por micro-tópico) e
+   2.7 (forma por micro-tópico). CSVs `forma_imperativa_*.csv` e `hitl_por_micro_topico.csv` gerados a
+   partir da execução local salva; as células novas ficam sem saída até a próxima execução dos notebooks.
 6. **Opcional, mas recomendado:** ler ~100 frases sorteadas (50 da Regra S e 50 da Regra I) para estimar
    a precisão da extração, e ler a amostra HITL. Leva 1–2 horas e transforma a maior limitação (precisão
    não medida) em número. Se não der, declarar como limitação.
@@ -173,3 +180,26 @@ discussão, ameaças e conclusão.
     - ~~fazer o commit de tudo; tirar o `LDA_corrigido.ipynb` do repositório~~ (feito; rascunhos e
       `SITUACAO_DO_TRABALHO.md` também foram para `../msrconf-kdd-fora-do-git/apresentacoes-e-rascunhos/`);
     - avisar o Felipe da nova pasta de saída no Colab (`Trabalho de KDD/saidas/lda_bertopic/`).
+
+# Parte 3 — Dois artigos: disciplina (KDD) e MSR 2027
+
+Decisão da dupla em 09/12/2026:
+
+- **`article/main.tex` é o artigo da disciplina CMP259 (KDD)**, em português. Ele **mantém o LDA** (visão
+  macro por skill, $k = 4$) e o cruzamento LDA × BERTopic, como demonstração do esforço de aplicar e
+  comparar as duas técnicas. Não remover o LDA desse texto.
+- **O artigo do MSR 2027 dispensará o LDA.** O BERTopic sozinho responde às RQs.
+
+O que hoje depende do LDA e precisará de substituto na versão do MSR:
+
+| Resultado no artigo da disciplina | Substituto proposto para o MSR |
+|---|---|
+| Visão macro: 4 tópicos LDA (RQ1, Tabela "Tópicos do LDA") | As **seis famílias** de micro-tópicos como visão macro |
+| Cruzamento micro × LDA (Tabela II) | Distribuição dos micro-tópicos por família |
+| Testes como *guardrail* transversal (frases espalhadas pelos 4 tópicos LDA) | Outra evidência, p. ex. diversidade das skills/repositórios em que as frases de teste aparecem |
+| % proibição por tópico LDA (RQ2: 69,3% Segurança a 78,5% Design) | % proibição por família |
+| Taxa HITL por tópico LDA (RQ3: 1,0 Interface a 3,6 Arquivos) | Taxa HITL por família |
+
+Pré-requisito: transformar o agrupamento em famílias, hoje manual (Tabela III do artigo), em um
+mapeamento explícito micro-tópico → família no Notebook 2, para que as contagens por família sejam
+reproduzíveis.

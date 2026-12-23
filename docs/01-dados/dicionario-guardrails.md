@@ -199,7 +199,8 @@ escalate", 13 / 13) e regras de uma integração de ferramentas
 ## 5. Checagem de precisão por leitura (não é anotação; dec. 012)
 
 50 trechos sorteados com `numpy.random.default_rng(42)`: 25 de `fonte ∈
-{S, S+I}` e depois 25 de `fonte ∈ {I, S+I}` sem repetir. Um leitor marcou sim / não / duvidoso, com o critério da dec. 020: o trecho
+{S, S+I}` e depois 25 de `fonte ∈ {I, S+I}` sem repetir. Um leitor marcou sim / não / duvidoso, com o
+critério da dec. 020: o trecho
 restringe o comportamento do agente (proibição, obrigação, limite de uso,
 aviso de segurança, quando parar/pedir confirmação). Descrição de
 armadilha sem instrução, limitação descritiva da ferramenta e regra de estilo
